@@ -9,4 +9,5 @@ export {
   LuRotateCcw as RotateCcw, LuSalad as Salad, LuSandwich as Sandwich, LuShare2 as Share2,
   LuShoppingBasket as ShoppingBasket, LuSoup as Soup, LuSparkles as Sparkles, LuThermometer as Thermometer,
   LuTrash2 as Trash2, LuUser as User, LuUsers as Users, LuUtensilsCrossed as UtensilsCrossed, LuWine as Wine,
+  LuTreePine as TreePine, LuCrown as Crown, LuLeaf as Leaf, LuSprout as Sprout, LuLayoutGrid as LayoutGrid,
 } from "react-icons/lu";
