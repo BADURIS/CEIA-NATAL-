@@ -21,7 +21,7 @@ export default function RecipePage() {
   const recipe = id ? byId.get(id) : undefined;
   const { guests, hasRecipe, toggleRecipe, hasDrink, toggleDrink } = useCeia();
 
-  if (!recipe) return <p className="py-20 text-center">Receita não encontrada. <Link to="/salgados" className="underline">Voltar</Link></p>;
+  if (!recipe) return <p className="py-20 text-center">Receita não encontrada. <Link to="/cardapios" className="underline">Voltar</Link></p>;
 
   const items = scaleRecipe(recipe, guests);
   const added = hasRecipe(recipe.id);
@@ -46,7 +46,8 @@ export default function RecipePage() {
       "MODO DE PREPARO",
       ...steps.map((s, n) => `${n + 1}. ${s}`),
       "",
-      ...(d ? [`Tempo de preparo: ${d.prep}`, `Fogo/forno: ${d.cook}`, "", "DICAS", ...d.tips.map((t) => `- ${t}`), "", "SUBSTITUIÇÕES", ...d.swaps.map((t) => `- ${t}`), "", `Conservação: ${d.storage}`, ""] : []),
+      ...(d && recipe.menu === "natal" ? [`Tempo de preparo: ${d.prep}`, `Fogo/forno: ${d.cook}`, "", "DICAS", ...d.tips.map((t) => `- ${t}`), "", "SUBSTITUIÇÕES", ...d.swaps.map((t) => `- ${t}`), "", `Conservação: ${d.storage}`, ""] : []),
+      ...(d && recipe.menu !== "natal" ? [`Tempo estimado: ${d.prep}`, ...d.tips, ""] : []),
       `Observações: ${recipe.scaleNotes}`,
       ...(batch ? ["", `Montagem: ${batch.note}`] : []),
       "",
@@ -65,11 +66,19 @@ export default function RecipePage() {
           <DishVisual role={recipe.role} name={recipe.name} id={recipe.id} className="aspect-[2/1] rounded-3xl" />
           <p className="eyebrow mt-6">{recipe.category}</p>
           <h1 className="mt-1 text-4xl text-pine-800">{recipe.name}</h1>
+          {recipe.description && <p className="mt-2 text-lg text-pine-800/90">{recipe.description}</p>}
+          {recipe.tags?.length ? (
+            <div className="mt-2 flex gap-1.5">
+              {recipe.tags.map((t) => (
+                <span key={t} className={`rounded-full px-2.5 py-0.5 text-xs font-semibold ${t === "Vegano" ? "bg-pine-800 text-cream-50" : "bg-gold-300/50 text-pine-800"}`}>{t}</span>
+              ))}
+            </div>
+          ) : null}
           <p className="mt-2 text-pine-700/80">Ficha-base: {recipe.yieldText}</p>
           {d && (
             <div className="mt-4 flex flex-wrap gap-2 text-sm">
-              <span className="inline-flex items-center gap-1.5 rounded-full bg-white px-3 py-1.5 ring-1 ring-pine-900/10"><Clock className="h-4 w-4 text-gold-500" />Preparo: {d.prep}</span>
-              <span className="inline-flex items-center gap-1.5 rounded-full bg-white px-3 py-1.5 ring-1 ring-pine-900/10"><Flame className="h-4 w-4 text-gold-500" />Fogo/forno: {d.cook}</span>
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-white px-3 py-1.5 ring-1 ring-pine-900/10"><Clock className="h-4 w-4 text-gold-500" />{recipe.menu === "natal" ? "Preparo" : "Tempo"}: {d.prep}</span>
+              {d.cook && <span className="inline-flex items-center gap-1.5 rounded-full bg-white px-3 py-1.5 ring-1 ring-pine-900/10"><Flame className="h-4 w-4 text-gold-500" />Fogo/forno: {d.cook}</span>}
             </div>
           )}
 
@@ -120,8 +129,8 @@ export default function RecipePage() {
           </section>
 
           {d && (
-            <section className="mt-10 grid gap-3 sm:grid-cols-3">
-              {([["Dicas", d.tips], ["Substituições econômicas", d.swaps], ["Conservação", [d.storage]]] as [string, string[]][]).map(([t, list]) => (
+            <section className={`mt-10 grid gap-3 ${recipe.menu === "natal" ? "sm:grid-cols-3" : ""}`}>
+              {([["Dicas", d.tips], ["Substituições econômicas", d.swaps], ["Conservação", d.storage ? [d.storage] : []]] as [string, string[]][]).filter(([, list]) => list.length).map(([t, list]) => (
                 <div key={t} className="rounded-2xl bg-white/70 p-4 text-sm ring-1 ring-pine-900/5">
                   <p className="mb-1.5 font-semibold text-pine-800">{t}</p>
                   <ul className="space-y-1.5 text-pine-800/90">{list.map((x) => <li key={x}>{x}</li>)}</ul>
@@ -139,7 +148,7 @@ export default function RecipePage() {
             <DraftNotice>Ficha em rascunho: quantidades e tempos ainda não testados em cozinha.</DraftNotice>
           </section>
 
-          <section className="no-print mt-10">
+          {recipe.menu === "natal" && <section className="no-print mt-10">
             <h2 className="text-2xl text-pine-800">Combina com</h2>
             <p className="mt-1 text-sm text-pine-700/70">Toque para incluir na sua ceia. Nada entra na lista sem você escolher.</p>
             {([["Com álcool", pair.alcoholic], ["Sem álcool", pair.nonAlcoholic]] as [string, string[]][]).map(([t, ids]) => (
@@ -158,7 +167,7 @@ export default function RecipePage() {
                 </div>
               </div>
             ))}
-          </section>
+          </section>}
         </div>
 
         <aside className="no-print space-y-4 lg:sticky lg:top-20 lg:self-start">
