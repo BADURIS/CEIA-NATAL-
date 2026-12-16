@@ -2,11 +2,13 @@ import { createContext, useContext, useEffect, useMemo, useState, type ReactNode
 import { byId } from "../data/catalog";
 import { drinks } from "../data/drinks";
 import { drinkRecipes } from "../data/drink-recipes";
-import type { Role } from "../data/types";
+import type { MenuId, Role } from "../data/types";
 import { planDrinks, portionsFor, roleShare, scaleByVolume, scaleRecipe, type DrinkLine, type ScaledIngredient } from "../engine/scale";
 import { consolidate, sectionFor, type ShoppingItem } from "../engine/shopping";
 
 interface Persisted {
+  /** Cardápio aberto agora (os pratos escolhidos podem vir de vários). */
+  menu: MenuId;
   guests: number;
   recipeIds: string[];
   drinkIds: string[];
@@ -17,7 +19,7 @@ interface Persisted {
 }
 
 const KEY = "ceia-facil:v1";
-const empty: Persisted = { guests: 10, recipeIds: [], drinkIds: [], checked: [], removed: [], edits: {}, manual: [] };
+const empty: Persisted = { menu: "natal", guests: 10, recipeIds: [], drinkIds: [], checked: [], removed: [], edits: {}, manual: [] };
 
 function load(): Persisted {
   try {
@@ -36,6 +38,7 @@ export interface CeiaLine {
 }
 
 interface Ctx extends Persisted {
+  setMenu: (m: MenuId) => void;
   setGuests: (n: number) => void;
   toggleRecipe: (id: string) => void;
   toggleDrink: (id: string) => void;
@@ -108,6 +111,7 @@ export function CeiaProvider({ children }: { children: ReactNode }) {
     lines,
     drinkLines,
     shopping,
+    setMenu: (menu) => setS((p) => ({ ...p, menu })),
     setGuests: (n) => setS((p) => ({ ...p, guests: Math.min(80, Math.max(1, Math.round(n))) })),
     toggleRecipe: (id) => setS((p) => ({ ...p, recipeIds: toggle(p.recipeIds, id) })),
     toggleDrink: (id) => setS((p) => ({ ...p, drinkIds: toggle(p.drinkIds, id) })),
