@@ -5,7 +5,14 @@
  */
 import { createContext, useCallback, useContext, useEffect, useState, type ReactNode } from "react";
 
-const URL = (import.meta.env.VITE_SUPABASE_URL as string | undefined)?.replace(/\/$/, "");
+const SUPABASE_URL = (import.meta.env.VITE_SUPABASE_URL as string | undefined)?.replace(/\/$/, "");
+/**
+ * No site publicado, o navegador fala com o Supabase pelo próprio domínio (/sb, ver vercel.json).
+ * Assim o cliente nunca acessa *.supabase.co direto — algumas operadoras, redes de trabalho e
+ * bloqueadores barram esse endereço e o login falhava com "Failed to fetch".
+ */
+const viaProxy = typeof window !== "undefined" && !/^(localhost|127\.0\.0\.1)$/.test(window.location.hostname) && !import.meta.env.DEV;
+const URL = SUPABASE_URL && (viaProxy ? `${window.location.origin}/sb` : SUPABASE_URL);
 const KEY = import.meta.env.VITE_SUPABASE_ANON_KEY as string | undefined;
 export const CHECKOUT_URL = (import.meta.env.VITE_CHECKOUT_URL as string | undefined) || "";
 export const authConfigured = Boolean(URL && KEY);
