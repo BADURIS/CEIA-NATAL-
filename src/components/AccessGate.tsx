@@ -1,6 +1,6 @@
 import { useState, type FormEvent, type ReactNode } from "react";
 import { ArrowRight, Eye, EyeOff, Lock, Sparkles } from "../lib/icons";
-import { CHECKOUT_URL, useAuth } from "../lib/auth";
+import { CHECKOUT_URL, SEM_CONEXAO, useAuth } from "../lib/auth";
 import { Logo } from "./ui";
 
 /** Protege o app: só quem entrou com o e-mail da compra aprovada vê o conteúdo. */
@@ -89,7 +89,8 @@ export function LoginForm() {
         setMsg({ ok: true, text: "Se o e-mail tiver conta, enviamos um link para criar uma nova senha." });
       }
     } catch (err) {
-      setMsg({ ok: false, text: (err as Error).message });
+      const m = (err as Error).message;
+      setMsg({ ok: false, text: /fetch|network|load failed/i.test(m) ? SEM_CONEXAO : m });
     } finally {
       setBusy(false);
     }
