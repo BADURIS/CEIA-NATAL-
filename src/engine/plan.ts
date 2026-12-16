@@ -77,7 +77,8 @@ export function safetyNotes(recipe: Recipe): string[] {
   const id = recipe.id;
   if (/peru|chester|frango/.test(id)) notes.push("Aves e recheio precisam atingir 74 °C na parte mais grossa. Use termômetro culinário.");
   if (/pernil|lombo|costela-suina/.test(id)) notes.push("Carne suína: no mínimo 63 °C no centro, com 3 min de descanso; para fatiar macio, 71 °C.");
-  if (/peixe|bacalhau/.test(id)) notes.push("Peixe pronto: carne opaca, que solta em lascas (63 °C).");
+  if (/ceviche|carpaccio|tartar|sashimi/.test(id)) notes.push("Peixe ou carne servidos crus: compre bem fresco, de procedência, e mantenha gelado até a hora de servir.");
+  else if (/peixe|bacalhau/.test(id)) notes.push("Peixe pronto: carne opaca, que solta em lascas (63 °C).");
   if (/bacalhau/.test(id)) notes.push("Dessalgue sempre dentro da geladeira, trocando a água de 3 a 4 vezes ao dia.");
   if (/maionese|creme de leite|leite condensado|cream cheese|iogurte|requeijão|ovos/.test(names) && (recipe.kind === "sobremesa" || /salpic|maionese|torta-fria|pate/.test(id)))
     notes.push("Mantenha na geladeira até servir e não deixe mais de 2 horas fora. Em dia muito quente, 1 hora.");
