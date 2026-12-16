@@ -8,7 +8,7 @@ export default function RecipeCard({ recipe }: { recipe: Recipe }) {
   const { hasRecipe, toggleRecipe } = useCeia();
   const added = hasRecipe(recipe.id);
   return (
-    <article className="card group overflow-hidden transition hover:-translate-y-0.5 hover:shadow-glow">
+    <article className="card group relative overflow-hidden transition hover:-translate-y-0.5 hover:shadow-glow">
       <Link to={`/receita/${recipe.id}`}>
         <DishVisual role={recipe.role} name={recipe.name} id={recipe.id} className="aspect-[3/2] transition duration-500 group-hover:scale-[1.03]" />
       </Link>
@@ -16,6 +16,9 @@ export default function RecipeCard({ recipe }: { recipe: Recipe }) {
         <Link to={`/receita/${recipe.id}`} className="min-w-0">
           <h3 className="font-display text-lg leading-snug text-pine-800">{recipe.name}</h3>
           <p className="mt-0.5 text-xs text-pine-700/70">{recipe.yieldText}</p>
+          {recipe.tags?.map((t) => (
+            <span key={t} className={`mt-1.5 inline-block rounded-full px-2 py-0.5 text-[10px] font-semibold ${t === "Vegano" ? "bg-pine-800 text-cream-50" : "bg-gold-300/50 text-pine-800"}`}>{t}</span>
+          ))}
         </Link>
         <button
           onClick={() => toggleRecipe(recipe.id)}

@@ -1,11 +1,11 @@
-import { CakeSlice, Drumstick, Home, ShoppingBasket, User, UtensilsCrossed, Wine } from "../lib/icons";
+import { CakeSlice, Drumstick, LayoutGrid, ShoppingBasket, User, UtensilsCrossed, Wine } from "../lib/icons";
 import { NavLink, Outlet } from "../lib/router";
 import { useCeia } from "../store/ceia";
 import { Logo } from "./ui";
 
 const NAV = [
-  { to: "/", label: "Início", icon: Home, desktopOnly: false },
-  { to: "/salgados", label: "Salgados", icon: Drumstick, desktopOnly: false },
+  { to: "/cardapios", label: "Cardápios", icon: LayoutGrid, desktopOnly: false },
+  { to: "/salgados", label: "Pratos", icon: Drumstick, desktopOnly: false },
   { to: "/sobremesas", label: "Sobremesas", icon: CakeSlice, desktopOnly: false },
   { to: "/bebidas", label: "Bebidas", icon: Wine, desktopOnly: true },
   { to: "/minha-ceia", label: "Minha Ceia", icon: UtensilsCrossed, desktopOnly: false },
@@ -15,6 +15,7 @@ const NAV = [
 
 export default function Layout() {
   const { recipeIds, drinkIds } = useCeia();
+  // Natal tem os 6 atalhos; no celular a barra mostra 5 (Bebidas fica no topo).
   const count = recipeIds.length + drinkIds.length;
   return (
     <div className="min-h-screen pb-24 md:pb-10">
@@ -22,7 +23,7 @@ export default function Layout() {
         <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3">
           <Logo />
           <nav className="hidden gap-1 md:flex">
-            {NAV.slice(1).map((n) => (
+            {NAV.map((n) => (
               <NavLink
                 key={n.to}
                 to={n.to}
@@ -51,7 +52,6 @@ export default function Layout() {
             <NavLink
               key={n.to}
               to={n.to}
-              end={n.to === "/"}
               className={({ isActive }) => `relative flex flex-col items-center gap-0.5 py-2.5 text-[11px] font-medium ${isActive ? "text-pine-800" : "text-pine-700/55"}`}
             >
               <n.icon className="h-5 w-5" />
