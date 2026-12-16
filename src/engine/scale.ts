@@ -10,14 +10,20 @@ export interface ScaledIngredient extends Ingredient {
 
 /** Itens que só se compram inteiros (aves, peças). */
 const WHOLE_ITEMS = /^(peru|chester|frango|pernil|peixe inteiro|abacaxi|manga|limão|maçã|laranja|banana|maracujá|mamão|pão|baguete|tender|chocotone|panetone)/i;
-/** Temperos crescem menos que o restante da receita. */
-const SEASONINGS = /^(sal|pimenta|alecrim|tomilho|louro|orégano|noz-moscada|cominho|páprica|canela|cravo|baunilha|cheiro-verde|salsinha|manjericão)/i;
+/**
+ * Pimentas e temperos fortes: dobrar as pessoas aumenta só pela metade (fator 2 → 1,5×),
+ * para o prato não ficar ardido nem amargo. Diminuir também diminui menos.
+ */
+export const SPICY = /pimenta|curry|cominho|gengibre|páprica picante|raiz-forte|wasabi|tabasco|sriracha|harissa|chili|cravo|noz-moscada|anis/i;
+export const SPICY_EXP = Math.log(1.5) / Math.log(2);
+/** Sal e ervas crescem um pouco menos que o restante da receita. */
+const SEASONINGS = /^(sal|alecrim|tomilho|louro|orégano|noz-moscada|cominho|páprica|canela|cravo|baunilha|cheiro-verde|salsinha|manjericão)/i;
 
 /** Fração da porção cheia que cada prato recebe quando há vários do mesmo papel. */
 export function roleShare(role: Role, countInRole: number): number {
   if (countInRole <= 1) return 1;
   // Variedade faz cada pessoa provar um pouco de cada: a soma passa de 1, mas sem dobrar.
-  const variety = role === "principal" ? 0.25 : 0.2;
+  const variety = role === "principal" ? 0.25 : 0.2; // bebidas e demais papéis: 0,2
   return Math.min(1, (1 + variety * (countInRole - 1)) / countInRole);
 }
 
@@ -40,7 +46,7 @@ export function scaleRecipe(recipe: Recipe, guests: number, share = 1): ScaledIn
   const factor = (guests * share) / recipe.basePortions;
   return recipe.ingredients.map((ing) => {
     if (ing.qty == null) return { ...ing, scaledQty: null };
-    const f = SEASONINGS.test(ing.name) ? Math.pow(factor, 0.85) : factor;
+    const f = SPICY.test(ing.name) ? Math.pow(factor, SPICY_EXP) : SEASONINGS.test(ing.name) ? Math.pow(factor, 0.85) : factor;
     return { ...ing, scaledQty: roundQty(ing.qty * f, ing.unit, ing.name) };
   });
 }
@@ -74,7 +80,7 @@ const LABEL: Partial<Record<Unit, [string, string]>> = {
   caixa: ["caixa", "caixas"], "pé": ["pé", "pés"], "colher-sopa": ["colher (sopa)", "colheres (sopa)"],
   "colher-cha": ["colher (chá)", "colheres (chá)"], xicara: ["xícara", "xícaras"], pacote: ["pacote", "pacotes"],
   maco: ["maço", "maços"], talo: ["talo", "talos"], vidro: ["vidro", "vidros"], envelope: ["envelope", "envelopes"],
-  pitada: ["pitada", "pitadas"], cacho: ["cacho", "cachos"], pedaco: ["pedaço", "pedaços"],
+  pitada: ["pitada", "pitadas"], cacho: ["cacho", "cachos"], pedaco: ["pedaço", "pedaços"], fatia: ["fatia", "fatias"],
 };
 
 export function formatQty(qty: number | null, unit: Unit | null): string {

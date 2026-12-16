@@ -3,7 +3,7 @@ import { formatQty, type DrinkLine, type ScaledIngredient } from "./scale";
 import { alias, findProduce, packCount, produceCount, PURCHASE, TO_BASE } from "./units";
 
 /** Unidades compradas inteiras: a lista arredonda para cima. */
-const COUNT_UNITS = new Set<Unit>(["un", "lata", "caixa", "pacote", "vidro", "maco", "cacho", "envelope", "pé", "talo", "dente", "ramo", "folha", "pedaco"]);
+const COUNT_UNITS = new Set<Unit>(["un", "lata", "caixa", "pacote", "vidro", "maco", "cacho", "envelope", "pé", "talo", "dente", "ramo", "folha", "pedaco", "fatia"]);
 
 export const MARKET_SECTIONS = [
   "Carnes e aves", "Peixes e frutos do mar", "Frutas", "Verduras e legumes", "Laticínios e frios",
