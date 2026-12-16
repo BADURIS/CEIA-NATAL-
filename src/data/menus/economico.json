@@ -1,0 +1,4141 @@
+[
+ {
+  "id": "eco-salpicao-de-frango-economico",
+  "menu": "economico",
+  "number": 1,
+  "name": "Salpicão de Frango Econômico",
+  "description": "Clássico da ceia com frango desfiado, legumes e batata palha feita em casa.",
+  "kind": "salgado",
+  "category": "Entradas",
+  "role": "salada",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Peito de frango cozido",
+    "qty": 500.0,
+    "unit": "g",
+    "note": "e desfiado",
+    "group": null
+   },
+   {
+    "name": "Cenoura",
+    "qty": 2.0,
+    "unit": "un",
+    "note": "ralada",
+    "group": null
+   },
+   {
+    "name": "Milho verde",
+    "qty": 1.0,
+    "unit": "lata",
+    "note": "escorrido, 170 g",
+    "group": null
+   },
+   {
+    "name": "Maçã",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "picada",
+    "group": null
+   },
+   {
+    "name": "Uva-passa",
+    "qty": 100.0,
+    "unit": "g",
+    "note": "opcional",
+    "group": null
+   },
+   {
+    "name": "Maionese",
+    "qty": 200.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Batata inglesa",
+    "qty": 2.0,
+    "unit": "un",
+    "note": "para palha caseira",
+    "group": null
+   },
+   {
+    "name": "Óleo",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": "a gosto",
+    "group": null
+   }
+  ],
+  "method": "Misture frango, cenoura, milho, maçã e uva-passa. Adicione a maionese e o sal e misture até envolver tudo. Corte as batatas em palitos finos, frite no óleo quente até dourar e escorra em papel. Cubra o salpicão com a batata palha na hora de servir. Leve a geladeira por 20 min antes.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "40 min",
+   "cook": "",
+   "steps": [
+    "Misture frango, cenoura, milho, maçã e uva-passa.",
+    "Adicione a maionese e o sal e misture até envolver tudo.",
+    "Corte as batatas em palitos finos, frite no óleo quente até dourar e escorra em papel.",
+    "Cubra o salpicão com a batata palha na hora de servir. Leve a geladeira por 20 min antes."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-salada-de-maionese-com-legumes",
+  "menu": "economico",
+  "number": 2,
+  "name": "Salada de Maionese com Legumes",
+  "description": "Maionese de batata e legumes, acompanhamento que rende e agrada a todos.",
+  "kind": "salgado",
+  "category": "Entradas",
+  "role": "salada",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Batata inglesa",
+    "qty": 600.0,
+    "unit": "g",
+    "note": "em cubos",
+    "group": null
+   },
+   {
+    "name": "Cenoura",
+    "qty": 200.0,
+    "unit": "g",
+    "note": "em cubos",
+    "group": null
+   },
+   {
+    "name": "Vagem",
+    "qty": 200.0,
+    "unit": "g",
+    "note": "picada",
+    "group": null
+   },
+   {
+    "name": "Ervilha",
+    "qty": 1.0,
+    "unit": "lata",
+    "note": "escorrida, 170 g",
+    "group": null
+   },
+   {
+    "name": "Maionese",
+    "qty": 200.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Mostarda",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": "a gosto",
+    "group": null
+   },
+   {
+    "name": "Salsinha",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": "picada",
+    "group": null
+   }
+  ],
+  "method": "Cozinhe batata, cenoura e vagem em água com sal até ficarem macios, sem desmanchar. Escorra e esfrie. Misture com ervilha, maionese e mostarda. Ajuste o sal, salpique salsinha e leve a geladeira por 30 min.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "35 min",
+   "cook": "",
+   "steps": [
+    "Cozinhe batata, cenoura e vagem em água com sal até ficarem macios, sem desmanchar. Escorra e esfrie.",
+    "Misture com ervilha, maionese e mostarda.",
+    "Ajuste o sal, salpique salsinha e leve a geladeira por 30 min."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-farofa-natalina-simples-com-cenoura",
+  "menu": "economico",
+  "number": 3,
+  "name": "Farofa Natalina Simples com Cenoura",
+  "description": "Farofa úmida e colorida, sem bacon caro, com cenoura e cebola dourada.",
+  "kind": "salgado",
+  "category": "Entradas",
+  "role": "entrada",
+  "yieldText": "10 porções",
+  "basePortions": 10,
+  "ingredients": [
+   {
+    "name": "Farinha de mandioca",
+    "qty": 500.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cenoura",
+    "qty": 2.0,
+    "unit": "un",
+    "note": "ralada",
+    "group": null
+   },
+   {
+    "name": "Cebola",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "picada",
+    "group": null
+   },
+   {
+    "name": "Manteiga",
+    "qty": 3.0,
+    "unit": "colher-sopa",
+    "note": "ou margarina",
+    "group": null
+   },
+   {
+    "name": "Ovo",
+    "qty": 2.0,
+    "unit": "un",
+    "note": "cozido picado",
+    "group": null
+   },
+   {
+    "name": "Uva-passa",
+    "qty": 50.0,
+    "unit": "g",
+    "note": "opcional",
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": "a gosto",
+    "group": null
+   }
+  ],
+  "method": "Derreta a manteiga e doure a cebola por 3 min. Adicione a cenoura e refogue por 3 min. Junte a farinha aos poucos, mexendo até ficar soltinha e levemente dourada. Finalize com ovo picado, uva-passa e sal.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 10 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "20 min",
+   "cook": "",
+   "steps": [
+    "Derreta a manteiga e doure a cebola por 3 min.",
+    "Adicione a cenoura e refogue por 3 min.",
+    "Junte a farinha aos poucos, mexendo até ficar soltinha e levemente dourada.",
+    "Finalize com ovo picado, uva-passa e sal."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-pate-de-atum-com-torradas",
+  "menu": "economico",
+  "number": 4,
+  "name": "Patê de Atum com Torradas",
+  "description": "Patê rápido com atum em lata, ótimo para aproveitar pão amanhecido.",
+  "kind": "salgado",
+  "category": "Entradas",
+  "role": "entrada",
+  "yieldText": "6 porções",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Atum",
+    "qty": 1.0,
+    "unit": "lata",
+    "note": "escorrido, 170 g",
+    "group": null
+   },
+   {
+    "name": "Maionese",
+    "qty": 150.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cenoura",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "pequena ralada fina",
+    "group": null
+   },
+   {
+    "name": "Cebola",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": "ralada",
+    "group": null
+   },
+   {
+    "name": "Salsinha",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": "picada",
+    "group": null
+   },
+   {
+    "name": "Pão de forma",
+    "qty": 8.0,
+    "unit": "fatia",
+    "note": "ou francês amanhecido",
+    "group": null
+   }
+  ],
+  "method": "Misture atum, maionese, cenoura, cebola e salsinha até formar um creme. Corte o pão em triângulos e torre em forno a 180°C por 8 min. Sirva o patê frio com as torradas.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "15 min",
+   "cook": "",
+   "steps": [
+    "Misture atum, maionese, cenoura, cebola e salsinha até formar um creme.",
+    "Corte o pão em triângulos e torre em forno a 180°C por 8 min.",
+    "Sirva o patê frio com as torradas."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-bruschetta-de-tomate-com-pao-amanhecido",
+  "menu": "economico",
+  "number": 5,
+  "name": "Bruschetta de Tomate com Pão Amanhecido",
+  "description": "Aproveitamento do pão do dia anterior com tomate temperado e manjericão.",
+  "kind": "salgado",
+  "category": "Entradas",
+  "role": "entrada",
+  "yieldText": "6 porções",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Pão francês amanhecido",
+    "qty": 6.0,
+    "unit": "fatia",
+    "note": "grossa",
+    "group": null
+   },
+   {
+    "name": "Tomate",
+    "qty": 3.0,
+    "unit": "un",
+    "note": "picado sem sementes",
+    "group": null
+   },
+   {
+    "name": "Azeite",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": "ou óleo",
+    "group": null
+   },
+   {
+    "name": "Alho",
+    "qty": 1.0,
+    "unit": "dente",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Manjericão",
+    "qty": 10.0,
+    "unit": "folha",
+    "note": "ou salsinha",
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": "a gosto",
+    "group": null
+   }
+  ],
+  "method": "Esfregue o alho nas fatias e torre em forno a 180°C por 8 min. Tempere o tomate com azeite, sal e manjericão. Cubra cada fatia com o tomate temperado e sirva em seguida.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "20 min",
+   "cook": "",
+   "steps": [
+    "Esfregue o alho nas fatias e torre em forno a 180°C por 8 min.",
+    "Tempere o tomate com azeite, sal e manjericão.",
+    "Cubra cada fatia com o tomate temperado e sirva em seguida."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-salada-verde-com-molho-de-mostarda",
+  "menu": "economico",
+  "number": 6,
+  "name": "Salada Verde com Molho de Mostarda",
+  "description": "Folhas frescas com molho simples para equilibrar os pratos mais pesados.",
+  "kind": "salgado",
+  "category": "Entradas",
+  "role": "salada",
+  "yieldText": "6 porções",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Alface americana",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "ou crespa",
+    "group": null
+   },
+   {
+    "name": "Tomate",
+    "qty": 2.0,
+    "unit": "un",
+    "note": "em fatias",
+    "group": null
+   },
+   {
+    "name": "Pepino",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "em rodelas",
+    "group": null
+   },
+   {
+    "name": "Azeite",
+    "qty": 3.0,
+    "unit": "colher-sopa",
+    "note": "ou óleo",
+    "group": null
+   },
+   {
+    "name": "Mostarda",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Vinagre",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": "ou suco de limão",
+    "group": null
+   },
+   {
+    "name": "Mel",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": "ou açúcar",
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": "a gosto",
+    "group": null
+   }
+  ],
+  "method": "Lave e seque as folhas e monte com tomate e pepino. Misture azeite, mostarda, vinagre, mel e sal até emulsionar. Regue a salada somente na hora de servir.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "15 min",
+   "cook": "",
+   "steps": [
+    "Lave e seque as folhas e monte com tomate e pepino.",
+    "Misture azeite, mostarda, vinagre, mel e sal até emulsionar.",
+    "Regue a salada somente na hora de servir."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-cuscuz-economico-de-sardinha",
+  "menu": "economico",
+  "number": 7,
+  "name": "Cuscuz Econômico de Sardinha",
+  "description": "Versão barata do cuscuz paulista, com sardinha no lugar de camarão e atum fresco.",
+  "kind": "salgado",
+  "category": "Entradas",
+  "role": "entrada",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Sardinha",
+    "qty": 2.0,
+    "unit": "lata",
+    "note": "escorrida, 250 g",
+    "group": null
+   },
+   {
+    "name": "Farinha de milho em flocos",
+    "qty": 500.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Molho de tomate",
+    "qty": 500.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cebola",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "picada",
+    "group": null
+   },
+   {
+    "name": "Ovo",
+    "qty": 2.0,
+    "unit": "un",
+    "note": "cozido em rodelas",
+    "group": null
+   },
+   {
+    "name": "Ervilha",
+    "qty": 1.0,
+    "unit": "lata",
+    "note": "escorrida, 170 g",
+    "group": null
+   },
+   {
+    "name": "Óleo",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": "a gosto",
+    "group": null
+   }
+  ],
+  "method": "Refogue a cebola no óleo, junte o molho, 300 ml de água e o sal. Ferva por 5 min. Adicione sardinha em pedaços e ervilha. Junte a farinha aos poucos, mexendo até desgrudar da panela. Decore uma forma de furo com ovo, despeje o cuscuz, aperte e desenforme após 15 min.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "40 min",
+   "cook": "",
+   "steps": [
+    "Refogue a cebola no óleo, junte o molho, 300 ml de água e o sal. Ferva por 5 min.",
+    "Adicione sardinha em pedaços e ervilha.",
+    "Junte a farinha aos poucos, mexendo até desgrudar da panela.",
+    "Decore uma forma de furo com ovo, despeje o cuscuz, aperte e desenforme após 15 min."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-bolinho-de-arroz-com-ervas",
+  "menu": "economico",
+  "number": 8,
+  "name": "Bolinho de Arroz com Ervas",
+  "description": "Aproveita a sobra de arroz do dia anterior em bolinhos crocantes para petiscar.",
+  "kind": "salgado",
+  "category": "Entradas",
+  "role": "entrada",
+  "yieldText": "20 unidades",
+  "basePortions": 10,
+  "ingredients": [
+   {
+    "name": "Arroz cozido",
+    "qty": 400.0,
+    "unit": "g",
+    "note": "sobra",
+    "group": null
+   },
+   {
+    "name": "Ovo",
+    "qty": 1.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Farinha de trigo",
+    "qty": 4.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Queijo ralado",
+    "qty": 50.0,
+    "unit": "g",
+    "note": "opcional",
+    "group": null
+   },
+   {
+    "name": "Salsinha e cebolinha",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": "picadas",
+    "group": null
+   },
+   {
+    "name": "Óleo",
+    "qty": 200.0,
+    "unit": "ml",
+    "note": "para fritar",
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": "a gosto",
+    "group": null
+   }
+  ],
+  "method": "Misture arroz, ovo, farinha, queijo, ervas e sal até dar liga. Modele bolinhos com 2 colheres. Frite em óleo quente até dourar e escorra em papel absorvente.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 20 unidades.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "30 min",
+   "cook": "",
+   "steps": [
+    "Misture arroz, ovo, farinha, queijo, ervas e sal até dar liga.",
+    "Modele bolinhos com 2 colheres.",
+    "Frite em óleo quente até dourar e escorra em papel absorvente."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-pate-de-cenoura-cozida",
+  "menu": "economico",
+  "number": 9,
+  "name": "Patê de Cenoura Cozida",
+  "description": "Patê colorido e muito barato, feito só com cenoura e temperos.",
+  "kind": "salgado",
+  "category": "Entradas",
+  "role": "entrada",
+  "yieldText": "6 porções",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Cenoura",
+    "qty": 400.0,
+    "unit": "g",
+    "note": "cozida",
+    "group": null
+   },
+   {
+    "name": "Maionese",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Alho",
+    "qty": 1.0,
+    "unit": "dente",
+    "note": "pequeno",
+    "group": null
+   },
+   {
+    "name": "Azeite",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": "ou óleo",
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": "a gosto",
+    "group": null
+   },
+   {
+    "name": "Páprica",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": "ou colorau",
+    "group": null
+   }
+  ],
+  "method": "Bata a cenoura cozida com maionese, alho, azeite, sal e páprica até ficar cremoso. Leve a geladeira por 20 min. Sirva com torradas, pão ou palitos de pepino e cenoura.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "25 min",
+   "cook": "",
+   "steps": [
+    "Bata a cenoura cozida com maionese, alho, azeite, sal e páprica até ficar cremoso.",
+    "Leve a geladeira por 20 min.",
+    "Sirva com torradas, pão ou palitos de pepino e cenoura."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-salada-de-grao-de-bico-com-legumes",
+  "menu": "economico",
+  "number": 10,
+  "name": "Salada de Grão-de-Bico com Legumes",
+  "description": "Salada que rende, sacia e pode ser feita na véspera para economizar tempo.",
+  "kind": "salgado",
+  "category": "Entradas",
+  "role": "salada",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Grão-de-bico seco",
+    "qty": 250.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Tomate",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "picado",
+    "group": null
+   },
+   {
+    "name": "Cebola roxa",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "ou comum picada",
+    "group": null
+   },
+   {
+    "name": "Pimentão",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "picado",
+    "group": null
+   },
+   {
+    "name": "Azeite",
+    "qty": 3.0,
+    "unit": "colher-sopa",
+    "note": "ou óleo",
+    "group": null
+   },
+   {
+    "name": "Vinagre",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": "a gosto",
+    "group": null
+   },
+   {
+    "name": "Salsinha",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": "picada",
+    "group": null
+   }
+  ],
+  "method": "Deixe o grão-de-bico de molho por 8 horas e cozinhe na pressão por 20 min. Escorra. Misture ainda morno com tomate, cebola e pimentão. Tempere com azeite, vinagre, sal e salsinha. Sirva fria.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "30 min + demolho",
+   "cook": "",
+   "steps": [
+    "Deixe o grão-de-bico de molho por 8 horas e cozinhe na pressão por 20 min. Escorra.",
+    "Misture ainda morno com tomate, cebola e pimentão.",
+    "Tempere com azeite, vinagre, sal e salsinha. Sirva fria."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-canape-de-ovo-com-maionese-temperada",
+  "menu": "economico",
+  "number": 11,
+  "name": "Canapé de Ovo com Maionese Temperada",
+  "description": "Canapé simples e bonito, com ingrediente que quase toda casa já tem.",
+  "kind": "salgado",
+  "category": "Entradas",
+  "role": "salada",
+  "yieldText": "12 unidades",
+  "basePortions": 12,
+  "ingredients": [
+   {
+    "name": "Ovo",
+    "qty": 4.0,
+    "unit": "un",
+    "note": "cozido",
+    "group": null
+   },
+   {
+    "name": "Maionese",
+    "qty": 3.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Mostarda",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Pão de forma sem casca",
+    "qty": 6.0,
+    "unit": "fatia",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cebolinha",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": "picada",
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": "a gosto",
+    "group": null
+   }
+  ],
+  "method": "Amasse os ovos com garfo e misture maionese, mostarda e sal. Corte cada fatia de pão em 2 triângulos e torre levemente. Cubra com o creme de ovo e salpique cebolinha.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 12 unidades.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "20 min",
+   "cook": "",
+   "steps": [
+    "Amasse os ovos com garfo e misture maionese, mostarda e sal.",
+    "Corte cada fatia de pão em 2 triângulos e torre levemente.",
+    "Cubra com o creme de ovo e salpique cebolinha."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-tabua-economica-de-frios-e-frutas",
+  "menu": "economico",
+  "number": 12,
+  "name": "Tábua Econômica de Frios e Frutas",
+  "description": "Tábua montada com poucos itens, usando frutas da época para encher e decorar.",
+  "kind": "salgado",
+  "category": "Entradas",
+  "role": "entrada",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Presunto",
+    "qty": 200.0,
+    "unit": "g",
+    "note": "fatiado enrolado",
+    "group": null
+   },
+   {
+    "name": "Queijo mussarela",
+    "qty": 200.0,
+    "unit": "g",
+    "note": "ou prato em cubos",
+    "group": null
+   },
+   {
+    "name": "Uva",
+    "qty": 1.0,
+    "unit": "cacho",
+    "note": "300 g",
+    "group": null
+   },
+   {
+    "name": "Maçã",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "fatiada",
+    "group": null
+   },
+   {
+    "name": "Azeitona verde",
+    "qty": 100.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Torrada",
+    "qty": 8.0,
+    "unit": "un",
+    "note": "ou pão fatiado",
+    "group": null
+   }
+  ],
+  "method": "Enrole o presunto e corte o queijo em cubos. Monte em uma tábua alternando frios, uvas, maçã e azeitonas. Complete com torradas ao redor e sirva em seguida para a fruta não escurecer.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "15 min",
+   "cook": "",
+   "steps": [
+    "Enrole o presunto e corte o queijo em cubos.",
+    "Monte em uma tábua alternando frios, uvas, maçã e azeitonas.",
+    "Complete com torradas ao redor e sirva em seguida para a fruta não escurecer."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-frango-assado-natalino-com-laranja",
+  "menu": "economico",
+  "number": 13,
+  "name": "Frango Assado Natalino com Laranja",
+  "description": "Substitui o peru com o mesmo clima natalino: frango inteiro dourado com laranja e ervas.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Frango",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "inteiro, cerca de 2 kg",
+    "group": null
+   },
+   {
+    "name": "Laranja",
+    "qty": 2.0,
+    "unit": "un",
+    "note": "suco e fatias",
+    "group": null
+   },
+   {
+    "name": "Alho",
+    "qty": 4.0,
+    "unit": "dente",
+    "note": "amassado",
+    "group": null
+   },
+   {
+    "name": "Manteiga",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": "ou margarina",
+    "group": null
+   },
+   {
+    "name": "Páprica",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": "a gosto",
+    "group": null
+   },
+   {
+    "name": "Cebola",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "em fatias",
+    "group": null
+   }
+  ],
+  "method": "Tempere o frango com alho, páprica, sal e suco de 1 laranja. Deixe por 30 min. Coloque a cebola e fatias de laranja dentro e por baixo do frango. Passe manteiga na pele. Asse a 200°C por 1 h 20 min, regando 2 vezes com o caldo da forma. Descanse 10 min antes de fatiar.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "1 h 40 min",
+   "cook": "",
+   "steps": [
+    "Tempere o frango com alho, páprica, sal e suco de 1 laranja. Deixe por 30 min.",
+    "Coloque a cebola e fatias de laranja dentro e por baixo do frango. Passe manteiga na pele.",
+    "Asse a 200°C por 1 h 20 min, regando 2 vezes com o caldo da forma.",
+    "Descanse 10 min antes de fatiar."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-pernil-assado-fatiado-com-cebola",
+  "menu": "economico",
+  "number": 14,
+  "name": "Pernil Assado Fatiado com Cebola",
+  "description": "Pernil menor, fatiado fino, rende muito e fica com cara de prato principal de festa.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "10 porções",
+  "basePortions": 10,
+  "ingredients": [
+   {
+    "name": "Pernil de porco",
+    "qty": 2.0,
+    "unit": "kg",
+    "note": "sem osso",
+    "group": null
+   },
+   {
+    "name": "Alho",
+    "qty": 4.0,
+    "unit": "dente",
+    "note": "amassado",
+    "group": null
+   },
+   {
+    "name": "Cebola",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "grande picada",
+    "group": null
+   },
+   {
+    "name": "Vinagre",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Colorau",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": "a gosto",
+    "group": null
+   },
+   {
+    "name": "Cebola",
+    "qty": 2.0,
+    "unit": "un",
+    "note": "em rodelas para finalizar",
+    "group": null
+   }
+  ],
+  "method": "Tempere o pernil com alho, cebola picada, vinagre, colorau e sal. Deixe de véspera se possível. Asse coberto com papel-alumínio a 180°C por 2 horas. Retire o papel, doure por 20 min, fatie e cubra com cebolas douradas no caldo da forma.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 10 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "2 h 30 min",
+   "cook": "",
+   "steps": [
+    "Tempere o pernil com alho, cebola picada, vinagre, colorau e sal. Deixe de véspera se possível.",
+    "Asse coberto com papel-alumínio a 180°C por 2 horas.",
+    "Retire o papel, doure por 20 min, fatie e cubra com cebolas douradas no caldo da forma."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-lombo-de-porco-com-abacaxi",
+  "menu": "economico",
+  "number": 15,
+  "name": "Lombo de Porco com Abacaxi",
+  "description": "Lombo acessível com abacaxi em calda ou fresco, no estilo agridoce tradicional.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Lombo de porco",
+    "qty": 1.2,
+    "unit": "kg",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Alho",
+    "qty": 3.0,
+    "unit": "dente",
+    "note": "amassado",
+    "group": null
+   },
+   {
+    "name": "Mostarda",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Abacaxi",
+    "qty": 4.0,
+    "unit": "fatia",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Calda do abacaxi",
+    "qty": 100.0,
+    "unit": "ml",
+    "note": "ou suco",
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": "a gosto",
+    "group": null
+   }
+  ],
+  "method": "Tempere o lombo com alho, mostarda e sal por 30 min. Sele em panela quente por todos os lados. Transfira para forma, cubra com abacaxi e calda, e asse a 190°C por 1 hora, fatiando ao final.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "1 h 30 min",
+   "cook": "",
+   "steps": [
+    "Tempere o lombo com alho, mostarda e sal por 30 min.",
+    "Sele em panela quente por todos os lados.",
+    "Transfira para forma, cubra com abacaxi e calda, e asse a 190°C por 1 hora, fatiando ao final."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-frango-grande-temperado-estilo-chester",
+  "menu": "economico",
+  "number": 16,
+  "name": "Frango Grande Temperado Estilo Chester",
+  "description": "Frango maior bem temperado, servido inteiro como ave natalina econômica.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Frango",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "grande, cerca de 2,5 kg",
+    "group": null
+   },
+   {
+    "name": "Maionese",
+    "qty": 3.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Alho",
+    "qty": 3.0,
+    "unit": "dente",
+    "note": "amassado",
+    "group": null
+   },
+   {
+    "name": "Páprica defumada",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": "ou comum",
+    "group": null
+   },
+   {
+    "name": "Limão",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "suco",
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": "a gosto",
+    "group": null
+   }
+  ],
+  "method": "Misture maionese, alho, páprica, limão e sal e passe por todo o frango, inclusive sob a pele. Deixe marinar por 1 hora na geladeira. Asse a 190°C por 1 h 30 min, coberto na primeira metade e aberto para dourar no final.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "1 h 50 min",
+   "cook": "",
+   "steps": [
+    "Misture maionese, alho, páprica, limão e sal e passe por todo o frango, inclusive sob a pele.",
+    "Deixe marinar por 1 hora na geladeira.",
+    "Asse a 190°C por 1 h 30 min, coberto na primeira metade e aberto para dourar no final."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-rocambole-de-carne-moida-recheado",
+  "menu": "economico",
+  "number": 17,
+  "name": "Rocambole de Carne Moída Recheado",
+  "description": "Carne moída rende, recheia e fatia bonito para a mesa da ceia.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Carne moída",
+    "qty": 800.0,
+    "unit": "g",
+    "note": "patinho ou acém",
+    "group": null
+   },
+   {
+    "name": "Ovo",
+    "qty": 1.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Farinha de rosca",
+    "qty": 4.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Presunto",
+    "qty": 150.0,
+    "unit": "g",
+    "note": "fatiado",
+    "group": null
+   },
+   {
+    "name": "Mussarela",
+    "qty": 150.0,
+    "unit": "g",
+    "note": "fatiada",
+    "group": null
+   },
+   {
+    "name": "Cenoura",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "ralada",
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": "a gosto",
+    "group": null
+   }
+  ],
+  "method": "Misture carne, ovo, farinha de rosca e sal. Abra sobre plástico em retângulo, recheie com presunto, queijo e cenoura e enrole. Asse a 200°C por 40 min. Descanse 10 min e fatie.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "1 h",
+   "cook": "",
+   "steps": [
+    "Misture carne, ovo, farinha de rosca e sal.",
+    "Abra sobre plástico em retângulo, recheie com presunto, queijo e cenoura e enrole.",
+    "Asse a 200°C por 40 min. Descanse 10 min e fatie."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-escondidinho-de-frango-com-mandioca",
+  "menu": "economico",
+  "number": 18,
+  "name": "Escondidinho de Frango com Mandioca",
+  "description": "Purê de mandioca, que cozinha rápido e custa menos, com frango desfiado temperado.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Mandioca cozida",
+    "qty": 800.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Peito de frango cozido",
+    "qty": 500.0,
+    "unit": "g",
+    "note": "e desfiado",
+    "group": null
+   },
+   {
+    "name": "Cebola",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "picada",
+    "group": null
+   },
+   {
+    "name": "Tomate",
+    "qty": 2.0,
+    "unit": "un",
+    "note": "picado",
+    "group": null
+   },
+   {
+    "name": "Leite",
+    "qty": 100.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Manteiga",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": "ou margarina",
+    "group": null
+   },
+   {
+    "name": "Queijo ralado",
+    "qty": 100.0,
+    "unit": "g",
+    "note": "ou mussarela",
+    "group": null
+   },
+   {
+    "name": "Óleo",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": "a gosto",
+    "group": null
+   }
+  ],
+  "method": "Refogue cebola, tomate e frango no óleo e acerte o sal. Amasse a mandioca com leite, manteiga e sal até virar purê. Monte frango, purê e queijo em refratário e gratine a 200°C por 15 min.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "50 min",
+   "cook": "",
+   "steps": [
+    "Refogue cebola, tomate e frango no óleo e acerte o sal.",
+    "Amasse a mandioca com leite, manteiga e sal até virar purê.",
+    "Monte frango, purê e queijo em refratário e gratine a 200°C por 15 min."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-arroz-natalino-com-cenoura-e-uva-passa",
+  "menu": "economico",
+  "number": 19,
+  "name": "Arroz Natalino com Cenoura e Uva-Passa",
+  "description": "Arroz festivo e colorido, sem castanhas caras, para acompanhar todas as carnes.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "acompanhamento",
+  "yieldText": "10 porções",
+  "basePortions": 10,
+  "ingredients": [
+   {
+    "name": "Arroz branco",
+    "qty": 500.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cenoura",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "ralada",
+    "group": null
+   },
+   {
+    "name": "Cebola",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "picada",
+    "group": null
+   },
+   {
+    "name": "Uva-passa",
+    "qty": 100.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Óleo",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Água",
+    "qty": 1.0,
+    "unit": "l",
+    "note": "quente",
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": "a gosto",
+    "group": null
+   },
+   {
+    "name": "Salsinha",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": "picada",
+    "group": null
+   }
+  ],
+  "method": "Refogue cebola e cenoura no óleo por 3 min. Adicione o arroz, refogue 1 min e junte a água e o sal. Cozinhe até secar, misture uva-passa e salsinha e abafe por 10 min.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 10 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "30 min",
+   "cook": "",
+   "steps": [
+    "Refogue cebola e cenoura no óleo por 3 min.",
+    "Adicione o arroz, refogue 1 min e junte a água e o sal.",
+    "Cozinhe até secar, misture uva-passa e salsinha e abafe por 10 min."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-arroz-de-forno-cremoso",
+  "menu": "economico",
+  "number": 20,
+  "name": "Arroz de Forno Cremoso",
+  "description": "Aproveita sobras de arroz e frango e vira prato principal completo no refratário.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "acompanhamento",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Arroz cozido",
+    "qty": 600.0,
+    "unit": "g",
+    "note": "sobra",
+    "group": null
+   },
+   {
+    "name": "Frango",
+    "qty": 300.0,
+    "unit": "g",
+    "note": "ou presunto picado",
+    "group": null
+   },
+   {
+    "name": "Milho e ervilha",
+    "qty": 1.0,
+    "unit": "lata",
+    "note": "170 g",
+    "group": null
+   },
+   {
+    "name": "Creme de leite",
+    "qty": 200.0,
+    "unit": "g",
+    "note": "1 caixinha",
+    "group": null
+   },
+   {
+    "name": "Mussarela",
+    "qty": 150.0,
+    "unit": "g",
+    "note": "fatiada, ou ralada",
+    "group": null
+   },
+   {
+    "name": "Molho de tomate",
+    "qty": 3.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Misture arroz, frango, milho e ervilha, creme de leite e molho. Passe para um refratário e cubra com mussarela. Asse a 200°C por 20 min até gratinar.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "40 min",
+   "cook": "",
+   "steps": [
+    "Misture arroz, frango, milho e ervilha, creme de leite e molho.",
+    "Passe para um refratário e cubra com mussarela.",
+    "Asse a 200°C por 20 min até gratinar."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-fricasse-de-frango-economico",
+  "menu": "economico",
+  "number": 21,
+  "name": "Fricassé de Frango Econômico",
+  "description": "Fricassé com creme de milho de liquidificador, sem requeijão caro.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Peito de frango cozido",
+    "qty": 600.0,
+    "unit": "g",
+    "note": "e desfiado",
+    "group": null
+   },
+   {
+    "name": "Milho verde",
+    "qty": 1.0,
+    "unit": "lata",
+    "note": "170 g",
+    "group": null
+   },
+   {
+    "name": "Leite",
+    "qty": 200.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Creme de leite",
+    "qty": 200.0,
+    "unit": "g",
+    "note": "1 caixinha",
+    "group": null
+   },
+   {
+    "name": "Cebola",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "picada",
+    "group": null
+   },
+   {
+    "name": "Batata palha caseira",
+    "qty": 100.0,
+    "unit": "g",
+    "note": "ou pronta",
+    "group": null
+   },
+   {
+    "name": "Óleo",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": "a gosto",
+    "group": null
+   }
+  ],
+  "method": "Bata milho, leite e creme de leite no liquidificador. Refogue a cebola no óleo, junte o frango e o creme batido e cozinhe por 8 min. Passe para refratário, cubra com batata palha e leve ao forno por 10 min.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "45 min",
+   "cook": "",
+   "steps": [
+    "Bata milho, leite e creme de leite no liquidificador.",
+    "Refogue a cebola no óleo, junte o frango e o creme batido e cozinhe por 8 min.",
+    "Passe para refratário, cubra com batata palha e leve ao forno por 10 min."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-strogonoff-de-frango-para-a-ceia",
+  "menu": "economico",
+  "number": 22,
+  "name": "Strogonoff de Frango para a Ceia",
+  "description": "Prato que rende, agrada crianças e usa frango no lugar de carne bovina.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Peito de frango",
+    "qty": 700.0,
+    "unit": "g",
+    "note": "em tiras",
+    "group": null
+   },
+   {
+    "name": "Cebola",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "picada",
+    "group": null
+   },
+   {
+    "name": "Ketchup",
+    "qty": 3.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Mostarda",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Creme de leite",
+    "qty": 200.0,
+    "unit": "g",
+    "note": "1 caixinha",
+    "group": null
+   },
+   {
+    "name": "Óleo",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": "a gosto",
+    "group": null
+   }
+  ],
+  "method": "Doure o frango no óleo em fogo alto e reserve. Refogue a cebola, volte o frango e junte ketchup e mostarda. Desligue o fogo, misture o creme de leite e sirva com arroz e batata palha.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "35 min",
+   "cook": "",
+   "steps": [
+    "Doure o frango no óleo em fogo alto e reserve.",
+    "Refogue a cebola, volte o frango e junte ketchup e mostarda.",
+    "Desligue o fogo, misture o creme de leite e sirva com arroz e batata palha."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-tilapia-assada-com-legumes",
+  "menu": "economico",
+  "number": 23,
+  "name": "Tilápia Assada com Legumes",
+  "description": "Peixe acessível assado na mesma forma dos legumes, sem fritura e sem sujeira.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "6 porções",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Filé de tilápia",
+    "qty": 800.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Batata",
+    "qty": 2.0,
+    "unit": "un",
+    "note": "em rodelas",
+    "group": null
+   },
+   {
+    "name": "Cebola",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "em rodelas",
+    "group": null
+   },
+   {
+    "name": "Tomate",
+    "qty": 2.0,
+    "unit": "un",
+    "note": "em rodelas",
+    "group": null
+   },
+   {
+    "name": "Azeite",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": "ou óleo",
+    "group": null
+   },
+   {
+    "name": "Limão",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "suco",
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": "a gosto",
+    "group": null
+   }
+  ],
+  "method": "Tempere o peixe com limão e sal por 15 min. Monte batata, cebola e tomate em forma untada e coloque o peixe por cima. Regue com azeite e asse a 200°C por 30 min.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "45 min",
+   "cook": "",
+   "steps": [
+    "Tempere o peixe com limão e sal por 15 min.",
+    "Monte batata, cebola e tomate em forma untada e coloque o peixe por cima.",
+    "Regue com azeite e asse a 200°C por 30 min."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-bacalhoada-economica-de-merluza",
+  "menu": "economico",
+  "number": 24,
+  "name": "Bacalhoada Econômica de Merluza",
+  "description": "Todo o sabor da bacalhoada tradicional usando merluza ou polaca, bem mais baratos.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Filé de merluza",
+    "qty": 800.0,
+    "unit": "g",
+    "note": "ou polaca",
+    "group": null
+   },
+   {
+    "name": "Batata em rodelas cozida",
+    "qty": 600.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cebola",
+    "qty": 2.0,
+    "unit": "un",
+    "note": "em rodelas",
+    "group": null
+   },
+   {
+    "name": "Tomate",
+    "qty": 2.0,
+    "unit": "un",
+    "note": "em rodelas",
+    "group": null
+   },
+   {
+    "name": "Azeitona",
+    "qty": 100.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Ovo",
+    "qty": 3.0,
+    "unit": "un",
+    "note": "cozido em rodelas",
+    "group": null
+   },
+   {
+    "name": "Azeite",
+    "qty": 4.0,
+    "unit": "colher-sopa",
+    "note": "ou óleo",
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": "a gosto",
+    "group": null
+   }
+  ],
+  "method": "Monte camadas de batata, peixe, cebola e tomate em refratário. Regue com azeite, tempere com sal e asse a 190°C por 30 min. Finalize com ovo cozido e azeitonas.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "50 min",
+   "cook": "",
+   "steps": [
+    "Monte camadas de batata, peixe, cebola e tomate em refratário.",
+    "Regue com azeite, tempere com sal e asse a 190°C por 30 min.",
+    "Finalize com ovo cozido e azeitonas."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-presunto-cozido-com-molho-agridoce",
+  "menu": "economico",
+  "number": 25,
+  "name": "Presunto Cozido com Molho Agridoce",
+  "description": "Versão pequena e econômica do tender, com presunto cozido e molho de laranja.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "6 porções",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Presunto",
+    "qty": 800.0,
+    "unit": "g",
+    "note": "cozido em peça",
+    "group": null
+   },
+   {
+    "name": "Suco de laranja",
+    "qty": 1.0,
+    "unit": "xicara",
+    "note": "240 ml",
+    "group": null
+   },
+   {
+    "name": "Açúcar mascavo",
+    "qty": 3.0,
+    "unit": "colher-sopa",
+    "note": "ou comum",
+    "group": null
+   },
+   {
+    "name": "Mostarda",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cravo-da-índia",
+    "qty": 10.0,
+    "unit": "un",
+    "note": "opcional",
+    "group": null
+   }
+  ],
+  "method": "Faça cortes superficiais em losangos no presunto e espete os cravos. Misture suco, açúcar e mostarda e regue a peça. Asse a 190°C por 30 min, regando a cada 10 min até caramelizar.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "40 min",
+   "cook": "",
+   "steps": [
+    "Faça cortes superficiais em losangos no presunto e espete os cravos.",
+    "Misture suco, açúcar e mostarda e regue a peça.",
+    "Asse a 190°C por 30 min, regando a cada 10 min até caramelizar."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-lasanha-de-frango-com-molho-branco",
+  "menu": "economico",
+  "number": 26,
+  "name": "Lasanha de Frango com Molho Branco",
+  "description": "Lasanha de frango, mais barata que a de carne e presunto em grande quantidade.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Massa para lasanha",
+    "qty": 500.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Frango cozido",
+    "qty": 500.0,
+    "unit": "g",
+    "note": "e desfiado temperado",
+    "group": null
+   },
+   {
+    "name": "Leite",
+    "qty": 700.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Farinha de trigo",
+    "qty": 3.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Manteiga",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": "ou margarina",
+    "group": null
+   },
+   {
+    "name": "Mussarela",
+    "qty": 200.0,
+    "unit": "g",
+    "note": "fatiada",
+    "group": null
+   },
+   {
+    "name": "Queijo ralado",
+    "qty": 50.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": "a gosto",
+    "group": null
+   }
+  ],
+  "method": "Derreta a manteiga, junte a farinha e cozinhe 1 min. Adicione o leite aos poucos até engrossar e tempere. Monte camadas de molho, massa, frango e mussarela. Finalize com molho e queijo ralado e asse a 200°C por 30 min.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "1 h",
+   "cook": "",
+   "steps": [
+    "Derreta a manteiga, junte a farinha e cozinhe 1 min. Adicione o leite aos poucos até engrossar e tempere.",
+    "Monte camadas de molho, massa, frango e mussarela.",
+    "Finalize com molho e queijo ralado e asse a 200°C por 30 min."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-nhoque-de-batata-com-molho-de-tomate",
+  "menu": "economico",
+  "number": 27,
+  "name": "Nhoque de Batata com Molho de Tomate",
+  "description": "Massa caseira barata, feita só com batata, farinha e ovo, para variar o cardápio.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "6 porções",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Batata cozida",
+    "qty": 800.0,
+    "unit": "g",
+    "note": "e amassada",
+    "group": null
+   },
+   {
+    "name": "Farinha de trigo",
+    "qty": 200.0,
+    "unit": "g",
+    "note": "aproximadamente",
+    "group": null
+   },
+   {
+    "name": "Ovo",
+    "qty": 1.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Molho de tomate",
+    "qty": 500.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Queijo ralado",
+    "qty": 50.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": "a gosto",
+    "group": null
+   }
+  ],
+  "method": "Misture batata fria, ovo, sal e farinha até formar massa macia. Faça rolinhos, corte em pedaços de 2 cm e cozinhe em água fervente até subirem. Escorra, cubra com molho quente e queijo ralado.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "1 h",
+   "cook": "",
+   "steps": [
+    "Misture batata fria, ovo, sal e farinha até formar massa macia.",
+    "Faça rolinhos, corte em pedaços de 2 cm e cozinhe em água fervente até subirem.",
+    "Escorra, cubra com molho quente e queijo ralado."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-torta-salgada-de-liquidificador-de-frango",
+  "menu": "economico",
+  "number": 28,
+  "name": "Torta Salgada de Liquidificador de Frango",
+  "description": "Torta prática que usa sobras, rende muito e pode ser feita na véspera.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "10 porções",
+  "basePortions": 10,
+  "ingredients": [
+   {
+    "name": "Ovo",
+    "qty": 3.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Leite",
+    "qty": 360.0,
+    "unit": "ml",
+    "note": "1 e 1/2 xícara",
+    "group": null
+   },
+   {
+    "name": "Óleo",
+    "qty": 120.0,
+    "unit": "ml",
+    "note": "1/2 xícara",
+    "group": null
+   },
+   {
+    "name": "Farinha de trigo",
+    "qty": 240.0,
+    "unit": "g",
+    "note": "2 xícaras",
+    "group": null
+   },
+   {
+    "name": "Fermento em pó",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Frango",
+    "qty": 400.0,
+    "unit": "g",
+    "note": "desfiado temperado",
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": "a gosto",
+    "group": null
+   }
+  ],
+  "method": "Bata ovo, leite, óleo, farinha e sal no liquidificador. Misture o fermento por último. Despeje metade em forma untada, espalhe o frango e cubra com o restante. Asse a 180°C por 35 min até dourar.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 10 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "55 min",
+   "cook": "",
+   "steps": [
+    "Bata ovo, leite, óleo, farinha e sal no liquidificador. Misture o fermento por último.",
+    "Despeje metade em forma untada, espalhe o frango e cubra com o restante.",
+    "Asse a 180°C por 35 min até dourar."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-galinhada-natalina-amarelinha",
+  "menu": "economico",
+  "number": 29,
+  "name": "Galinhada Natalina Amarelinha",
+  "description": "Galinhada caipira colorida com cúrcuma, feita em uma panela só e com frango em pedaços.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Frango",
+    "qty": 1.0,
+    "unit": "kg",
+    "note": "em pedaços, coxa e sobrecoxa",
+    "group": null
+   },
+   {
+    "name": "Arroz",
+    "qty": 400.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cebola",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "picada",
+    "group": null
+   },
+   {
+    "name": "Alho",
+    "qty": 3.0,
+    "unit": "dente",
+    "note": "amassado",
+    "group": null
+   },
+   {
+    "name": "Cúrcuma",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": "ou colorau",
+    "group": null
+   },
+   {
+    "name": "Água",
+    "qty": 1.0,
+    "unit": "l",
+    "note": "quente",
+    "group": null
+   },
+   {
+    "name": "Óleo",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": "a gosto",
+    "group": null
+   },
+   {
+    "name": "Cheiro-verde",
+    "qty": 3.0,
+    "unit": "colher-sopa",
+    "note": "picado",
+    "group": null
+   }
+  ],
+  "method": "Doure o frango no óleo até pegar cor. Junte cebola e alho, refogue e adicione arroz, cúrcuma e sal. Cubra com água quente e cozinhe até o arroz ficar macio. Finalize com cheiro-verde.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "1 h",
+   "cook": "",
+   "steps": [
+    "Doure o frango no óleo até pegar cor.",
+    "Junte cebola e alho, refogue e adicione arroz, cúrcuma e sal.",
+    "Cubra com água quente e cozinhe até o arroz ficar macio. Finalize com cheiro-verde."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-lentilha-da-prosperidade-com-legumes",
+  "menu": "economico",
+  "number": 30,
+  "name": "Lentilha da Prosperidade com Legumes",
+  "description": "Tradição de fartura para o Ano-Novo antecipada na ceia, barata e nutritiva no prato.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "acompanhamento",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Lentilha seca",
+    "qty": 400.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cenoura",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "em cubos",
+    "group": null
+   },
+   {
+    "name": "Cebola",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "picada",
+    "group": null
+   },
+   {
+    "name": "Alho",
+    "qty": 2.0,
+    "unit": "dente",
+    "note": "amassado",
+    "group": null
+   },
+   {
+    "name": "Louro",
+    "qty": 1.0,
+    "unit": "folha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Óleo",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": "a gosto",
+    "group": null
+   }
+  ],
+  "method": "Refogue cebola e alho no óleo. Adicione lentilha lavada, cenoura, louro e 1 litro de água. Cozinhe por 25 min até ficar macia, acerte o sal e sirva como acompanhamento ou prato principal leve.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "45 min",
+   "cook": "",
+   "steps": [
+    "Refogue cebola e alho no óleo.",
+    "Adicione lentilha lavada, cenoura, louro e 1 litro de água.",
+    "Cozinhe por 25 min até ficar macia, acerte o sal e sirva como acompanhamento ou prato principal leve."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-rabanada-assada-economica",
+  "menu": "economico",
+  "number": 31,
+  "name": "Rabanada Assada Econômica",
+  "description": "Rabanada de forno, sem fritura e sem desperdício de óleo, com pão amanhecido.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "12 unidades",
+  "basePortions": 12,
+  "ingredients": [
+   {
+    "name": "Pão francês amanhecido em fatias",
+    "qty": 6.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Leite",
+    "qty": 500.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Leite condensado -usar metade se preferir",
+    "qty": 395.0,
+    "unit": "g",
+    "note": "1 lata",
+    "group": null
+   },
+   {
+    "name": "Ovo",
+    "qty": 2.0,
+    "unit": "un",
+    "note": "batido",
+    "group": null
+   },
+   {
+    "name": "Açúcar",
+    "qty": 4.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Canela em pó",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Misture leite e leite condensado. Passe as fatias rapidamente nessa mistura e depois no ovo. Disponha em forma untada e asse a 200°C por 20 min, virando na metade. Polvilhe açúcar com canela ainda quente.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 12 unidades.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "35 min",
+   "cook": "",
+   "steps": [
+    "Misture leite e leite condensado. Passe as fatias rapidamente nessa mistura e depois no ovo.",
+    "Disponha em forma untada e asse a 200°C por 20 min, virando na metade.",
+    "Polvilhe açúcar com canela ainda quente."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-pave-simples-de-bolacha-maizena",
+  "menu": "economico",
+  "number": 32,
+  "name": "Pavê Simples de Bolacha Maizena",
+  "description": "Pavê clássico em camadas, com creme de confeiteiro simples e cobertura de claras ou creme.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "10 porções",
+  "basePortions": 10,
+  "ingredients": [
+   {
+    "name": "Bolacha maizena",
+    "qty": 400.0,
+    "unit": "g",
+    "note": "2 pacotes",
+    "group": null
+   },
+   {
+    "name": "Leite",
+    "qty": 1.0,
+    "unit": "l",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Leite condensado",
+    "qty": 395.0,
+    "unit": "g",
+    "note": "1 lata",
+    "group": null
+   },
+   {
+    "name": "Amido de milho",
+    "qty": 3.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Gema",
+    "qty": 2.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Creme de leite",
+    "qty": 200.0,
+    "unit": "g",
+    "note": "1 caixinha",
+    "group": null
+   },
+   {
+    "name": "Chocolate em pó",
+    "qty": 4.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Cozinhe leite, leite condensado, amido e gemas mexendo até engrossar. Monte camadas de bolacha umedecida em leite e creme. Misture creme de leite com chocolate, cubra e leve a geladeira por 4 horas.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 10 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "30 min + geladeira",
+   "cook": "",
+   "steps": [
+    "Cozinhe leite, leite condensado, amido e gemas mexendo até engrossar.",
+    "Monte camadas de bolacha umedecida em leite e creme.",
+    "Misture creme de leite com chocolate, cubra e leve a geladeira por 4 horas."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-manjar-branco-com-calda-de-ameixa",
+  "menu": "economico",
+  "number": 33,
+  "name": "Manjar Branco com Calda de Ameixa",
+  "description": "Manjar tradicional em forma pequena, com calda feita com pouca ameixa.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Leite",
+    "qty": 1.0,
+    "unit": "l",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Leite de coco",
+    "qty": 200.0,
+    "unit": "ml",
+    "note": "1 vidro",
+    "group": null
+   },
+   {
+    "name": "Amido de milho",
+    "qty": 6.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Açúcar",
+    "qty": 6.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Ameixa seca",
+    "qty": 100.0,
+    "unit": "g",
+    "note": "sem caroço",
+    "group": null
+   },
+   {
+    "name": "Água",
+    "qty": 240.0,
+    "unit": "ml",
+    "note": "1 xícara",
+    "group": null
+   },
+   {
+    "name": "Açúcar",
+    "qty": 4.0,
+    "unit": "colher-sopa",
+    "note": "para a calda",
+    "group": null
+   }
+  ],
+  "method": "Dissolva o amido no leite, junte leite de coco e açúcar e cozinhe mexendo até engrossar bem. Despeje em forma molhada e leve a geladeira por 4 horas. Ferva ameixa, água e açúcar por 10 min, esfrie e cubra o manjar desenformado.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "25 min + geladeira",
+   "cook": "",
+   "steps": [
+    "Dissolva o amido no leite, junte leite de coco e açúcar e cozinhe mexendo até engrossar bem.",
+    "Despeje em forma molhada e leve a geladeira por 4 horas.",
+    "Ferva ameixa, água e açúcar por 10 min, esfrie e cubra o manjar desenformado."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-pudim-de-leite-condensado",
+  "menu": "economico",
+  "number": 34,
+  "name": "Pudim de Leite Condensado",
+  "description": "Pudim pequeno, assado em banho-maria, o doce mais pedido da ceia.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Leite condensado",
+    "qty": 395.0,
+    "unit": "g",
+    "note": "1 lata",
+    "group": null
+   },
+   {
+    "name": "Leite",
+    "qty": 395.0,
+    "unit": "ml",
+    "note": "medida da lata",
+    "group": null
+   },
+   {
+    "name": "Ovo",
+    "qty": 3.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Açúcar",
+    "qty": 1.0,
+    "unit": "xicara",
+    "note": "para a calda, 180 g",
+    "group": null
+   },
+   {
+    "name": "Água",
+    "qty": 120.0,
+    "unit": "ml",
+    "note": "quente para a calda",
+    "group": null
+   }
+  ],
+  "method": "Caramelize o açúcar na forma, junte a água quente com cuidado e espalhe. Bata leite condensado, leite e ovos e despeje na forma. Asse em banho-maria a 180°C por 50 min. Gele por 4 horas e desenforme.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "1 h 10 min + geladeira",
+   "cook": "",
+   "steps": [
+    "Caramelize o açúcar na forma, junte a água quente com cuidado e espalhe.",
+    "Bata leite condensado, leite e ovos e despeje na forma.",
+    "Asse em banho-maria a 180°C por 50 min. Gele por 4 horas e desenforme."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-gelatina-mosaico-natalina",
+  "menu": "economico",
+  "number": 35,
+  "name": "Gelatina Mosaico Natalina",
+  "description": "Gelatina colorida em cubos, barata, rende muito e enfeita a mesa nas cores do Natal.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "10 porções",
+  "basePortions": 10,
+  "ingredients": [
+   {
+    "name": "Gelatina de morango",
+    "qty": 1.0,
+    "unit": "caixa",
+    "note": "25 g",
+    "group": null
+   },
+   {
+    "name": "Gelatina de limão",
+    "qty": 1.0,
+    "unit": "caixa",
+    "note": "25 g",
+    "group": null
+   },
+   {
+    "name": "Gelatina de abacaxi",
+    "qty": 1.0,
+    "unit": "caixa",
+    "note": "25 g",
+    "group": null
+   },
+   {
+    "name": "Leite condensado",
+    "qty": 395.0,
+    "unit": "g",
+    "note": "1 lata",
+    "group": null
+   },
+   {
+    "name": "Creme de leite",
+    "qty": 200.0,
+    "unit": "g",
+    "note": "1 caixinha",
+    "group": null
+   },
+   {
+    "name": "Gelatina sem sabor",
+    "qty": 1.0,
+    "unit": "envelope",
+    "note": "12 g",
+    "group": null
+   }
+  ],
+  "method": "Prepare cada gelatina com metade da água indicada e leve para firmar. Corte em cubos. Hidrate e dissolva a gelatina sem sabor e bata com leite condensado e creme de leite. Misture os cubos ao creme, passe para forma e gele por 4 horas.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 10 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "30 min + geladeira",
+   "cook": "",
+   "steps": [
+    "Prepare cada gelatina com metade da água indicada e leve para firmar. Corte em cubos.",
+    "Hidrate e dissolva a gelatina sem sabor e bata com leite condensado e creme de leite.",
+    "Misture os cubos ao creme, passe para forma e gele por 4 horas."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-salada-de-frutas-com-creme",
+  "menu": "economico",
+  "number": 36,
+  "name": "Salada de Frutas com Creme",
+  "description": "Frutas da época com creme simples, sobremesa leve para fechar a ceia pesada.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Banana",
+    "qty": 2.0,
+    "unit": "un",
+    "note": "em rodelas",
+    "group": null
+   },
+   {
+    "name": "Maçã",
+    "qty": 2.0,
+    "unit": "un",
+    "note": "picada",
+    "group": null
+   },
+   {
+    "name": "Manga",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "picada",
+    "group": null
+   },
+   {
+    "name": "Uva",
+    "qty": 200.0,
+    "unit": "g",
+    "note": "sem semente cortada ao meio",
+    "group": null
+   },
+   {
+    "name": "Laranja",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "suco",
+    "group": null
+   },
+   {
+    "name": "Creme de leite",
+    "qty": 200.0,
+    "unit": "g",
+    "note": "1 caixinha",
+    "group": null
+   },
+   {
+    "name": "Leite condensado",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": "ou açúcar",
+    "group": null
+   }
+  ],
+  "method": "Misture as frutas com o suco de laranja para não escurecer. Junte creme de leite e leite condensado e misture delicadamente. Leve a geladeira por 1 hora e sirva gelada.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "20 min",
+   "cook": "",
+   "steps": [
+    "Misture as frutas com o suco de laranja para não escurecer.",
+    "Junte creme de leite e leite condensado e misture delicadamente.",
+    "Leve a geladeira por 1 hora e sirva gelada."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-arroz-doce-cremoso",
+  "menu": "economico",
+  "number": 37,
+  "name": "Arroz Doce Cremoso",
+  "description": "Arroz doce de panela, com ingredientes que já estão na despensa.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Arroz branco",
+    "qty": 200.0,
+    "unit": "g",
+    "note": "1 xícara",
+    "group": null
+   },
+   {
+    "name": "Leite",
+    "qty": 1.0,
+    "unit": "l",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Água",
+    "qty": 240.0,
+    "unit": "ml",
+    "note": "1 xícara",
+    "group": null
+   },
+   {
+    "name": "Açúcar",
+    "qty": 6.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Canela em pau",
+    "qty": 1.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Canela em pó",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": "para polvilhar",
+    "group": null
+   }
+  ],
+  "method": "Cozinhe o arroz na água até quase secar. Adicione leite, açúcar e canela em pau e cozinhe em fogo baixo por 20 min, mexendo. Sirva morno ou gelado, polvilhado com canela.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "40 min",
+   "cook": "",
+   "steps": [
+    "Cozinhe o arroz na água até quase secar.",
+    "Adicione leite, açúcar e canela em pau e cozinhe em fogo baixo por 20 min, mexendo.",
+    "Sirva morno ou gelado, polvilhado com canela."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-bolo-de-cenoura-com-chocolate",
+  "menu": "economico",
+  "number": 38,
+  "name": "Bolo de Cenoura com Chocolate",
+  "description": "Bolo de liquidificador, barato e certeiro, com cobertura simples de chocolate.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "12 fatias",
+  "basePortions": 12,
+  "ingredients": [
+   {
+    "name": "Cenoura",
+    "qty": 3.0,
+    "unit": "un",
+    "note": "média, 300 g",
+    "group": null
+   },
+   {
+    "name": "Ovo",
+    "qty": 3.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Óleo",
+    "qty": 240.0,
+    "unit": "ml",
+    "note": "1 xícara",
+    "group": null
+   },
+   {
+    "name": "Açúcar",
+    "qty": 360.0,
+    "unit": "g",
+    "note": "2 xícaras",
+    "group": null
+   },
+   {
+    "name": "Farinha de trigo",
+    "qty": 300.0,
+    "unit": "g",
+    "note": "2 e 1/2 xícaras",
+    "group": null
+   },
+   {
+    "name": "Fermento em pó",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Chocolate em pó",
+    "qty": 4.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Açúcar",
+    "qty": 4.0,
+    "unit": "colher-sopa",
+    "note": "para cobertura",
+    "group": null
+   },
+   {
+    "name": "Manteiga",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": "para cobertura",
+    "group": null
+   }
+  ],
+  "method": "Bata cenoura, ovo, óleo e açúcar. Misture farinha e fermento. Asse em forma untada a 180°C por 35 min. Ferva chocolate, açúcar, manteiga e 4 colheres de leite ou água por 2 min e cubra o bolo.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 12 fatias.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "50 min",
+   "cook": "",
+   "steps": [
+    "Bata cenoura, ovo, óleo e açúcar. Misture farinha e fermento.",
+    "Asse em forma untada a 180°C por 35 min.",
+    "Ferva chocolate, açúcar, manteiga e 4 colheres de leite ou água por 2 min e cubra o bolo."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-torta-de-limao-com-bolacha",
+  "menu": "economico",
+  "number": 39,
+  "name": "Torta de Limão com Bolacha",
+  "description": "Base de bolacha triturada e creme de limão sem forno, feita com poucos ingredientes.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Bolacha maizena",
+    "qty": 200.0,
+    "unit": "g",
+    "note": "triturada",
+    "group": null
+   },
+   {
+    "name": "Manteiga",
+    "qty": 100.0,
+    "unit": "g",
+    "note": "ou margarina derretida",
+    "group": null
+   },
+   {
+    "name": "Leite condensado",
+    "qty": 395.0,
+    "unit": "g",
+    "note": "1 lata",
+    "group": null
+   },
+   {
+    "name": "Creme de leite",
+    "qty": 200.0,
+    "unit": "g",
+    "note": "1 caixinha",
+    "group": null
+   },
+   {
+    "name": "Suco de limão",
+    "qty": 120.0,
+    "unit": "ml",
+    "note": "1/2 xícara",
+    "group": null
+   },
+   {
+    "name": "Limão",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "raspas",
+    "group": null
+   }
+  ],
+  "method": "Misture bolacha e manteiga e forre o fundo de uma forma. Bata leite condensado, creme de leite e suco de limão até firmar. Cubra a base, salpique raspas e gele por 3 horas.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "25 min + geladeira",
+   "cook": "",
+   "steps": [
+    "Misture bolacha e manteiga e forre o fundo de uma forma.",
+    "Bata leite condensado, creme de leite e suco de limão até firmar.",
+    "Cubra a base, salpique raspas e gele por 3 horas."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-brigadeirao-economico-de-forno",
+  "menu": "economico",
+  "number": 40,
+  "name": "Brigadeirão Econômico de Forno",
+  "description": "Brigadeiro em forma de pudim, com 4 ingredientes e rendimento grande.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Leite condensado",
+    "qty": 395.0,
+    "unit": "g",
+    "note": "1 lata",
+    "group": null
+   },
+   {
+    "name": "Creme de leite",
+    "qty": 200.0,
+    "unit": "g",
+    "note": "1 caixinha",
+    "group": null
+   },
+   {
+    "name": "Ovo",
+    "qty": 3.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Chocolate em pó",
+    "qty": 1.0,
+    "unit": "xicara",
+    "note": "90 g",
+    "group": null
+   },
+   {
+    "name": "Chocolate granulado",
+    "qty": 3.0,
+    "unit": "colher-sopa",
+    "note": "para decorar",
+    "group": null
+   }
+  ],
+  "method": "Bata todos os ingredientes (exceto granulado) no liquidificador. Despeje em forma untada e asse em banho-maria a 180°C por 40 min. Gele por 3 horas, desenforme e cubra com granulado.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "50 min + geladeira",
+   "cook": "",
+   "steps": [
+    "Bata todos os ingredientes (exceto granulado) no liquidificador.",
+    "Despeje em forma untada e asse em banho-maria a 180°C por 40 min.",
+    "Gele por 3 horas, desenforme e cubra com granulado."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-creme-gelado-de-abacaxi",
+  "menu": "economico",
+  "number": 41,
+  "name": "Creme Gelado de Abacaxi",
+  "description": "Abacaxi cozido com creme simples, sobremesa refrescante para o calor de dezembro.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Abacaxi",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "picado",
+    "group": null
+   },
+   {
+    "name": "Açúcar",
+    "qty": 6.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Leite",
+    "qty": 500.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Amido de milho",
+    "qty": 3.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Leite condensado -usar metade",
+    "qty": 395.0,
+    "unit": "g",
+    "note": "200 g",
+    "group": null
+   },
+   {
+    "name": "Creme de leite",
+    "qty": 200.0,
+    "unit": "g",
+    "note": "1 caixinha",
+    "group": null
+   }
+  ],
+  "method": "Cozinhe o abacaxi com açúcar por 10 min e escorra, reservando a fruta. Faça um creme com leite, amido e leite condensado até engrossar. Misture o abacaxi e o creme de leite, passe para travessa e gele por 3 horas.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "30 min + geladeira",
+   "cook": "",
+   "steps": [
+    "Cozinhe o abacaxi com açúcar por 10 min e escorra, reservando a fruta.",
+    "Faça um creme com leite, amido e leite condensado até engrossar.",
+    "Misture o abacaxi e o creme de leite, passe para travessa e gele por 3 horas."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-panetone-economico-recheado-com-creme",
+  "menu": "economico",
+  "number": 42,
+  "name": "Panetone Econômico Recheado com Creme",
+  "description": "Panetone pronto simples transformado em sobremesa de festa com creme caseiro.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Panetone simples",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "400 g",
+    "group": null
+   },
+   {
+    "name": "Leite",
+    "qty": 500.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Amido de milho",
+    "qty": 3.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Leite condensado",
+    "qty": 200.0,
+    "unit": "g",
+    "note": "meia lata",
+    "group": null
+   },
+   {
+    "name": "Essência de baunilha",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": "opcional",
+    "group": null
+   },
+   {
+    "name": "Chocolate",
+    "qty": 50.0,
+    "unit": "g",
+    "note": "em pedaços, ou granulado",
+    "group": null
+   }
+  ],
+  "method": "Cozinhe leite, amido e leite condensado até engrossar. Junte a baunilha e esfrie. Corte a tampa do panetone, retire parte do miolo, recheie com creme e chocolate e feche. Leve a geladeira por 2 horas e sirva em fatias.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "25 min + geladeira",
+   "cook": "",
+   "steps": [
+    "Cozinhe leite, amido e leite condensado até engrossar. Junte a baunilha e esfrie.",
+    "Corte a tampa do panetone, retire parte do miolo, recheie com creme e chocolate e feche.",
+    "Leve a geladeira por 2 horas e sirva em fatias."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-doce-de-abobora-com-coco",
+  "menu": "economico",
+  "number": 43,
+  "name": "Doce de Abóbora com Coco",
+  "description": "Doce de colher tradicional, feito com abóbora barata e coco ralado de pacote.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Abóbora",
+    "qty": 800.0,
+    "unit": "g",
+    "note": "em cubos",
+    "group": null
+   },
+   {
+    "name": "Açúcar",
+    "qty": 200.0,
+    "unit": "g",
+    "note": "1 xícara",
+    "group": null
+   },
+   {
+    "name": "Coco",
+    "qty": 50.0,
+    "unit": "g",
+    "note": "ralado",
+    "group": null
+   },
+   {
+    "name": "Cravo-da-índia",
+    "qty": 3.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Canela em pau",
+    "qty": 1.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Cozinhe a abóbora com açúcar, cravo e canela em fogo baixo, mexendo e amassando. Quando desmanchar e soltar do fundo (cerca de 30 min), junte o coco. Cozinhe mais 5 min e sirva frio em potinhos.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "45 min",
+   "cook": "",
+   "steps": [
+    "Cozinhe a abóbora com açúcar, cravo e canela em fogo baixo, mexendo e amassando.",
+    "Quando desmanchar e soltar do fundo (cerca de 30 min), junte o coco.",
+    "Cozinhe mais 5 min e sirva frio em potinhos."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-mousse-de-maracuja-com-3-ingredientes",
+  "menu": "economico",
+  "number": 44,
+  "name": "Mousse de Maracujá com 3 Ingredientes",
+  "description": "Mousse rápida de liquidificador, sem gelatina e sem ir ao fogo.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "6 porções",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Leite condensado",
+    "qty": 395.0,
+    "unit": "g",
+    "note": "1 lata",
+    "group": null
+   },
+   {
+    "name": "Creme de leite",
+    "qty": 200.0,
+    "unit": "g",
+    "note": "1 caixinha",
+    "group": null
+   },
+   {
+    "name": "Suco concentrado de maracujá",
+    "qty": 240.0,
+    "unit": "ml",
+    "note": "1 xícara",
+    "group": null
+   },
+   {
+    "name": "Maracujá",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "polpa, para decorar, opcional",
+    "group": null
+   }
+  ],
+  "method": "Bata leite condensado, creme de leite e suco por 3 min até ficar cremoso e aerado. Passe para travessa ou tacinhas e gele por 3 horas. Decore com a polpa fresca na hora de servir.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "10 min + geladeira",
+   "cook": "",
+   "steps": [
+    "Bata leite condensado, creme de leite e suco por 3 min até ficar cremoso e aerado.",
+    "Passe para travessa ou tacinhas e gele por 3 horas.",
+    "Decore com a polpa fresca na hora de servir."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-banana-assada-com-canela",
+  "menu": "economico",
+  "number": 45,
+  "name": "Banana Assada com Canela",
+  "description": "Sobremesa quente, simples e sem desperdício, para servir com o creme ou sorvete se houver.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "6 porções",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Banana",
+    "qty": 6.0,
+    "unit": "un",
+    "note": "madura",
+    "group": null
+   },
+   {
+    "name": "Açúcar",
+    "qty": 3.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Canela em pó",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Manteiga",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": "ou margarina",
+    "group": null
+   }
+  ],
+  "method": "Corte as bananas ao meio no sentido do comprimento, com casca ou sem. Polvilhe açúcar com canela e distribua pedacinhos de manteiga. Asse a 200°C por 15 min até caramelizar levemente. Sirva morna.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "25 min",
+   "cook": "",
+   "steps": [
+    "Corte as bananas ao meio no sentido do comprimento, com casca ou sem.",
+    "Polvilhe açúcar com canela e distribua pedacinhos de manteiga.",
+    "Asse a 200°C por 15 min até caramelizar levemente. Sirva morna."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-suco-de-abacaxi-com-hortela",
+  "menu": "economico",
+  "number": 46,
+  "name": "Suco de Abacaxi com Hortelã",
+  "description": "Suco refrescante feito com a fruta inteira bem aproveitada, casca fervida opcional.",
+  "kind": "bebida",
+  "category": "Bebidas",
+  "role": "bebida",
+  "yieldText": "6 copos",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Abacaxi",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "maduro picado",
+    "group": null
+   },
+   {
+    "name": "Água",
+    "qty": 1.0,
+    "unit": "l",
+    "note": "gelada",
+    "group": null
+   },
+   {
+    "name": "Hortelã",
+    "qty": 10.0,
+    "unit": "folha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Açúcar",
+    "qty": 3.0,
+    "unit": "colher-sopa",
+    "note": "opcional",
+    "group": null
+   },
+   {
+    "name": "Gelo",
+    "qty": 2.0,
+    "unit": "xicara",
+    "note": "a gosto",
+    "group": null
+   }
+  ],
+  "method": "Bata abacaxi, água, hortelã e açúcar por 2 min. Coe se preferir, junte gelo e sirva em seguida. Para render mais, ferva a casca lavada em 500 ml de água por 10 min, esfrie e bata junto.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 copos.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "15 min",
+   "cook": "",
+   "steps": [
+    "Bata abacaxi, água, hortelã e açúcar por 2 min.",
+    "Coe se preferir, junte gelo e sirva em seguida.",
+    "Para render mais, ferva a casca lavada em 500 ml de água por 10 min, esfrie e bata junto."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-limonada-com-gengibre",
+  "menu": "economico",
+  "number": 47,
+  "name": "Limonada com Gengibre",
+  "description": "Limonada temperada, muito barata e com sabor de bebida de festa.",
+  "kind": "bebida",
+  "category": "Bebidas",
+  "role": "bebida",
+  "yieldText": "6 copos",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Limão",
+    "qty": 4.0,
+    "unit": "un",
+    "note": "suco",
+    "group": null
+   },
+   {
+    "name": "Água",
+    "qty": 1.0,
+    "unit": "l",
+    "note": "gelada",
+    "group": null
+   },
+   {
+    "name": "Gengibre",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": "ralado",
+    "group": null
+   },
+   {
+    "name": "Açúcar",
+    "qty": 4.0,
+    "unit": "colher-sopa",
+    "note": "ou adoçante a gosto",
+    "group": null
+   },
+   {
+    "name": "Gelo",
+    "qty": 2.0,
+    "unit": "xicara",
+    "note": "a gosto",
+    "group": null
+   }
+  ],
+  "method": "Misture o suco de limão com o gengibre e deixe descansar por 5 min. Coe, junte água e açúcar e misture bem. Sirva com bastante gelo e rodelas de limão.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 copos. Pimentas e temperos fortes aumentam menos que o resto, para não pesar no sabor; prove e ajuste.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "10 min",
+   "cook": "",
+   "steps": [
+    "Misture o suco de limão com o gengibre e deixe descansar por 5 min.",
+    "Coe, junte água e açúcar e misture bem.",
+    "Sirva com bastante gelo e rodelas de limão."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-suco-de-melancia-com-limao",
+  "menu": "economico",
+  "number": 48,
+  "name": "Suco de Melancia com Limão",
+  "description": "Melancia rende litros de suco sem precisar de muita água nem açúcar.",
+  "kind": "bebida",
+  "category": "Bebidas",
+  "role": "bebida",
+  "yieldText": "6 copos",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Melancia",
+    "qty": 800.0,
+    "unit": "g",
+    "note": "sem sementes picada",
+    "group": null
+   },
+   {
+    "name": "Limão",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "suco",
+    "group": null
+   },
+   {
+    "name": "Água",
+    "qty": 200.0,
+    "unit": "ml",
+    "note": "gelada",
+    "group": null
+   },
+   {
+    "name": "Gelo",
+    "qty": 2.0,
+    "unit": "xicara",
+    "note": "a gosto",
+    "group": null
+   },
+   {
+    "name": "Folhas de hortelã",
+    "qty": 6.0,
+    "unit": "un",
+    "note": "para decorar",
+    "group": null
+   }
+  ],
+  "method": "Bata melancia, suco de limão e água por 1 min. Sirva sem coar, com gelo e hortelã. Se a melancia estiver bem doce, não precisa adicionar açúcar.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 copos.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "10 min",
+   "cook": "",
+   "steps": [
+    "Bata melancia, suco de limão e água por 1 min.",
+    "Sirva sem coar, com gelo e hortelã.",
+    "Se a melancia estiver bem doce, não precisa adicionar açúcar."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-agua-aromatizada-de-laranja-e-canela",
+  "menu": "economico",
+  "number": 49,
+  "name": "Água Aromatizada de Laranja e Canela",
+  "description": "Água com cara de ponche, sem açúcar e sem custo, para a jarra ficar na mesa.",
+  "kind": "bebida",
+  "category": "Bebidas",
+  "role": "bebida",
+  "yieldText": "8 copos",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Laranja",
+    "qty": 2.0,
+    "unit": "un",
+    "note": "em rodelas",
+    "group": null
+   },
+   {
+    "name": "Canela em pau",
+    "qty": 1.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Água",
+    "qty": 1.5,
+    "unit": "l",
+    "note": "gelada",
+    "group": null
+   },
+   {
+    "name": "Hortelã",
+    "qty": 10.0,
+    "unit": "folha",
+    "note": "opcional",
+    "group": null
+   },
+   {
+    "name": "Gelo",
+    "qty": 2.0,
+    "unit": "xicara",
+    "note": "a gosto",
+    "group": null
+   }
+  ],
+  "method": "Coloque laranja, canela e hortelã em uma jarra grande. Complete com água e gelo e deixe descansar por 30 min na geladeira. Sirva gelada, repondo a água uma vez ao longo da noite.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 copos.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "10 min + descanso",
+   "cook": "",
+   "steps": [
+    "Coloque laranja, canela e hortelã em uma jarra grande.",
+    "Complete com água e gelo e deixe descansar por 30 min na geladeira.",
+    "Sirva gelada, repondo a água uma vez ao longo da noite."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-cha-gelado-de-hibisco-com-laranja",
+  "menu": "economico",
+  "number": 50,
+  "name": "Chá Gelado de Hibisco com Laranja",
+  "description": "Chá vermelho, cor de Natal, servido gelado com laranja.",
+  "kind": "bebida",
+  "category": "Bebidas",
+  "role": "bebida",
+  "yieldText": "6 copos",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Hibisco seco",
+    "qty": 3.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Água",
+    "qty": 1.0,
+    "unit": "l",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Laranja",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "em rodelas e suco",
+    "group": null
+   },
+   {
+    "name": "Açúcar",
+    "qty": 3.0,
+    "unit": "colher-sopa",
+    "note": "opcional",
+    "group": null
+   },
+   {
+    "name": "Gelo",
+    "qty": 2.0,
+    "unit": "xicara",
+    "note": "a gosto",
+    "group": null
+   }
+  ],
+  "method": "Ferva a água, desligue, junte o hibisco e abafe por 10 min. Coe. Adicione açúcar e o suco de laranja e leve a geladeira. Sirva com gelo e rodelas de laranja.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 copos.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "20 min + geladeira",
+   "cook": "",
+   "steps": [
+    "Ferva a água, desligue, junte o hibisco e abafe por 10 min. Coe.",
+    "Adicione açúcar e o suco de laranja e leve a geladeira.",
+    "Sirva com gelo e rodelas de laranja."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-vitamina-de-banana-com-aveia",
+  "menu": "economico",
+  "number": 51,
+  "name": "Vitamina de Banana com Aveia",
+  "description": "Vitamina cremosa que aproveita bananas maduras e sustenta como lanche da tarde da véspera.",
+  "kind": "bebida",
+  "category": "Bebidas",
+  "role": "bebida",
+  "yieldText": "4 copos",
+  "basePortions": 4,
+  "ingredients": [
+   {
+    "name": "Banana",
+    "qty": 3.0,
+    "unit": "un",
+    "note": "madura",
+    "group": null
+   },
+   {
+    "name": "Leite",
+    "qty": 600.0,
+    "unit": "ml",
+    "note": "gelado",
+    "group": null
+   },
+   {
+    "name": "Aveia em flocos",
+    "qty": 3.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Mel",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": "opcional, ou açúcar",
+    "group": null
+   },
+   {
+    "name": "Canela em pó",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Bata todos os ingredientes por 2 min até ficar cremoso. Sirva em seguida, polvilhada com canela. Para versão gelada, congele as bananas em rodelas antes de bater.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 4 copos.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "10 min",
+   "cook": "",
+   "steps": [
+    "Bata todos os ingredientes por 2 min até ficar cremoso.",
+    "Sirva em seguida, polvilhada com canela.",
+    "Para versão gelada, congele as bananas em rodelas antes de bater."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-suco-de-laranja-com-cenoura",
+  "menu": "economico",
+  "number": 52,
+  "name": "Suco de Laranja com Cenoura",
+  "description": "Suco colorido e nutritivo no copo, com cenoura barata rendendo junto com a laranja.",
+  "kind": "bebida",
+  "category": "Bebidas",
+  "role": "bebida",
+  "yieldText": "6 copos",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Laranja",
+    "qty": 6.0,
+    "unit": "un",
+    "note": "suco",
+    "group": null
+   },
+   {
+    "name": "Cenoura",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "média picada",
+    "group": null
+   },
+   {
+    "name": "Água",
+    "qty": 500.0,
+    "unit": "ml",
+    "note": "gelada",
+    "group": null
+   },
+   {
+    "name": "Açúcar",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": "opcional",
+    "group": null
+   },
+   {
+    "name": "Gelo",
+    "qty": 1.0,
+    "unit": "xicara",
+    "note": "a gosto",
+    "group": null
+   }
+  ],
+  "method": "Bata a cenoura com a água e coe. Misture ao suco de laranja espremido na hora, adoce se quiser. Sirva com gelo em seguida para manter a cor.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 copos.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "15 min",
+   "cook": "",
+   "steps": [
+    "Bata a cenoura com a água e coe.",
+    "Misture ao suco de laranja espremido na hora, adoce se quiser.",
+    "Sirva com gelo em seguida para manter a cor."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-ponche-sem-alcool-de-frutas",
+  "menu": "economico",
+  "number": 53,
+  "name": "Ponche sem Álcool de Frutas",
+  "description": "Ponche festivo sem álcool, com sucos prontos simples e frutas picadas.",
+  "kind": "bebida",
+  "category": "Bebidas",
+  "role": "bebida",
+  "yieldText": "10 copos",
+  "basePortions": 10,
+  "ingredients": [
+   {
+    "name": "Suco de uva integral",
+    "qty": 1.0,
+    "unit": "l",
+    "note": "ou de caixinha",
+    "group": null
+   },
+   {
+    "name": "Suco de laranja",
+    "qty": 500.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Água com gás",
+    "qty": 500.0,
+    "unit": "ml",
+    "note": "ou refrigerante de limão",
+    "group": null
+   },
+   {
+    "name": "Maçã",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "picada",
+    "group": null
+   },
+   {
+    "name": "Uva",
+    "qty": 1.0,
+    "unit": "cacho",
+    "note": "pequeno, cortada ao meio, 200 g",
+    "group": null
+   },
+   {
+    "name": "Laranja",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "em rodelas",
+    "group": null
+   },
+   {
+    "name": "Gelo",
+    "qty": 2.0,
+    "unit": "xicara",
+    "note": "a gosto",
+    "group": null
+   }
+  ],
+  "method": "Misture os sucos e as frutas picadas em uma jarra grande e gele por 1 hora. Na hora de servir, junte a água com gás e o gelo. Sirva em copos com um pouco da fruta em cada um.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 10 copos.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "15 min + geladeira",
+   "cook": "",
+   "steps": [
+    "Misture os sucos e as frutas picadas em uma jarra grande e gele por 1 hora.",
+    "Na hora de servir, junte a água com gás e o gelo.",
+    "Sirva em copos com um pouco da fruta em cada um."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-agua-aromatizada-de-pepino-e-limao",
+  "menu": "economico",
+  "number": 54,
+  "name": "Água Aromatizada de Pepino e Limão",
+  "description": "Água leve e refrescante, custo quase zero, ótima entre um prato e outro.",
+  "kind": "bebida",
+  "category": "Bebidas",
+  "role": "bebida",
+  "yieldText": "8 copos",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Pepino",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "em rodelas finas",
+    "group": null
+   },
+   {
+    "name": "Limão",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "em rodelas",
+    "group": null
+   },
+   {
+    "name": "Água",
+    "qty": 1.5,
+    "unit": "l",
+    "note": "gelada",
+    "group": null
+   },
+   {
+    "name": "Hortelã",
+    "qty": 8.0,
+    "unit": "folha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Gelo",
+    "qty": 2.0,
+    "unit": "xicara",
+    "note": "a gosto",
+    "group": null
+   }
+  ],
+  "method": "Coloque pepino, limão e hortelã na jarra e amasse levemente. Complete com água e gelo e descanse 30 min na geladeira. Sirva gelada ao longo de toda a ceia.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 copos.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "10 min + descanso",
+   "cook": "",
+   "steps": [
+    "Coloque pepino, limão e hortelã na jarra e amasse levemente.",
+    "Complete com água e gelo e descanse 30 min na geladeira.",
+    "Sirva gelada ao longo de toda a ceia."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "eco-suco-cremoso-de-maracuja-com-leite",
+  "menu": "economico",
+  "number": 55,
+  "name": "Suco Cremoso de Maracujá com Leite",
+  "description": "Batida sem álcool, cremosa e com cara de sobremesa, feita com suco concentrado.",
+  "kind": "bebida",
+  "category": "Bebidas",
+  "role": "bebida",
+  "yieldText": "6 copos",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Suco concentrado de maracujá",
+    "qty": 240.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Leite",
+    "qty": 500.0,
+    "unit": "ml",
+    "note": "gelado",
+    "group": null
+   },
+   {
+    "name": "Creme de leite",
+    "qty": 200.0,
+    "unit": "g",
+    "note": "meia caixinha/lata, ou leite condensado a gosto",
+    "group": null
+   },
+   {
+    "name": "Água",
+    "qty": 500.0,
+    "unit": "ml",
+    "note": "gelada",
+    "group": null
+   },
+   {
+    "name": "Gelo",
+    "qty": 2.0,
+    "unit": "xicara",
+    "note": "a gosto",
+    "group": null
+   },
+   {
+    "name": "Açúcar",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": "opcional",
+    "group": null
+   }
+  ],
+  "method": "Bata todos os ingredientes por 2 min até espumar. Prove e ajuste o açúcar. Sirva com gelo em seguida.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 copos.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "10 min",
+   "cook": "",
+   "steps": [
+    "Bata todos os ingredientes por 2 min até espumar.",
+    "Prove e ajuste o açúcar.",
+    "Sirva com gelo em seguida."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ }
+]

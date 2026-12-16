@@ -1,0 +1,4575 @@
+[
+ {
+  "id": "gou-tartar-de-salmao-com-abacate-e-blinis",
+  "menu": "gourmet",
+  "number": 1,
+  "name": "Tartar de salmão com abacate e blinis",
+  "description": "Cubos de salmão fresco temperados com limão siciliano, servidos sobre creme de abacate e blinis macios.",
+  "kind": "salgado",
+  "category": "Entradas",
+  "role": "entrada",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Filé de salmão",
+    "qty": 400.0,
+    "unit": "g",
+    "note": "fresco sem pele",
+    "group": null
+   },
+   {
+    "name": "Abacate",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "maduro",
+    "group": null
+   },
+   {
+    "name": "Limão siciliano",
+    "qty": 1.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cebola roxa",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": "picada",
+    "group": null
+   },
+   {
+    "name": "Cebolinha",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": "picada",
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Blinis prontos",
+    "qty": 8.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Corte o salmão em cubos pequenos e tempere com metade do suco do limão, azeite, cebola, sal e cebolinha. Amasse o abacate com o restante do suco do limão e 1 pitada de sal até formar um creme. Aqueça os blinis em frigideira seca por 1 minuto de cada lado. Monte cada blini com 1 colher do creme de abacate e 1 colher do tartar. Sirva imediatamente.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "30 min",
+   "cook": "",
+   "steps": [
+    "Corte o salmão em cubos pequenos e tempere com metade do suco do limão, azeite, cebola, sal e cebolinha.",
+    "Amasse o abacate com o restante do suco do limão e 1 pitada de sal até formar um creme.",
+    "Aqueça os blinis em frigideira seca por 1 minuto de cada lado.",
+    "Monte cada blini com 1 colher do creme de abacate e 1 colher do tartar. Sirva imediatamente."
+   ],
+   "tips": [
+    "Apresentação: Sirva em louça pequena e individual — taças, pratinhos e colheres de degustação valorizam a entrada e mantêm as porções delicadas, no ritmo de abertura da ceia."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-burrata-com-tomates-confit-e-pesto-de-manjericao",
+  "menu": "gourmet",
+  "number": 2,
+  "name": "Burrata com tomates confit e pesto de manjericão",
+  "description": "Burrata cremosa acompanhada de tomates confitados lentamente e pesto fresco de manjericão.",
+  "kind": "salgado",
+  "category": "Entradas",
+  "role": "entrada",
+  "yieldText": "6 porções",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Burrata",
+    "qty": 2.0,
+    "unit": "un",
+    "note": "de 150 g",
+    "group": null
+   },
+   {
+    "name": "Tomate-cereja",
+    "qty": 300.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 80.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Alho",
+    "qty": 2.0,
+    "unit": "dente",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Folhas de manjericão",
+    "qty": 1.0,
+    "unit": "xicara",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Queijo parmesão ralado",
+    "qty": 30.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Castanha-de-caju",
+    "qty": 20.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Asse os tomates com metade do azeite, o alho fatiado e o sal a 160°C por 35 minutos. Bata no processador o manjericão, o parmesão, a castanha e o restante do azeite até formar o pesto. Coloque as burratas no centro de uma travessa e disponha os tomates confit ao redor. Regue com o pesto e sirva com o azeite da assadeira dos tomates.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "50 min",
+   "cook": "",
+   "steps": [
+    "Asse os tomates com metade do azeite, o alho fatiado e o sal a 160°C por 35 minutos.",
+    "Bata no processador o manjericão, o parmesão, a castanha e o restante do azeite até formar o pesto.",
+    "Coloque as burratas no centro de uma travessa e disponha os tomates confit ao redor.",
+    "Regue com o pesto e sirva com o azeite da assadeira dos tomates."
+   ],
+   "tips": [
+    "Apresentação: Sirva em louça pequena e individual — taças, pratinhos e colheres de degustação valorizam a entrada e mantêm as porções delicadas, no ritmo de abertura da ceia."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-carpaccio-de-file-mignon-com-rucula-e-parmesao",
+  "menu": "gourmet",
+  "number": 3,
+  "name": "Carpaccio de filé-mignon com rúcula e parmesão",
+  "description": "Fatias finíssimas de filé-mignon com rúcula, lascas de parmesão, alcaparras e molho de mostarda.",
+  "kind": "salgado",
+  "category": "Entradas",
+  "role": "salada",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Filé-mignon",
+    "qty": 400.0,
+    "unit": "g",
+    "note": "limpo",
+    "group": null
+   },
+   {
+    "name": "Folhas de rúcula",
+    "qty": 2.0,
+    "unit": "xicara",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Queijo parmesão em lascas",
+    "qty": 50.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Alcaparras",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 3.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Mostarda Dijon",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Suco de limão",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Enrole o filé em filme plástico e leve ao freezer por 40 minutos para firmar. Fatie a carne bem fina e disponha as fatias em um prato grande, sem sobrepor. Misture azeite, mostarda, limão e sal e regue a carne com esse molho. Cubra com a rúcula, as lascas de parmesão e as alcaparras. Sirva frio.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "25 min",
+   "cook": "",
+   "steps": [
+    "Enrole o filé em filme plástico e leve ao freezer por 40 minutos para firmar.",
+    "Fatie a carne bem fina e disponha as fatias em um prato grande, sem sobrepor.",
+    "Misture azeite, mostarda, limão e sal e regue a carne com esse molho.",
+    "Cubra com a rúcula, as lascas de parmesão e as alcaparras. Sirva frio."
+   ],
+   "tips": [
+    "Apresentação: Sirva em louça pequena e individual — taças, pratinhos e colheres de degustação valorizam a entrada e mantêm as porções delicadas, no ritmo de abertura da ceia."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-camaroes-grelhados-com-aioli-de-limao-siciliano",
+  "menu": "gourmet",
+  "number": 4,
+  "name": "Camarões grelhados com aïoli de limão siciliano",
+  "description": "Camarões dourados na frigideira servidos com maionese de alho e limão siciliano.",
+  "kind": "salgado",
+  "category": "Entradas",
+  "role": "entrada",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Camarão",
+    "qty": 600.0,
+    "unit": "g",
+    "note": "médio limpo",
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Alho",
+    "qty": 2.0,
+    "unit": "dente",
+    "note": "picados",
+    "group": null
+   },
+   {
+    "name": "Limão siciliano",
+    "qty": 1.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Maionese",
+    "qty": 100.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Páprica doce",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Salsinha",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": "picada",
+    "group": null
+   }
+  ],
+  "method": "Tempere os camarões com sal, páprica, alho e metade do suco do limão por 10 minutos. Misture a maionese com o restante do suco e as raspas do limão para formar o aïoli. Grelhe os camarões em frigideira bem quente por 2 minutos de cada lado. Sirva os camarões com o aïoli à parte e a salsinha por cima.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "25 min",
+   "cook": "",
+   "steps": [
+    "Tempere os camarões com sal, páprica, alho e metade do suco do limão por 10 minutos.",
+    "Misture a maionese com o restante do suco e as raspas do limão para formar o aïoli.",
+    "Grelhe os camarões em frigideira bem quente por 2 minutos de cada lado.",
+    "Sirva os camarões com o aïoli à parte e a salsinha por cima."
+   ],
+   "tips": [
+    "Apresentação: Sirva em louça pequena e individual — taças, pratinhos e colheres de degustação valorizam a entrada e mantêm as porções delicadas, no ritmo de abertura da ceia."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-terrine-de-queijo-de-cabra-com-figos-e-mel",
+  "menu": "gourmet",
+  "number": 5,
+  "name": "Terrine de queijo de cabra com figos e mel",
+  "description": "Terrine cremosa de queijo de cabra com figos frescos, mel e nozes, para fatiar e servir com torradas.",
+  "kind": "salgado",
+  "category": "Entradas",
+  "role": "entrada",
+  "yieldText": "10 porções",
+  "basePortions": 10,
+  "ingredients": [
+   {
+    "name": "Queijo de cabra cremoso",
+    "qty": 400.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cream cheese",
+    "qty": 200.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Figo",
+    "qty": 4.0,
+    "unit": "un",
+    "note": "fresco",
+    "group": null
+   },
+   {
+    "name": "Mel",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Nozes",
+    "qty": 40.0,
+    "unit": "g",
+    "note": "picadas",
+    "group": null
+   },
+   {
+    "name": "Tomilho",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": "fresco",
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Torrada fina",
+    "qty": 10.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Misture o queijo de cabra, o cream cheese, o sal e o tomilho até formar um creme liso. Forre uma forma pequena com filme plástico, espalhe o creme e nivele bem. Leve à geladeira por 4 horas, até firmar. Desenforme, cubra com fatias de figo, as nozes e o mel. Sirva com as torradas.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 10 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "30 min",
+   "cook": "",
+   "steps": [
+    "Misture o queijo de cabra, o cream cheese, o sal e o tomilho até formar um creme liso.",
+    "Forre uma forma pequena com filme plástico, espalhe o creme e nivele bem.",
+    "Leve à geladeira por 4 horas, até firmar.",
+    "Desenforme, cubra com fatias de figo, as nozes e o mel. Sirva com as torradas."
+   ],
+   "tips": [
+    "Apresentação: Sirva em louça pequena e individual — taças, pratinhos e colheres de degustação valorizam a entrada e mantêm as porções delicadas, no ritmo de abertura da ceia."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-vol-au-vent-de-cogumelos-com-toque-de-azeite-trufado",
+  "menu": "gourmet",
+  "number": 6,
+  "name": "Vol-au-vent de cogumelos com toque de azeite trufado",
+  "description": "Cestinhas de massa folhada crocante recheadas com cogumelos salteados e creme.",
+  "kind": "salgado",
+  "category": "Entradas",
+  "role": "entrada",
+  "yieldText": "8 unidades",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Vol-au-vent de massa folhada prontos",
+    "qty": 8.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cogumelos paris",
+    "qty": 300.0,
+    "unit": "g",
+    "note": "fatiados",
+    "group": null
+   },
+   {
+    "name": "Creme de leite",
+    "qty": 100.0,
+    "unit": "ml",
+    "note": "fresco",
+    "group": null
+   },
+   {
+    "name": "Manteiga",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Alho",
+    "qty": 1.0,
+    "unit": "dente",
+    "note": "picado",
+    "group": null
+   },
+   {
+    "name": "Azeite trufado",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Salsinha",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": "picada",
+    "group": null
+   }
+  ],
+  "method": "Salteie os cogumelos na manteiga com o alho por 6 minutos, até dourar. Adicione o creme de leite e o sal e cozinhe por 3 minutos, até engrossar levemente. Asse os vol-au-vent conforme a embalagem até ficarem crocantes. Recheie cada um com os cogumelos, finalize com o azeite trufado e a salsinha.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 unidades.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "40 min",
+   "cook": "",
+   "steps": [
+    "Salteie os cogumelos na manteiga com o alho por 6 minutos, até dourar.",
+    "Adicione o creme de leite e o sal e cozinhe por 3 minutos, até engrossar levemente.",
+    "Asse os vol-au-vent conforme a embalagem até ficarem crocantes.",
+    "Recheie cada um com os cogumelos, finalize com o azeite trufado e a salsinha."
+   ],
+   "tips": [
+    "Apresentação: Sirva em louça pequena e individual — taças, pratinhos e colheres de degustação valorizam a entrada e mantêm as porções delicadas, no ritmo de abertura da ceia."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-ceviche-de-peixe-branco-com-leite-de-tigre",
+  "menu": "gourmet",
+  "number": 7,
+  "name": "Ceviche de peixe branco com leite de tigre",
+  "description": "Peixe branco marinado em limão com cebola roxa, coentro e milho, servido bem gelado em taças.",
+  "kind": "salgado",
+  "category": "Entradas",
+  "role": "entrada",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Filé de robalo",
+    "qty": 500.0,
+    "unit": "g",
+    "note": "ou linguado fresco",
+    "group": null
+   },
+   {
+    "name": "Cebola roxa",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "fatiada",
+    "group": null
+   },
+   {
+    "name": "Limão-taiti",
+    "qty": 8.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Milho verde cozido",
+    "qty": 1.0,
+    "unit": "xicara",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Coentro",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": "picado",
+    "group": null
+   },
+   {
+    "name": "Pimenta dedo-de-moça",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "sem sementes picada",
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Corte o peixe em cubos de 2 cm e tempere com o sal. Cubra com o suco dos limões e leve à geladeira por 15 minutos. Misture a cebola, o milho, o coentro, a pimenta e o azeite. Sirva em taças individuais com o caldo da marinada por cima.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções. Pimentas e temperos fortes aumentam menos que o resto, para não pesar no sabor; prove e ajuste.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "30 min",
+   "cook": "",
+   "steps": [
+    "Corte o peixe em cubos de 2 cm e tempere com o sal.",
+    "Cubra com o suco dos limões e leve à geladeira por 15 minutos.",
+    "Misture a cebola, o milho, o coentro, a pimenta e o azeite.",
+    "Sirva em taças individuais com o caldo da marinada por cima."
+   ],
+   "tips": [
+    "Apresentação: Sirva em louça pequena e individual — taças, pratinhos e colheres de degustação valorizam a entrada e mantêm as porções delicadas, no ritmo de abertura da ceia."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-salada-de-pera-com-gorgonzola-e-nozes-caramelizadas",
+  "menu": "gourmet",
+  "number": 8,
+  "name": "Salada de pera com gorgonzola e nozes caramelizadas",
+  "description": "Folhas verdes com pera fatiada, gorgonzola e nozes caramelizadas, com vinagrete de mel.",
+  "kind": "salgado",
+  "category": "Entradas",
+  "role": "salada",
+  "yieldText": "6 porções",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Mix de folhas verdes",
+    "qty": 150.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Pera",
+    "qty": 2.0,
+    "unit": "un",
+    "note": "madura fatiada",
+    "group": null
+   },
+   {
+    "name": "Queijo gorgonzola em cubos",
+    "qty": 100.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Nozes",
+    "qty": 80.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Açúcar",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 3.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Mel",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Vinagre balsâmico",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Derreta o açúcar em frigideira, junte as nozes, misture por 2 minutos e espalhe em papel-manteiga para esfriar. Misture azeite, mel e vinagre balsâmico para formar o vinagrete. Monte a salada com as folhas, a pera e o gorgonzola. Finalize com as nozes caramelizadas quebradas e o vinagrete.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "25 min",
+   "cook": "",
+   "steps": [
+    "Derreta o açúcar em frigideira, junte as nozes, misture por 2 minutos e espalhe em papel-manteiga para esfriar.",
+    "Misture azeite, mel e vinagre balsâmico para formar o vinagrete.",
+    "Monte a salada com as folhas, a pera e o gorgonzola.",
+    "Finalize com as nozes caramelizadas quebradas e o vinagrete."
+   ],
+   "tips": [
+    "Apresentação: Sirva em louça pequena e individual — taças, pratinhos e colheres de degustação valorizam a entrada e mantêm as porções delicadas, no ritmo de abertura da ceia."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-brandade-de-bacalhau-com-torradas-de-ervas",
+  "menu": "gourmet",
+  "number": 9,
+  "name": "Brandade de bacalhau com torradas de ervas",
+  "description": "Creme provençal de bacalhau com batata e azeite, gratinado e servido com torradas.",
+  "kind": "salgado",
+  "category": "Entradas",
+  "role": "entrada",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Bacalhau dessalgado",
+    "qty": 400.0,
+    "unit": "g",
+    "note": "desfiado",
+    "group": null
+   },
+   {
+    "name": "Batata cozida",
+    "qty": 300.0,
+    "unit": "g",
+    "note": "e amassada",
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 100.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Leite",
+    "qty": 100.0,
+    "unit": "ml",
+    "note": "morno",
+    "group": null
+   },
+   {
+    "name": "Alho",
+    "qty": 2.0,
+    "unit": "dente",
+    "note": "picados",
+    "group": null
+   },
+   {
+    "name": "Queijo parmesão ralado",
+    "qty": 50.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Pão italiano",
+    "qty": 8.0,
+    "unit": "fatia",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Refogue o alho em metade do azeite, junte o bacalhau e cozinhe por 5 minutos. Adicione a batata, o leite e o restante do azeite, mexendo até formar um creme. Transfira para um refratário, polvilhe o parmesão e gratine a 200°C por 10 minutos. Torre as fatias de pão com azeite e sirva a brandade quente com as torradas.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "45 min",
+   "cook": "",
+   "steps": [
+    "Refogue o alho em metade do azeite, junte o bacalhau e cozinhe por 5 minutos.",
+    "Adicione a batata, o leite e o restante do azeite, mexendo até formar um creme.",
+    "Transfira para um refratário, polvilhe o parmesão e gratine a 200°C por 10 minutos.",
+    "Torre as fatias de pão com azeite e sirva a brandade quente com as torradas."
+   ],
+   "tips": [
+    "Apresentação: Sirva em louça pequena e individual — taças, pratinhos e colheres de degustação valorizam a entrada e mantêm as porções delicadas, no ritmo de abertura da ceia."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-presunto-de-parma-com-melao-e-reducao-de-balsamico",
+  "menu": "gourmet",
+  "number": 10,
+  "name": "Presunto de Parma com melão e redução de balsâmico",
+  "description": "Fatias de presunto cru sobre melão doce, com redução de balsâmico e folhas de hortelã.",
+  "kind": "salgado",
+  "category": "Entradas",
+  "role": "entrada",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Presunto de Parma",
+    "qty": 200.0,
+    "unit": "g",
+    "note": "fatiado",
+    "group": null
+   },
+   {
+    "name": "Melão cantaloupe",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "maduro",
+    "group": null
+   },
+   {
+    "name": "Vinagre balsâmico",
+    "qty": 100.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Mel",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Hortelã",
+    "qty": 8.0,
+    "unit": "folha",
+    "note": "fresca",
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Ferva o vinagre balsâmico com o mel por 6 minutos, até reduzir e engrossar levemente. Deixe esfriar. Corte o melão em fatias médias e retire as sementes. Enrole cada fatia de melão com 1 fatia de presunto de Parma. Regue com a redução e o azeite e decore com a hortelã.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "20 min",
+   "cook": "",
+   "steps": [
+    "Ferva o vinagre balsâmico com o mel por 6 minutos, até reduzir e engrossar levemente. Deixe esfriar.",
+    "Corte o melão em fatias médias e retire as sementes.",
+    "Enrole cada fatia de melão com 1 fatia de presunto de Parma.",
+    "Regue com a redução e o azeite e decore com a hortelã."
+   ],
+   "tips": [
+    "Apresentação: Sirva em louça pequena e individual — taças, pratinhos e colheres de degustação valorizam a entrada e mantêm as porções delicadas, no ritmo de abertura da ceia."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-vieiras-grelhadas-com-manteiga-de-ervas",
+  "menu": "gourmet",
+  "number": 11,
+  "name": "Vieiras grelhadas com manteiga de ervas",
+  "description": "Vieiras douradas por fora e macias por dentro, com manteiga de ervas e limão.",
+  "kind": "salgado",
+  "category": "Entradas",
+  "role": "entrada",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Vieira",
+    "qty": 16.0,
+    "unit": "un",
+    "note": "limpa",
+    "group": null
+   },
+   {
+    "name": "Manteiga",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Alho",
+    "qty": 1.0,
+    "unit": "dente",
+    "note": "picado",
+    "group": null
+   },
+   {
+    "name": "Salsinha",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": "picada",
+    "group": null
+   },
+   {
+    "name": "Suco de limão siciliano",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Seque bem as vieiras com papel toalha e tempere com o sal. Grelhe no azeite bem quente por 2 minutos de cada lado, até dourar. Na mesma frigideira, derreta a manteiga com o alho e a salsinha por 1 minuto. Regue as vieiras com a manteiga de ervas e o suco de limão. Sirva em seguida.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "20 min",
+   "cook": "",
+   "steps": [
+    "Seque bem as vieiras com papel toalha e tempere com o sal.",
+    "Grelhe no azeite bem quente por 2 minutos de cada lado, até dourar.",
+    "Na mesma frigideira, derreta a manteiga com o alho e a salsinha por 1 minuto.",
+    "Regue as vieiras com a manteiga de ervas e o suco de limão. Sirva em seguida."
+   ],
+   "tips": [
+    "Apresentação: Sirva em louça pequena e individual — taças, pratinhos e colheres de degustação valorizam a entrada e mantêm as porções delicadas, no ritmo de abertura da ceia."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-bruschetta-de-brie-com-figo-e-presunto-cru",
+  "menu": "gourmet",
+  "number": 12,
+  "name": "Bruschetta de brie com figo e presunto cru",
+  "description": "Pão italiano torrado com brie derretido, figo fresco e presunto cru.",
+  "kind": "salgado",
+  "category": "Entradas",
+  "role": "entrada",
+  "yieldText": "8 unidades",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Pão italiano",
+    "qty": 8.0,
+    "unit": "fatia",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Queijo brie fatiado",
+    "qty": 200.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Figo",
+    "qty": 4.0,
+    "unit": "un",
+    "note": "fresco fatiado",
+    "group": null
+   },
+   {
+    "name": "Presunto cru",
+    "qty": 100.0,
+    "unit": "g",
+    "note": "fatiado",
+    "group": null
+   },
+   {
+    "name": "Mel",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Tomilho",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": "fresco",
+    "group": null
+   }
+  ],
+  "method": "Torre as fatias de pão com o azeite em frigideira ou forno por 5 minutos. Cubra cada fatia com o brie e leve ao forno a 180°C por 5 minutos, até derreter. Distribua o figo e o presunto cru sobre o queijo. Finalize com fios de mel e o tomilho. Sirva morna.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 unidades.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "20 min",
+   "cook": "",
+   "steps": [
+    "Torre as fatias de pão com o azeite em frigideira ou forno por 5 minutos.",
+    "Cubra cada fatia com o brie e leve ao forno a 180°C por 5 minutos, até derreter.",
+    "Distribua o figo e o presunto cru sobre o queijo.",
+    "Finalize com fios de mel e o tomilho. Sirva morna."
+   ],
+   "tips": [
+    "Apresentação: Sirva em louça pequena e individual — taças, pratinhos e colheres de degustação valorizam a entrada e mantêm as porções delicadas, no ritmo de abertura da ceia."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-peru-natalino-com-manteiga-de-ervas-e-molho-de-laranja",
+  "menu": "gourmet",
+  "number": 13,
+  "name": "Peru natalino com manteiga de ervas e molho de laranja",
+  "description": "Peru assado lentamente com manteiga de ervas sob a pele e molho cítrico de laranja.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "12 porções",
+  "basePortions": 12,
+  "ingredients": [
+   {
+    "name": "Peru",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "de 4 kg",
+    "group": null
+   },
+   {
+    "name": "Manteiga",
+    "qty": 200.0,
+    "unit": "g",
+    "note": "em temperatura ambiente",
+    "group": null
+   },
+   {
+    "name": "Alecrim",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": "picado",
+    "group": null
+   },
+   {
+    "name": "Tomilho",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": "picado",
+    "group": null
+   },
+   {
+    "name": "Alho",
+    "qty": 4.0,
+    "unit": "dente",
+    "note": "amassados",
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Suco de laranja",
+    "qty": 500.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Mel",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Misture a manteiga com as ervas, o alho e metade do sal até formar uma pasta. Espalhe a manteiga sob a pele do peru e o restante do sal por fora. Deixe marinar por 12 horas na geladeira. Asse coberto com papel-alumínio a 180°C por 3 horas, regando a cada 40 minutos. Retire o papel, asse por mais 40 minutos para dourar. Ferva o suco de laranja com o mel por 10 minutos e sirva como molho.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 12 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "4 horas e 30 min",
+   "cook": "",
+   "steps": [
+    "Misture a manteiga com as ervas, o alho e metade do sal até formar uma pasta.",
+    "Espalhe a manteiga sob a pele do peru e o restante do sal por fora. Deixe marinar por 12 horas na geladeira.",
+    "Asse coberto com papel-alumínio a 180°C por 3 horas, regando a cada 40 minutos.",
+    "Retire o papel, asse por mais 40 minutos para dourar. Ferva o suco de laranja com o mel por 10 minutos e sirva como molho."
+   ],
+   "tips": [
+    "Apresentação: Leve o prato à mesa em travessa aquecida, fatiado ou porcionado na hora de servir. Finalize com ervas frescas e um fio de azeite ou do próprio molho para dar brilho."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-tender-com-glace-de-mel-mostarda-dijon-e-cerejas",
+  "menu": "gourmet",
+  "number": 14,
+  "name": "Tender com glacê de mel, mostarda Dijon e cerejas",
+  "description": "Tender assado com cobertura brilhante de mel e mostarda, decorado com cerejas.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "10 porções",
+  "basePortions": 10,
+  "ingredients": [
+   {
+    "name": "Tender",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "de 1,5 kg",
+    "group": null
+   },
+   {
+    "name": "Mel",
+    "qty": 4.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Mostarda Dijon",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Vinagre de maçã",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cereja",
+    "qty": 20.0,
+    "unit": "un",
+    "note": "fresca, ou em calda escorrida",
+    "group": null
+   },
+   {
+    "name": "Cravo-da-índia",
+    "qty": 10.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Suco de laranja",
+    "qty": 200.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Faça cortes superficiais em losangos na superfície do tender e espete os cravos. Misture mel, mostarda, vinagre e suco de laranja e pincele metade sobre o tender. Asse a 180°C por 50 minutos, pincelando o restante do glacê a cada 15 minutos. Decore com as cerejas, deixe descansar por 10 minutos e fatie para servir.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 10 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "1 hora e 20 min",
+   "cook": "",
+   "steps": [
+    "Faça cortes superficiais em losangos na superfície do tender e espete os cravos.",
+    "Misture mel, mostarda, vinagre e suco de laranja e pincele metade sobre o tender.",
+    "Asse a 180°C por 50 minutos, pincelando o restante do glacê a cada 15 minutos.",
+    "Decore com as cerejas, deixe descansar por 10 minutos e fatie para servir."
+   ],
+   "tips": [
+    "Apresentação: Leve o prato à mesa em travessa aquecida, fatiado ou porcionado na hora de servir. Finalize com ervas frescas e um fio de azeite ou do próprio molho para dar brilho."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-file-mignon-ao-molho-de-vinho-tinto-e-cogumelos",
+  "menu": "gourmet",
+  "number": 15,
+  "name": "Filé-mignon ao molho de vinho tinto e cogumelos",
+  "description": "Medalhões de filé-mignon selados, com molho encorpado de vinho tinto e cogumelos.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "6 porções",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Filé-mignon em medalhões",
+    "qty": 1.0,
+    "unit": "kg",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cogumelos paris",
+    "qty": 300.0,
+    "unit": "g",
+    "note": "fatiados",
+    "group": null
+   },
+   {
+    "name": "Vinho tinto seco",
+    "qty": 250.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Caldo de carne",
+    "qty": 200.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Manteiga",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cebola",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "picada",
+    "group": null
+   },
+   {
+    "name": "Alho",
+    "qty": 2.0,
+    "unit": "dente",
+    "note": "picados",
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Tempere os medalhões com sal e sele em frigideira quente com metade da manteiga, 3 minutos de cada lado. Reserve. Na mesma frigideira, refogue cebola, alho e cogumelos por 6 minutos. Adicione o vinho e reduza pela metade. Junte o caldo e ferva por 8 minutos. Finalize o molho com o restante da manteiga, volte a carne por 2 minutos e sirva.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "50 min",
+   "cook": "",
+   "steps": [
+    "Tempere os medalhões com sal e sele em frigideira quente com metade da manteiga, 3 minutos de cada lado. Reserve.",
+    "Na mesma frigideira, refogue cebola, alho e cogumelos por 6 minutos.",
+    "Adicione o vinho e reduza pela metade. Junte o caldo e ferva por 8 minutos.",
+    "Finalize o molho com o restante da manteiga, volte a carne por 2 minutos e sirva."
+   ],
+   "tips": [
+    "Apresentação: Leve o prato à mesa em travessa aquecida, fatiado ou porcionado na hora de servir. Finalize com ervas frescas e um fio de azeite ou do próprio molho para dar brilho."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-cordeiro-assado-com-crosta-de-ervas",
+  "menu": "gourmet",
+  "number": 16,
+  "name": "Cordeiro assado com crosta de ervas",
+  "description": "Pernil de cordeiro assado com crosta crocante de ervas, farinha de rosca e mostarda.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Pernil de cordeiro",
+    "qty": 2.0,
+    "unit": "kg",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Mostarda Dijon",
+    "qty": 3.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Farinha de rosca grossa",
+    "qty": 1.0,
+    "unit": "xicara",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Alecrim",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": "picado",
+    "group": null
+   },
+   {
+    "name": "Salsinha",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": "picada",
+    "group": null
+   },
+   {
+    "name": "Alho",
+    "qty": 4.0,
+    "unit": "dente",
+    "note": "amassados",
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 3.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 2.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Tempere o cordeiro com sal, alho e azeite e asse coberto a 180°C por 1 hora e 40 minutos. Misture a farinha de rosca com as ervas e 1 colher de azeite. Retire o papel, espalhe a mostarda sobre a carne e pressione a mistura de ervas por cima. Volte ao forno por 20 minutos, até a crosta dourar. Deixe descansar por 15 minutos antes de fatiar.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "2 horas e 20 min",
+   "cook": "",
+   "steps": [
+    "Tempere o cordeiro com sal, alho e azeite e asse coberto a 180°C por 1 hora e 40 minutos.",
+    "Misture a farinha de rosca com as ervas e 1 colher de azeite.",
+    "Retire o papel, espalhe a mostarda sobre a carne e pressione a mistura de ervas por cima.",
+    "Volte ao forno por 20 minutos, até a crosta dourar. Deixe descansar por 15 minutos antes de fatiar."
+   ],
+   "tips": [
+    "Apresentação: Leve o prato à mesa em travessa aquecida, fatiado ou porcionado na hora de servir. Finalize com ervas frescas e um fio de azeite ou do próprio molho para dar brilho."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-salmao-em-crosta-de-pistache",
+  "menu": "gourmet",
+  "number": 17,
+  "name": "Salmão em crosta de pistache",
+  "description": "Filés de salmão assados com crosta crocante de pistache e limão siciliano.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "6 porções",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Filé de salmão",
+    "qty": 6.0,
+    "unit": "un",
+    "note": "de 180 g",
+    "group": null
+   },
+   {
+    "name": "Pistache",
+    "qty": 100.0,
+    "unit": "g",
+    "note": "sem casca triturado",
+    "group": null
+   },
+   {
+    "name": "Farinha de rosca",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Raspas de limão siciliano",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Manteiga",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": "derretida",
+    "group": null
+   },
+   {
+    "name": "Mel",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Tempere os filés com o sal e coloque em assadeira untada, com a pele para baixo. Misture pistache, farinha de rosca, raspas de limão, manteiga e mel. Cubra cada filé com a mistura, pressionando bem. Asse a 200°C por 15 minutos, até a crosta dourar e o salmão ficar macio.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "35 min",
+   "cook": "",
+   "steps": [
+    "Tempere os filés com o sal e coloque em assadeira untada, com a pele para baixo.",
+    "Misture pistache, farinha de rosca, raspas de limão, manteiga e mel.",
+    "Cubra cada filé com a mistura, pressionando bem.",
+    "Asse a 200°C por 15 minutos, até a crosta dourar e o salmão ficar macio."
+   ],
+   "tips": [
+    "Apresentação: Leve o prato à mesa em travessa aquecida, fatiado ou porcionado na hora de servir. Finalize com ervas frescas e um fio de azeite ou do próprio molho para dar brilho."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-bacalhau-confit-com-legumes-mediterraneos",
+  "menu": "gourmet",
+  "number": 18,
+  "name": "Bacalhau confit com legumes mediterrâneos",
+  "description": "Lombos de bacalhau cozidos lentamente no azeite, com tomate, azeitona, pimentão e batata.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "6 porções",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Lombo de bacalhau dessalgado",
+    "qty": 1.0,
+    "unit": "kg",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 500.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Batata bolinha cozida",
+    "qty": 500.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Tomate-cereja",
+    "qty": 200.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Azeitona preta",
+    "qty": 100.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Pimentão vermelho",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "fatiado",
+    "group": null
+   },
+   {
+    "name": "Alho",
+    "qty": 4.0,
+    "unit": "dente",
+    "note": "fatiados",
+    "group": null
+   },
+   {
+    "name": "Louro",
+    "qty": 2.0,
+    "unit": "folha",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Coloque o bacalhau em panela, cubra com o azeite, junte alho e louro e cozinhe em fogo bem baixo por 25 minutos, sem ferver. Retire o bacalhau e reserve o azeite. Em assadeira, disponha batata, tomate, pimentão e azeitona, regue com 100 ml do azeite do confit. Coloque o bacalhau por cima e leve ao forno a 180°C por 15 minutos.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "1 hora",
+   "cook": "",
+   "steps": [
+    "Coloque o bacalhau em panela, cubra com o azeite, junte alho e louro e cozinhe em fogo bem baixo por 25 minutos, sem ferver.",
+    "Retire o bacalhau e reserve o azeite.",
+    "Em assadeira, disponha batata, tomate, pimentão e azeitona, regue com 100 ml do azeite do confit.",
+    "Coloque o bacalhau por cima e leve ao forno a 180°C por 15 minutos."
+   ],
+   "tips": [
+    "Apresentação: Leve o prato à mesa em travessa aquecida, fatiado ou porcionado na hora de servir. Finalize com ervas frescas e um fio de azeite ou do próprio molho para dar brilho."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-chester-recheado-com-farofa-de-castanhas",
+  "menu": "gourmet",
+  "number": 19,
+  "name": "Chester recheado com farofa de castanhas",
+  "description": "Chester assado recheado com farofa úmida de castanhas, damasco e ervas.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "10 porções",
+  "basePortions": 10,
+  "ingredients": [
+   {
+    "name": "Chester",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "de 3 kg",
+    "group": null
+   },
+   {
+    "name": "Farinha de mandioca grossa",
+    "qty": 300.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Castanha-do-pará",
+    "qty": 100.0,
+    "unit": "g",
+    "note": "picada",
+    "group": null
+   },
+   {
+    "name": "Damasco seco",
+    "qty": 80.0,
+    "unit": "g",
+    "note": "picado",
+    "group": null
+   },
+   {
+    "name": "Manteiga",
+    "qty": 100.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cebola",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "picada",
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 2.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Salsinha",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": "picada",
+    "group": null
+   }
+  ],
+  "method": "Derreta metade da manteiga, refogue a cebola, junte a farinha, as castanhas, o damasco e a salsinha para formar a farofa. Recheie o chester com a farofa, feche com palitos e tempere por fora com o sal e o restante da manteiga. Asse coberto com papel-alumínio a 180°C por 2 horas. Retire o papel e asse por mais 30 minutos, até dourar. Deixe descansar por 15 minutos antes de servir.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 10 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "3 horas",
+   "cook": "",
+   "steps": [
+    "Derreta metade da manteiga, refogue a cebola, junte a farinha, as castanhas, o damasco e a salsinha para formar a farofa.",
+    "Recheie o chester com a farofa, feche com palitos e tempere por fora com o sal e o restante da manteiga.",
+    "Asse coberto com papel-alumínio a 180°C por 2 horas.",
+    "Retire o papel e asse por mais 30 minutos, até dourar. Deixe descansar por 15 minutos antes de servir."
+   ],
+   "tips": [
+    "Apresentação: Leve o prato à mesa em travessa aquecida, fatiado ou porcionado na hora de servir. Finalize com ervas frescas e um fio de azeite ou do próprio molho para dar brilho."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-lombo-suino-com-reducao-de-vinho-do-porto-e-figos",
+  "menu": "gourmet",
+  "number": 20,
+  "name": "Lombo suíno com redução de vinho do Porto e figos",
+  "description": "Lombo assado fatiado sobre redução adocicada de vinho do Porto com figos.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Lombo suíno",
+    "qty": 1.5,
+    "unit": "kg",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Vinho do Porto",
+    "qty": 250.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Figo",
+    "qty": 6.0,
+    "unit": "un",
+    "note": "fresco cortado ao meio",
+    "group": null
+   },
+   {
+    "name": "Açúcar mascavo",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Alho",
+    "qty": 3.0,
+    "unit": "dente",
+    "note": "amassados",
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 2.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Alecrim",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": "picado",
+    "group": null
+   }
+  ],
+  "method": "Tempere o lombo com sal, alho, alecrim e azeite e deixe marinar por 1 hora. Sele o lombo em panela quente por todos os lados e asse a 180°C por 1 hora. Na mesma panela, ferva o vinho do Porto com o açúcar por 10 minutos, até reduzir. Junte os figos por 2 minutos, fatie o lombo e sirva com a redução por cima.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "1 hora e 40 min",
+   "cook": "",
+   "steps": [
+    "Tempere o lombo com sal, alho, alecrim e azeite e deixe marinar por 1 hora.",
+    "Sele o lombo em panela quente por todos os lados e asse a 180°C por 1 hora.",
+    "Na mesma panela, ferva o vinho do Porto com o açúcar por 10 minutos, até reduzir.",
+    "Junte os figos por 2 minutos, fatie o lombo e sirva com a redução por cima."
+   ],
+   "tips": [
+    "Apresentação: Leve o prato à mesa em travessa aquecida, fatiado ou porcionado na hora de servir. Finalize com ervas frescas e um fio de azeite ou do próprio molho para dar brilho."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-risoto-de-camarao-com-limao-siciliano",
+  "menu": "gourmet",
+  "number": 21,
+  "name": "Risoto de camarão com limão siciliano",
+  "description": "Risoto cremoso de arroz arbóreo com camarões grelhados e limão siciliano.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "6 porções",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Camarão",
+    "qty": 600.0,
+    "unit": "g",
+    "note": "médio limpo",
+    "group": null
+   },
+   {
+    "name": "Arroz arbóreo",
+    "qty": 2.0,
+    "unit": "xicara",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Caldo de legumes",
+    "qty": 1.5,
+    "unit": "l",
+    "note": "quente",
+    "group": null
+   },
+   {
+    "name": "Cebola",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "picada",
+    "group": null
+   },
+   {
+    "name": "Vinho branco seco",
+    "qty": 150.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Queijo parmesão ralado",
+    "qty": 50.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Manteiga",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Limão siciliano",
+    "qty": 1.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Grelhe os camarões temperados com sal por 2 minutos de cada lado e reserve. Refogue a cebola na metade da manteiga, junte o arroz e o vinho e deixe evaporar. Adicione o caldo aos poucos, mexendo, por 18 minutos, até o arroz ficar al dente. Finalize com parmesão, o restante da manteiga, suco e raspas do limão. Sirva com os camarões por cima.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "50 min",
+   "cook": "",
+   "steps": [
+    "Grelhe os camarões temperados com sal por 2 minutos de cada lado e reserve.",
+    "Refogue a cebola na metade da manteiga, junte o arroz e o vinho e deixe evaporar.",
+    "Adicione o caldo aos poucos, mexendo, por 18 minutos, até o arroz ficar al dente.",
+    "Finalize com parmesão, o restante da manteiga, suco e raspas do limão. Sirva com os camarões por cima."
+   ],
+   "tips": [
+    "Apresentação: Leve o prato à mesa em travessa aquecida, fatiado ou porcionado na hora de servir. Finalize com ervas frescas e um fio de azeite ou do próprio molho para dar brilho."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-magret-de-pato-com-molho-de-frutas-vermelhas",
+  "menu": "gourmet",
+  "number": 22,
+  "name": "Magret de pato com molho de frutas vermelhas",
+  "description": "Peito de pato com pele crocante, servido com molho agridoce de frutas vermelhas.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "4 porções",
+  "basePortions": 4,
+  "ingredients": [
+   {
+    "name": "Peito de pato com pele",
+    "qty": 4.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Frutas vermelhas frescas",
+    "qty": 200.0,
+    "unit": "g",
+    "note": "ou congeladas",
+    "group": null
+   },
+   {
+    "name": "Vinho tinto seco",
+    "qty": 100.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Açúcar",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Vinagre balsâmico",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Manteiga",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Faça cortes em grade na pele do pato, sem atingir a carne, e tempere com o sal. Grelhe com a pele para baixo em frigideira fria, em fogo médio, por 8 minutos, até ficar crocante. Vire e grelhe por 3 minutos. Ferva as frutas vermelhas com vinho, açúcar e balsâmico por 8 minutos e finalize com a manteiga. Descanse o pato por 5 minutos, fatie e sirva com o molho.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 4 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "40 min",
+   "cook": "",
+   "steps": [
+    "Faça cortes em grade na pele do pato, sem atingir a carne, e tempere com o sal.",
+    "Grelhe com a pele para baixo em frigideira fria, em fogo médio, por 8 minutos, até ficar crocante. Vire e grelhe por 3 minutos.",
+    "Ferva as frutas vermelhas com vinho, açúcar e balsâmico por 8 minutos e finalize com a manteiga.",
+    "Descanse o pato por 5 minutos, fatie e sirva com o molho."
+   ],
+   "tips": [
+    "Apresentação: Leve o prato à mesa em travessa aquecida, fatiado ou porcionado na hora de servir. Finalize com ervas frescas e um fio de azeite ou do próprio molho para dar brilho."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-file-wellington-com-cogumelos",
+  "menu": "gourmet",
+  "number": 23,
+  "name": "Filé Wellington com cogumelos",
+  "description": "Filé-mignon envolto em duxelles de cogumelos, presunto cru e massa folhada dourada.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "6 porções",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Filé-mignon em peça",
+    "qty": 800.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cogumelos paris",
+    "qty": 400.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Massa folhada",
+    "qty": 300.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Presunto cru",
+    "qty": 100.0,
+    "unit": "g",
+    "note": "fatiado",
+    "group": null
+   },
+   {
+    "name": "Mostarda Dijon",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Gema de ovo",
+    "qty": 1.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Alho",
+    "qty": 2.0,
+    "unit": "dente",
+    "note": "picados",
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Sele a carne temperada com sal por todos os lados e pincele a mostarda. Reserve. Processe os cogumelos e refogue com o alho até secar toda a água. Envolva a carne com o presunto e os cogumelos, depois com a massa folhada, selando bem. Pincele a gema e asse a 200°C por 30 minutos. Deixe descansar por 10 minutos antes de fatiar.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "1 hora e 30 min",
+   "cook": "",
+   "steps": [
+    "Sele a carne temperada com sal por todos os lados e pincele a mostarda. Reserve.",
+    "Processe os cogumelos e refogue com o alho até secar toda a água.",
+    "Envolva a carne com o presunto e os cogumelos, depois com a massa folhada, selando bem.",
+    "Pincele a gema e asse a 200°C por 30 minutos. Deixe descansar por 10 minutos antes de fatiar."
+   ],
+   "tips": [
+    "Apresentação: Leve o prato à mesa em travessa aquecida, fatiado ou porcionado na hora de servir. Finalize com ervas frescas e um fio de azeite ou do próprio molho para dar brilho."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-lasanha-de-cogumelos-com-queijos-nobres",
+  "menu": "gourmet",
+  "number": 24,
+  "name": "Lasanha de cogumelos com queijos nobres",
+  "description": "Camadas de massa fresca com cogumelos, béchamel e mistura de queijos gratinados.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Massa fresca para lasanha",
+    "qty": 500.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cogumelos variados",
+    "qty": 600.0,
+    "unit": "g",
+    "note": "fatiados",
+    "group": null
+   },
+   {
+    "name": "Leite",
+    "qty": 700.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Farinha de trigo",
+    "qty": 3.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Manteiga",
+    "qty": 3.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Queijo muçarela fatiado",
+    "qty": 200.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Queijo gorgonzola esfarelado",
+    "qty": 100.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Queijo parmesão ralado",
+    "qty": 50.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Salteie os cogumelos na metade da manteiga até dourar e tempere com sal. Derreta o restante da manteiga, junte a farinha e o leite aos poucos, mexendo até engrossar o béchamel. Monte camadas de massa, béchamel, cogumelos e queijos, terminando com parmesão. Asse a 180°C por 35 minutos, até gratinar.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "1 hora e 10 min",
+   "cook": "",
+   "steps": [
+    "Salteie os cogumelos na metade da manteiga até dourar e tempere com sal.",
+    "Derreta o restante da manteiga, junte a farinha e o leite aos poucos, mexendo até engrossar o béchamel.",
+    "Monte camadas de massa, béchamel, cogumelos e queijos, terminando com parmesão.",
+    "Asse a 180°C por 35 minutos, até gratinar."
+   ],
+   "tips": [
+    "Apresentação: Leve o prato à mesa em travessa aquecida, fatiado ou porcionado na hora de servir. Finalize com ervas frescas e um fio de azeite ou do próprio molho para dar brilho."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-nhoque-de-batata-doce-com-salvia-e-nozes",
+  "menu": "gourmet",
+  "number": 25,
+  "name": "Nhoque de batata-doce com sálvia e nozes",
+  "description": "Nhoque macio de batata-doce com manteiga de sálvia, nozes tostadas e parmesão.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "6 porções",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Batata-doce cozida",
+    "qty": 800.0,
+    "unit": "g",
+    "note": "e amassada",
+    "group": null
+   },
+   {
+    "name": "Farinha de trigo",
+    "qty": 200.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Ovo",
+    "qty": 1.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Manteiga",
+    "qty": 80.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sálvia",
+    "qty": 10.0,
+    "unit": "folha",
+    "note": "fresca",
+    "group": null
+   },
+   {
+    "name": "Nozes",
+    "qty": 60.0,
+    "unit": "g",
+    "note": "picadas",
+    "group": null
+   },
+   {
+    "name": "Queijo parmesão ralado",
+    "qty": 50.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Misture a batata, o ovo, o sal e a farinha até formar uma massa macia. Modele rolinhos, corte em pedaços de 2 cm e cozinhe em água fervente até subirem. Derreta a manteiga com a sálvia até perfumar e toste as nozes na mesma frigideira. Envolva o nhoque na manteiga de sálvia e sirva com nozes e parmesão.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "1 hora",
+   "cook": "",
+   "steps": [
+    "Misture a batata, o ovo, o sal e a farinha até formar uma massa macia.",
+    "Modele rolinhos, corte em pedaços de 2 cm e cozinhe em água fervente até subirem.",
+    "Derreta a manteiga com a sálvia até perfumar e toste as nozes na mesma frigideira.",
+    "Envolva o nhoque na manteiga de sálvia e sirva com nozes e parmesão."
+   ],
+   "tips": [
+    "Apresentação: Leve o prato à mesa em travessa aquecida, fatiado ou porcionado na hora de servir. Finalize com ervas frescas e um fio de azeite ou do próprio molho para dar brilho."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-polvo-grelhado-com-batatas-ao-murro",
+  "menu": "gourmet",
+  "number": 26,
+  "name": "Polvo grelhado com batatas ao murro",
+  "description": "Tentáculos de polvo macios grelhados com batatas ao murro, azeite e páprica.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "6 porções",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Polvo",
+    "qty": 1.5,
+    "unit": "kg",
+    "note": "limpo",
+    "group": null
+   },
+   {
+    "name": "Batata bolinha",
+    "qty": 800.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 4.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Alho",
+    "qty": 4.0,
+    "unit": "dente",
+    "note": "fatiados",
+    "group": null
+   },
+   {
+    "name": "Páprica defumada",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Louro",
+    "qty": 2.0,
+    "unit": "folha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cebola",
+    "qty": 1.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 2.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Cozinhe o polvo com a cebola e o louro por 45 minutos, até ficar macio. Cozinhe as batatas, amasse levemente cada uma e asse com azeite e sal a 200°C por 20 minutos. Grelhe os tentáculos em frigideira bem quente com azeite e alho por 4 minutos. Sirva o polvo sobre as batatas, com a páprica e o azeite do grelhado.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "1 hora e 20 min",
+   "cook": "",
+   "steps": [
+    "Cozinhe o polvo com a cebola e o louro por 45 minutos, até ficar macio.",
+    "Cozinhe as batatas, amasse levemente cada uma e asse com azeite e sal a 200°C por 20 minutos.",
+    "Grelhe os tentáculos em frigideira bem quente com azeite e alho por 4 minutos.",
+    "Sirva o polvo sobre as batatas, com a páprica e o azeite do grelhado."
+   ],
+   "tips": [
+    "Apresentação: Leve o prato à mesa em travessa aquecida, fatiado ou porcionado na hora de servir. Finalize com ervas frescas e um fio de azeite ou do próprio molho para dar brilho."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-arroz-natalino-com-amendoas-damasco-e-prosecco",
+  "menu": "gourmet",
+  "number": 27,
+  "name": "Arroz natalino com amêndoas, damasco e Prosecco",
+  "description": "Arroz soltinho com amêndoas laminadas tostadas, damasco e toque de Prosecco.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "acompanhamento",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Arroz branco",
+    "qty": 3.0,
+    "unit": "xicara",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Amêndoas laminadas",
+    "qty": 100.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Damasco seco",
+    "qty": 100.0,
+    "unit": "g",
+    "note": "picado",
+    "group": null
+   },
+   {
+    "name": "Prosecco",
+    "qty": 200.0,
+    "unit": "ml",
+    "note": "ou espumante seco",
+    "group": null
+   },
+   {
+    "name": "Água",
+    "qty": 900.0,
+    "unit": "ml",
+    "note": "quente",
+    "group": null
+   },
+   {
+    "name": "Cebola",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "picada",
+    "group": null
+   },
+   {
+    "name": "Manteiga",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Toste as amêndoas em frigideira seca até dourar levemente e reserve. Refogue a cebola na manteiga, junte o arroz e o Prosecco e deixe evaporar por 2 minutos. Adicione a água e o sal e cozinhe tampado por 15 minutos. Solte o arroz com um garfo e misture o damasco e as amêndoas.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "35 min",
+   "cook": "",
+   "steps": [
+    "Toste as amêndoas em frigideira seca até dourar levemente e reserve.",
+    "Refogue a cebola na manteiga, junte o arroz e o Prosecco e deixe evaporar por 2 minutos.",
+    "Adicione a água e o sal e cozinhe tampado por 15 minutos.",
+    "Solte o arroz com um garfo e misture o damasco e as amêndoas."
+   ],
+   "tips": [
+    "Apresentação: Leve o prato à mesa em travessa aquecida, fatiado ou porcionado na hora de servir. Finalize com ervas frescas e um fio de azeite ou do próprio molho para dar brilho."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-farofa-gourmet-de-castanhas-com-bacon-crocante",
+  "menu": "gourmet",
+  "number": 28,
+  "name": "Farofa gourmet de castanhas com bacon crocante",
+  "description": "Farofa úmida de farinha de mandioca com castanhas, bacon crocante e cebola dourada.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "acompanhamento",
+  "yieldText": "10 porções",
+  "basePortions": 10,
+  "ingredients": [
+   {
+    "name": "Farinha de mandioca grossa",
+    "qty": 400.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Bacon",
+    "qty": 150.0,
+    "unit": "g",
+    "note": "em cubos",
+    "group": null
+   },
+   {
+    "name": "Castanha-de-caju",
+    "qty": 100.0,
+    "unit": "g",
+    "note": "picada",
+    "group": null
+   },
+   {
+    "name": "Manteiga",
+    "qty": 100.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cebola",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "picada",
+    "group": null
+   },
+   {
+    "name": "Uva-passa",
+    "qty": 80.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Salsinha",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": "picada",
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Frite o bacon até ficar crocante e reserve, mantendo a gordura na panela. Na mesma panela, derreta a manteiga e doure a cebola por 6 minutos. Junte a farinha aos poucos, mexendo, até ficar úmida e levemente tostada. Misture bacon, castanhas, uva-passa, salsinha e sal. Sirva morna.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 10 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "30 min",
+   "cook": "",
+   "steps": [
+    "Frite o bacon até ficar crocante e reserve, mantendo a gordura na panela.",
+    "Na mesma panela, derreta a manteiga e doure a cebola por 6 minutos.",
+    "Junte a farinha aos poucos, mexendo, até ficar úmida e levemente tostada.",
+    "Misture bacon, castanhas, uva-passa, salsinha e sal. Sirva morna."
+   ],
+   "tips": [
+    "Apresentação: Leve o prato à mesa em travessa aquecida, fatiado ou porcionado na hora de servir. Finalize com ervas frescas e um fio de azeite ou do próprio molho para dar brilho."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-batatas-gratinadas-dauphinois",
+  "menu": "gourmet",
+  "number": 29,
+  "name": "Batatas gratinadas Dauphinois",
+  "description": "Fatias finas de batata gratinadas em creme com alho, noz-moscada e gruyère.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "acompanhamento",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Batata",
+    "qty": 1.0,
+    "unit": "kg",
+    "note": "fatiada fina",
+    "group": null
+   },
+   {
+    "name": "Creme de leite",
+    "qty": 400.0,
+    "unit": "ml",
+    "note": "fresco",
+    "group": null
+   },
+   {
+    "name": "Leite",
+    "qty": 200.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Queijo gruyère ralado",
+    "qty": 150.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Alho",
+    "qty": 2.0,
+    "unit": "dente",
+    "note": "amassados",
+    "group": null
+   },
+   {
+    "name": "Noz-moscada",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": "ralada",
+    "group": null
+   },
+   {
+    "name": "Manteiga",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Esfregue o alho em um refratário untado com a manteiga. Disponha as batatas em camadas, temperando com sal e noz- moscada. Cubra com o creme misturado ao leite e polvilhe o gruyère. Asse a 180°C por 50 minutos, até dourar e a batata ficar macia.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "1 hora e 10 min",
+   "cook": "",
+   "steps": [
+    "Esfregue o alho em um refratário untado com a manteiga.",
+    "Disponha as batatas em camadas, temperando com sal e noz- moscada.",
+    "Cubra com o creme misturado ao leite e polvilhe o gruyère.",
+    "Asse a 180°C por 50 minutos, até dourar e a batata ficar macia."
+   ],
+   "tips": [
+    "Apresentação: Leve o prato à mesa em travessa aquecida, fatiado ou porcionado na hora de servir. Finalize com ervas frescas e um fio de azeite ou do próprio molho para dar brilho."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-ratatouille-provencal-com-queijo-de-cabra-gratinado",
+  "menu": "gourmet",
+  "number": 30,
+  "name": "Ratatouille provençal com queijo de cabra gratinado",
+  "description": "Legumes mediterrâneos em camadas sobre molho de tomate, gratinados com queijo de cabra.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "6 porções",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Berinjela",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "fatiada",
+    "group": null
+   },
+   {
+    "name": "Abobrinha",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "fatiada",
+    "group": null
+   },
+   {
+    "name": "Pimentão amarelo",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "fatiado",
+    "group": null
+   },
+   {
+    "name": "Tomate",
+    "qty": 2.0,
+    "unit": "un",
+    "note": "fatiado",
+    "group": null
+   },
+   {
+    "name": "Molho de tomate",
+    "qty": 400.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Queijo de cabra em rodelas",
+    "qty": 150.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 3.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Ervas de Provence",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Espalhe o molho de tomate em um refratário redondo. Intercale as fatias de legumes em espiral sobre o molho, bem encaixadas. Regue com o azeite, polvilhe as ervas e o sal e asse a 180°C por 40 minutos. Distribua o queijo de cabra e gratine por mais 8 minutos.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "1 hora",
+   "cook": "",
+   "steps": [
+    "Espalhe o molho de tomate em um refratário redondo.",
+    "Intercale as fatias de legumes em espiral sobre o molho, bem encaixadas.",
+    "Regue com o azeite, polvilhe as ervas e o sal e asse a 180°C por 40 minutos.",
+    "Distribua o queijo de cabra e gratine por mais 8 minutos."
+   ],
+   "tips": [
+    "Apresentação: Leve o prato à mesa em travessa aquecida, fatiado ou porcionado na hora de servir. Finalize com ervas frescas e um fio de azeite ou do próprio molho para dar brilho."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-pave-de-chocolate-e-cafe-com-mascarpone",
+  "menu": "gourmet",
+  "number": 31,
+  "name": "Pavê de chocolate e café com mascarpone",
+  "description": "Camadas de biscoito champanhe embebido em café, creme de mascarpone e ganache de chocolate.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "10 porções",
+  "basePortions": 10,
+  "ingredients": [
+   {
+    "name": "Biscoito champanhe",
+    "qty": 300.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Queijo mascarpone",
+    "qty": 250.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Creme de leite",
+    "qty": 300.0,
+    "unit": "ml",
+    "note": "fresco batido",
+    "group": null
+   },
+   {
+    "name": "Chocolate meio amargo",
+    "qty": 200.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Café forte frio",
+    "qty": 200.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Açúcar",
+    "qty": 4.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cacau em pó",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Derreta o chocolate com 100 ml do creme de leite até formar a ganache e reserve. Bata o mascarpone com o açúcar e incorpore o restante do creme batido. Molhe os biscoitos no café e monte camadas de biscoito, creme e ganache. Leve à geladeira por 4 horas e polvilhe o cacau antes de servir.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 10 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "40 min",
+   "cook": "",
+   "steps": [
+    "Derreta o chocolate com 100 ml do creme de leite até formar a ganache e reserve.",
+    "Bata o mascarpone com o açúcar e incorpore o restante do creme batido.",
+    "Molhe os biscoitos no café e monte camadas de biscoito, creme e ganache.",
+    "Leve à geladeira por 4 horas e polvilhe o cacau antes de servir."
+   ],
+   "tips": [
+    "Apresentação: Sirva em pratos ou taças bem gelados quando a sobremesa for fria, e finalize a montagem na hora de servir para preservar texturas crocantes, caldas e merengues."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-tiramisu-classico-italiano",
+  "menu": "gourmet",
+  "number": 32,
+  "name": "Tiramisù clássico italiano",
+  "description": "Sobremesa italiana de mascarpone e café, polvilhada com cacau, servida bem gelada.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Queijo mascarpone",
+    "qty": 400.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Creme de leite",
+    "qty": 300.0,
+    "unit": "ml",
+    "note": "fresco",
+    "group": null
+   },
+   {
+    "name": "Gema de ovo",
+    "qty": 4.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Açúcar",
+    "qty": 100.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Café forte frio",
+    "qty": 300.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Biscoito champanhe",
+    "qty": 200.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cacau em pó",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Bata as gemas com o açúcar em banho-maria por 5 minutos, até clarear. Deixe esfriar. Misture o mascarpone e incorpore o creme de leite batido em chantili. Molhe os biscoitos no café e alterne camadas de biscoito e creme em um refratário. Leve à geladeira por 6 horas e polvilhe o cacau na hora de servir.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "35 min",
+   "cook": "",
+   "steps": [
+    "Bata as gemas com o açúcar em banho-maria por 5 minutos, até clarear. Deixe esfriar.",
+    "Misture o mascarpone e incorpore o creme de leite batido em chantili.",
+    "Molhe os biscoitos no café e alterne camadas de biscoito e creme em um refratário.",
+    "Leve à geladeira por 6 horas e polvilhe o cacau na hora de servir."
+   ],
+   "tips": [
+    "Apresentação: Sirva em pratos ou taças bem gelados quando a sobremesa for fria, e finalize a montagem na hora de servir para preservar texturas crocantes, caldas e merengues."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-cheesecake-de-frutas-vermelhas",
+  "menu": "gourmet",
+  "number": 33,
+  "name": "Cheesecake de frutas vermelhas",
+  "description": "Cheesecake assado com base crocante de biscoito e calda brilhante de frutas vermelhas.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "10 porções",
+  "basePortions": 10,
+  "ingredients": [
+   {
+    "name": "Biscoito maisena",
+    "qty": 200.0,
+    "unit": "g",
+    "note": "triturado",
+    "group": null
+   },
+   {
+    "name": "Manteiga",
+    "qty": 100.0,
+    "unit": "g",
+    "note": "derretida",
+    "group": null
+   },
+   {
+    "name": "Cream cheese",
+    "qty": 600.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Açúcar",
+    "qty": 200.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Ovo",
+    "qty": 3.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Frutas vermelhas",
+    "qty": 200.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Creme de leite",
+    "qty": 100.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Suco de limão",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Misture o biscoito com a manteiga, forre uma forma de fundo removível e asse por 10 minutos a 180°C. Bata cream cheese, açúcar, ovos, creme de leite e limão até ficar liso e despeje sobre a base. Asse a 160°C por 50 minutos. Deixe esfriar e leve à geladeira por 4 horas. Ferva as frutas vermelhas com 2 colheres de sopa do açúcar por 5 minutos e sirva a calda fria sobre o cheesecake.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 10 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "1 hora e 20 min",
+   "cook": "",
+   "steps": [
+    "Misture o biscoito com a manteiga, forre uma forma de fundo removível e asse por 10 minutos a 180°C.",
+    "Bata cream cheese, açúcar, ovos, creme de leite e limão até ficar liso e despeje sobre a base.",
+    "Asse a 160°C por 50 minutos. Deixe esfriar e leve à geladeira por 4 horas.",
+    "Ferva as frutas vermelhas com 2 colheres de sopa do açúcar por 5 minutos e sirva a calda fria sobre o cheesecake."
+   ],
+   "tips": [
+    "Apresentação: Sirva em pratos ou taças bem gelados quando a sobremesa for fria, e finalize a montagem na hora de servir para preservar texturas crocantes, caldas e merengues."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-mousse-de-chocolate-com-flor-de-sal",
+  "menu": "gourmet",
+  "number": 34,
+  "name": "Mousse de chocolate com flor de sal",
+  "description": "Mousse aerada de chocolate meio amargo finalizada com flor de sal e raspas de chocolate.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Chocolate meio amargo",
+    "qty": 300.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Creme de leite",
+    "qty": 300.0,
+    "unit": "ml",
+    "note": "fresco",
+    "group": null
+   },
+   {
+    "name": "Ovo",
+    "qty": 4.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Açúcar",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Flor de sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Raspas de chocolate",
+    "qty": 50.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Derreta o chocolate em banho-maria e deixe amornar. Bata as gemas com o açúcar, junte o chocolate e depois o creme batido em chantili. Bata as claras em neve e incorpore delicadamente à mistura. Distribua em taças, leve à geladeira por 4 horas e finalize com flor de sal e raspas.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "25 min",
+   "cook": "",
+   "steps": [
+    "Derreta o chocolate em banho-maria e deixe amornar.",
+    "Bata as gemas com o açúcar, junte o chocolate e depois o creme batido em chantili.",
+    "Bata as claras em neve e incorpore delicadamente à mistura.",
+    "Distribua em taças, leve à geladeira por 4 horas e finalize com flor de sal e raspas."
+   ],
+   "tips": [
+    "Apresentação: Sirva em pratos ou taças bem gelados quando a sobremesa for fria, e finalize a montagem na hora de servir para preservar texturas crocantes, caldas e merengues."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-panna-cotta-de-baunilha-com-calda-de-maracuja",
+  "menu": "gourmet",
+  "number": 35,
+  "name": "Panna cotta de baunilha com calda de maracujá",
+  "description": "Creme italiano firme e delicado de baunilha com calda azedinha de maracujá.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "6 porções",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Creme de leite",
+    "qty": 500.0,
+    "unit": "ml",
+    "note": "fresco",
+    "group": null
+   },
+   {
+    "name": "Leite",
+    "qty": 100.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Açúcar",
+    "qty": 80.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Fava de baunilha ou",
+    "qty": 1.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Extrato de baunilha",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Gelatina em pó sem sabor",
+    "qty": 10.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Maracujá",
+    "qty": 3.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Açúcar",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": "para a calda",
+    "group": null
+   }
+  ],
+  "method": "Hidrate a gelatina conforme a embalagem. Aqueça o creme, o leite, o açúcar e a baunilha sem ferver, desligue e junte a gelatina dissolvida. Distribua em forminhas e leve à geladeira por 4 horas. Ferva a polpa do maracujá com o açúcar por 3 minutos, deixe esfriar e sirva sobre a panna cotta desenformada.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "25 min",
+   "cook": "",
+   "steps": [
+    "Hidrate a gelatina conforme a embalagem.",
+    "Aqueça o creme, o leite, o açúcar e a baunilha sem ferver, desligue e junte a gelatina dissolvida.",
+    "Distribua em forminhas e leve à geladeira por 4 horas.",
+    "Ferva a polpa do maracujá com o açúcar por 3 minutos, deixe esfriar e sirva sobre a panna cotta desenformada."
+   ],
+   "tips": [
+    "Apresentação: Sirva em pratos ou taças bem gelados quando a sobremesa for fria, e finalize a montagem na hora de servir para preservar texturas crocantes, caldas e merengues."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-torta-de-limao-siciliano-com-merengue",
+  "menu": "gourmet",
+  "number": 36,
+  "name": "Torta de limão siciliano com merengue",
+  "description": "Base crocante, creme intenso de limão siciliano e merengue dourado no maçarico ou forno.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Biscoito maisena",
+    "qty": 200.0,
+    "unit": "g",
+    "note": "triturado",
+    "group": null
+   },
+   {
+    "name": "Manteiga",
+    "qty": 100.0,
+    "unit": "g",
+    "note": "derretida",
+    "group": null
+   },
+   {
+    "name": "Leite condensado",
+    "qty": 395.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Suco de limão siciliano",
+    "qty": 120.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Gema de ovo",
+    "qty": 3.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Clara de ovo",
+    "qty": 3.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Açúcar",
+    "qty": 100.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Forre uma forma com o biscoito misturado à manteiga e asse por 10 minutos a 180°C. Misture leite condensado, suco de limão e gemas e despeje sobre a base. Asse por 15 minutos. Bata as claras com o açúcar em neve firme e cubra a torta. Doure o merengue no forno a 200°C por 5 minutos. Leve à geladeira por 2 horas antes de servir.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "1 hora",
+   "cook": "",
+   "steps": [
+    "Forre uma forma com o biscoito misturado à manteiga e asse por 10 minutos a 180°C.",
+    "Misture leite condensado, suco de limão e gemas e despeje sobre a base. Asse por 15 minutos.",
+    "Bata as claras com o açúcar em neve firme e cubra a torta.",
+    "Doure o merengue no forno a 200°C por 5 minutos. Leve à geladeira por 2 horas antes de servir."
+   ],
+   "tips": [
+    "Apresentação: Sirva em pratos ou taças bem gelados quando a sobremesa for fria, e finalize a montagem na hora de servir para preservar texturas crocantes, caldas e merengues."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-profiteroles-com-calda-quente-de-chocolate",
+  "menu": "gourmet",
+  "number": 37,
+  "name": "Profiteroles com calda quente de chocolate",
+  "description": "Carolinas recheadas com creme de confeiteiro, servidas com calda quente de chocolate.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Água",
+    "qty": 250.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Manteiga",
+    "qty": 100.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Farinha de trigo",
+    "qty": 150.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Ovo",
+    "qty": 4.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Leite",
+    "qty": 500.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Açúcar",
+    "qty": 4.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Amido de milho",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Chocolate meio amargo",
+    "qty": 200.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Ferva água e manteiga, junte a farinha de uma vez e mexa até soltar da panela. Incorpore os ovos um a um. Modele bolinhas e asse a 200°C por 25 minutos, até dourar. Ferva o leite com açúcar e amido até engrossar, deixe esfriar e recheie as carolinas. Derreta o chocolate com 100 ml de leite e sirva a calda quente por cima.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "1 hora e 10 min",
+   "cook": "",
+   "steps": [
+    "Ferva água e manteiga, junte a farinha de uma vez e mexa até soltar da panela. Incorpore os ovos um a um.",
+    "Modele bolinhas e asse a 200°C por 25 minutos, até dourar.",
+    "Ferva o leite com açúcar e amido até engrossar, deixe esfriar e recheie as carolinas.",
+    "Derreta o chocolate com 100 ml de leite e sirva a calda quente por cima."
+   ],
+   "tips": [
+    "Apresentação: Sirva em pratos ou taças bem gelados quando a sobremesa for fria, e finalize a montagem na hora de servir para preservar texturas crocantes, caldas e merengues."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-creme-brulee-de-baunilha",
+  "menu": "gourmet",
+  "number": 38,
+  "name": "Crème brûlée de baunilha",
+  "description": "Creme de baunilha com casquinha crocante de açúcar caramelizado.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "6 porções",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Creme de leite",
+    "qty": 500.0,
+    "unit": "ml",
+    "note": "fresco",
+    "group": null
+   },
+   {
+    "name": "Gema de ovo",
+    "qty": 6.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Açúcar",
+    "qty": 80.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Extrato de baunilha",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Açúcar cristal",
+    "qty": 6.0,
+    "unit": "colher-cha",
+    "note": "para caramelizar",
+    "group": null
+   }
+  ],
+  "method": "Aqueça o creme com a baunilha sem ferver. Bata as gemas com o açúcar, junte o creme morno aos poucos e coe. Distribua em ramequins e asse em banho-maria a 160°C por 35 minutos. Leve à geladeira por 4 horas. Polvilhe o açúcar cristal e caramelize com maçarico ou grill bem quente antes de servir.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "50 min",
+   "cook": "",
+   "steps": [
+    "Aqueça o creme com a baunilha sem ferver.",
+    "Bata as gemas com o açúcar, junte o creme morno aos poucos e coe.",
+    "Distribua em ramequins e asse em banho-maria a 160°C por 35 minutos. Leve à geladeira por 4 horas.",
+    "Polvilhe o açúcar cristal e caramelize com maçarico ou grill bem quente antes de servir."
+   ],
+   "tips": [
+    "Apresentação: Sirva em pratos ou taças bem gelados quando a sobremesa for fria, e finalize a montagem na hora de servir para preservar texturas crocantes, caldas e merengues."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-bolo-de-nozes-com-doce-de-leite-e-figos",
+  "menu": "gourmet",
+  "number": 39,
+  "name": "Bolo de nozes com doce de leite e figos",
+  "description": "Bolo úmido de nozes coberto com doce de leite e figos frescos, clássico de ceia sofisticada.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "12 porções",
+  "basePortions": 12,
+  "ingredients": [
+   {
+    "name": "Nozes",
+    "qty": 200.0,
+    "unit": "g",
+    "note": "trituradas",
+    "group": null
+   },
+   {
+    "name": "Farinha de trigo",
+    "qty": 200.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Açúcar",
+    "qty": 200.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Ovo",
+    "qty": 4.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Manteiga",
+    "qty": 150.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Fermento em pó",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Doce de leite cremoso",
+    "qty": 300.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Figo",
+    "qty": 4.0,
+    "unit": "un",
+    "note": "fresco fatiado",
+    "group": null
+   }
+  ],
+  "method": "Bata manteiga, açúcar e gemas até clarear. Junte farinha, nozes e fermento. Incorpore as claras batidas em neve e despeje em forma untada. Asse a 180°C por 40 minutos e deixe esfriar. Cubra com o doce de leite e decore com os figos.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 12 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "1 hora",
+   "cook": "",
+   "steps": [
+    "Bata manteiga, açúcar e gemas até clarear. Junte farinha, nozes e fermento.",
+    "Incorpore as claras batidas em neve e despeje em forma untada.",
+    "Asse a 180°C por 40 minutos e deixe esfriar.",
+    "Cubra com o doce de leite e decore com os figos."
+   ],
+   "tips": [
+    "Apresentação: Sirva em pratos ou taças bem gelados quando a sobremesa for fria, e finalize a montagem na hora de servir para preservar texturas crocantes, caldas e merengues."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-peras-ao-vinho-tinto-com-especiarias",
+  "menu": "gourmet",
+  "number": 40,
+  "name": "Peras ao vinho tinto com especiarias",
+  "description": "Peras cozidas lentamente em vinho tinto com canela, anis e laranja, servidas mornas ou geladas.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "6 porções",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Pera firme",
+    "qty": 6.0,
+    "unit": "un",
+    "note": "descascada",
+    "group": null
+   },
+   {
+    "name": "Vinho tinto seco",
+    "qty": 750.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Açúcar",
+    "qty": 200.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Pau de canela",
+    "qty": 1.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Anis-estrelado",
+    "qty": 2.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Casca de laranja",
+    "qty": 1.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Água",
+    "qty": 200.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Ferva vinho, água, açúcar, canela, anis e casca de laranja por 5 minutos. Adicione as peras e cozinhe em fogo baixo por 30 minutos, virando na metade. Retire as peras e ferva a calda por mais 10 minutos, até encorpar. Sirva as peras com a calda quente ou gelada.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "45 min",
+   "cook": "",
+   "steps": [
+    "Ferva vinho, água, açúcar, canela, anis e casca de laranja por 5 minutos.",
+    "Adicione as peras e cozinhe em fogo baixo por 30 minutos, virando na metade.",
+    "Retire as peras e ferva a calda por mais 10 minutos, até encorpar.",
+    "Sirva as peras com a calda quente ou gelada."
+   ],
+   "tips": [
+    "Apresentação: Sirva em pratos ou taças bem gelados quando a sobremesa for fria, e finalize a montagem na hora de servir para preservar texturas crocantes, caldas e merengues."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-semifreddo-de-pistache-com-crocante",
+  "menu": "gourmet",
+  "number": 41,
+  "name": "Semifreddo de pistache com crocante",
+  "description": "Sobremesa gelada italiana de pistache, entre o sorvete e a mousse, com crocante de pistache.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Creme de leite",
+    "qty": 400.0,
+    "unit": "ml",
+    "note": "fresco",
+    "group": null
+   },
+   {
+    "name": "Pasta",
+    "qty": 150.0,
+    "unit": "g",
+    "note": "ou creme de pistache",
+    "group": null
+   },
+   {
+    "name": "Ovo",
+    "qty": 3.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Açúcar",
+    "qty": 100.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Pistache",
+    "qty": 80.0,
+    "unit": "g",
+    "note": "triturado grosseiro",
+    "group": null
+   },
+   {
+    "name": "Extrato de baunilha",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Bata as gemas com metade do açúcar em banho-maria até clarear e deixe esfriar. Misture a pasta de pistache e a baunilha e incorpore o creme de leite batido em chantili. Bata as claras com o restante do açúcar e incorpore delicadamente. Forre uma forma com filme plástico, despeje a mistura e congele por 6 horas. Sirva fatiado com o pistache crocante.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "30 min",
+   "cook": "",
+   "steps": [
+    "Bata as gemas com metade do açúcar em banho-maria até clarear e deixe esfriar.",
+    "Misture a pasta de pistache e a baunilha e incorpore o creme de leite batido em chantili.",
+    "Bata as claras com o restante do açúcar e incorpore delicadamente.",
+    "Forre uma forma com filme plástico, despeje a mistura e congele por 6 horas. Sirva fatiado com o pistache crocante."
+   ],
+   "tips": [
+    "Apresentação: Sirva em pratos ou taças bem gelados quando a sobremesa for fria, e finalize a montagem na hora de servir para preservar texturas crocantes, caldas e merengues."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-tarte-tatin-de-maca-com-amendoas",
+  "menu": "gourmet",
+  "number": 42,
+  "name": "Tarte Tatin de maçã com amêndoas",
+  "description": "Torta invertida francesa de maçãs caramelizadas com massa folhada e amêndoas.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Maçã",
+    "qty": 6.0,
+    "unit": "un",
+    "note": "descascada em fatias grossas",
+    "group": null
+   },
+   {
+    "name": "Açúcar",
+    "qty": 150.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Manteiga",
+    "qty": 80.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Massa folhada",
+    "qty": 300.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Amêndoas laminadas",
+    "qty": 50.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Canela em pó",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Suco de limão",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Regue as maçãs com o limão e a canela. Derreta o açúcar com a manteiga em frigideira que vá ao forno até formar um caramelo dourado. Arrume as maçãs sobre o caramelo e cubra com a massa folhada, dobrando as bordas para dentro. Asse a 200°C por 25 minutos, desenforme morna e finalize com as amêndoas tostadas.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "55 min",
+   "cook": "",
+   "steps": [
+    "Regue as maçãs com o limão e a canela.",
+    "Derreta o açúcar com a manteiga em frigideira que vá ao forno até formar um caramelo dourado.",
+    "Arrume as maçãs sobre o caramelo e cubra com a massa folhada, dobrando as bordas para dentro.",
+    "Asse a 200°C por 25 minutos, desenforme morna e finalize com as amêndoas tostadas."
+   ],
+   "tips": [
+    "Apresentação: Sirva em pratos ou taças bem gelados quando a sobremesa for fria, e finalize a montagem na hora de servir para preservar texturas crocantes, caldas e merengues."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-trufas-de-chocolate-com-laranja",
+  "menu": "gourmet",
+  "number": 43,
+  "name": "Trufas de chocolate com laranja",
+  "description": "Trufas cremosas de chocolate com raspas de laranja, enroladas em cacau.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "20 unidades",
+  "basePortions": 10,
+  "ingredients": [
+   {
+    "name": "Chocolate meio amargo",
+    "qty": 300.0,
+    "unit": "g",
+    "note": "picado",
+    "group": null
+   },
+   {
+    "name": "Creme de leite",
+    "qty": 200.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Raspas de laranja",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Manteiga",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cacau em pó",
+    "qty": 3.0,
+    "unit": "colher-sopa",
+    "note": "para enrolar",
+    "group": null
+   }
+  ],
+  "method": "Aqueça o creme de leite até quase ferver e despeje sobre o chocolate. Mexa até derreter, junte a manteiga e as raspas de laranja. Leve à geladeira por 3 horas, até firmar. Modele bolinhas, passe no cacau e conserve geladas até servir.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 20 unidades.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "30 min",
+   "cook": "",
+   "steps": [
+    "Aqueça o creme de leite até quase ferver e despeje sobre o chocolate.",
+    "Mexa até derreter, junte a manteiga e as raspas de laranja.",
+    "Leve à geladeira por 3 horas, até firmar.",
+    "Modele bolinhas, passe no cacau e conserve geladas até servir."
+   ],
+   "tips": [
+    "Apresentação: Sirva em pratos ou taças bem gelados quando a sobremesa for fria, e finalize a montagem na hora de servir para preservar texturas crocantes, caldas e merengues."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-rabanada-gourmet-com-creme-ingles",
+  "menu": "gourmet",
+  "number": 44,
+  "name": "Rabanada gourmet com creme inglês",
+  "description": "Fatias de brioche douradas com açúcar e canela, servidas com creme inglês de baunilha.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Pão brioche",
+    "qty": 8.0,
+    "unit": "fatia",
+    "note": "grossas",
+    "group": null
+   },
+   {
+    "name": "Leite",
+    "qty": 300.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Ovo",
+    "qty": 2.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Açúcar",
+    "qty": 4.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Canela em pó",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Manteiga",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Creme inglês pronto",
+    "qty": 300.0,
+    "unit": "ml",
+    "note": "ou caseiro",
+    "group": null
+   }
+  ],
+  "method": "Bata o leite com os ovos e metade do açúcar e molhe as fatias de brioche rapidamente. Doure as fatias na manteiga por 2 minutos de cada lado. Passe as rabanadas ainda quentes no restante do açúcar misturado à canela. Sirva mornas com o creme inglês por cima ou à parte.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "40 min",
+   "cook": "",
+   "steps": [
+    "Bata o leite com os ovos e metade do açúcar e molhe as fatias de brioche rapidamente.",
+    "Doure as fatias na manteiga por 2 minutos de cada lado.",
+    "Passe as rabanadas ainda quentes no restante do açúcar misturado à canela.",
+    "Sirva mornas com o creme inglês por cima ou à parte."
+   ],
+   "tips": [
+    "Apresentação: Sirva em pratos ou taças bem gelados quando a sobremesa for fria, e finalize a montagem na hora de servir para preservar texturas crocantes, caldas e merengues."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-parfait-de-iogurte-com-frutas-vermelhas-e-granola-de-castanhas",
+  "menu": "gourmet",
+  "number": 45,
+  "name": "Parfait de iogurte com frutas vermelhas e granola de castanhas",
+  "description": "Taças em camadas de iogurte grego, frutas vermelhas e granola crocante de castanhas.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "6 porções",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Iogurte grego natural",
+    "qty": 500.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Frutas vermelhas frescas",
+    "qty": 300.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Granola de castanhas",
+    "qty": 150.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Mel",
+    "qty": 3.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Raspas de limão siciliano",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Hortelã",
+    "qty": 6.0,
+    "unit": "folha",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Misture o iogurte com o mel e as raspas de limão. Em taças, monte camadas de iogurte, frutas vermelhas e granola. Repita as camadas, terminando com frutas e granola. Decore com a hortelã e sirva imediatamente para manter a crocância.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "20 min",
+   "cook": "",
+   "steps": [
+    "Misture o iogurte com o mel e as raspas de limão.",
+    "Em taças, monte camadas de iogurte, frutas vermelhas e granola.",
+    "Repita as camadas, terminando com frutas e granola.",
+    "Decore com a hortelã e sirva imediatamente para manter a crocância."
+   ],
+   "tips": [
+    "Apresentação: Sirva em pratos ou taças bem gelados quando a sobremesa for fria, e finalize a montagem na hora de servir para preservar texturas crocantes, caldas e merengues."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-clericot-natalino-sem-alcool",
+  "menu": "gourmet",
+  "number": 46,
+  "name": "Clericot natalino sem álcool",
+  "description": "Versão sem álcool do clericot, com suco de uva branca, frutas picadas e água com gás.",
+  "kind": "bebida",
+  "category": "Bebidas",
+  "role": "bebida",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Suco de uva branca integral",
+    "qty": 1.0,
+    "unit": "l",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Água com gás",
+    "qty": 500.0,
+    "unit": "ml",
+    "note": "gelada",
+    "group": null
+   },
+   {
+    "name": "Maçã",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "em cubos",
+    "group": null
+   },
+   {
+    "name": "Pera",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "em cubos",
+    "group": null
+   },
+   {
+    "name": "Morango",
+    "qty": 200.0,
+    "unit": "g",
+    "note": "fatiado",
+    "group": null
+   },
+   {
+    "name": "Uva verde",
+    "qty": 200.0,
+    "unit": "g",
+    "note": "cortada ao meio",
+    "group": null
+   },
+   {
+    "name": "Laranja",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "em rodelas",
+    "group": null
+   },
+   {
+    "name": "Hortelã",
+    "qty": 10.0,
+    "unit": "folha",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Coloque todas as frutas em uma jarra grande e despeje o suco de uva. Leve à geladeira por 1 hora para os sabores se misturarem. Na hora de servir, adicione a água com gás gelada e misture delicadamente. Sirva em taças com as frutas e a hortelã.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "15 min",
+   "cook": "",
+   "steps": [
+    "Coloque todas as frutas em uma jarra grande e despeje o suco de uva.",
+    "Leve à geladeira por 1 hora para os sabores se misturarem.",
+    "Na hora de servir, adicione a água com gás gelada e misture delicadamente.",
+    "Sirva em taças com as frutas e a hortelã."
+   ],
+   "tips": [
+    "Apresentação: Sirva sempre bem geladas, em jarra ou taças transparentes para mostrar as frutas e as cores. Reponha o gelo ao longo da noite para manter o frescor."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-ponche-de-frutas-vermelhas-com-gengibre",
+  "menu": "gourmet",
+  "number": 47,
+  "name": "Ponche de frutas vermelhas com gengibre",
+  "description": "Ponche rosado e levemente picante, com frutas vermelhas, gengibre e água com gás.",
+  "kind": "bebida",
+  "category": "Bebidas",
+  "role": "bebida",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Frutas vermelhas frescas",
+    "qty": 500.0,
+    "unit": "g",
+    "note": "ou congeladas",
+    "group": null
+   },
+   {
+    "name": "Água",
+    "qty": 1.0,
+    "unit": "l",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Açúcar",
+    "qty": 4.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Gengibre",
+    "qty": 20.0,
+    "unit": "g",
+    "note": "fresco fatiado",
+    "group": null
+   },
+   {
+    "name": "Água com gás",
+    "qty": 500.0,
+    "unit": "ml",
+    "note": "gelada",
+    "group": null
+   },
+   {
+    "name": "Limão",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "em rodelas",
+    "group": null
+   }
+  ],
+  "method": "Ferva a água com as frutas vermelhas, o açúcar e o gengibre por 8 minutos. Coe, deixe esfriar e leve à geladeira por 2 horas. Transfira para uma jarra, junte a água com gás e as rodelas de limão. Sirva bem gelado, com gelo a gosto.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções. Pimentas e temperos fortes aumentam menos que o resto, para não pesar no sabor; prove e ajuste.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "15 min",
+   "cook": "",
+   "steps": [
+    "Ferva a água com as frutas vermelhas, o açúcar e o gengibre por 8 minutos.",
+    "Coe, deixe esfriar e leve à geladeira por 2 horas.",
+    "Transfira para uma jarra, junte a água com gás e as rodelas de limão.",
+    "Sirva bem gelado, com gelo a gosto."
+   ],
+   "tips": [
+    "Apresentação: Sirva sempre bem geladas, em jarra ou taças transparentes para mostrar as frutas e as cores. Reponha o gelo ao longo da noite para manter o frescor."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-limonada-de-limao-siciliano-com-alecrim",
+  "menu": "gourmet",
+  "number": 48,
+  "name": "Limonada de limão siciliano com alecrim",
+  "description": "Limonada perfumada com xarope leve de alecrim, elegante para acompanhar pratos assados.",
+  "kind": "bebida",
+  "category": "Bebidas",
+  "role": "bebida",
+  "yieldText": "6 porções",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Limão siciliano",
+    "qty": 6.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Água",
+    "qty": 1.0,
+    "unit": "l",
+    "note": "gelada",
+    "group": null
+   },
+   {
+    "name": "Açúcar",
+    "qty": 6.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Alecrim",
+    "qty": 2.0,
+    "unit": "ramo",
+    "note": "fresco",
+    "group": null
+   },
+   {
+    "name": "Água",
+    "qty": 500.0,
+    "unit": "ml",
+    "note": "para o xarope",
+    "group": null
+   }
+  ],
+  "method": "Ferva 500 ml de água com o açúcar e o alecrim por 3 minutos. Deixe esfriar e coe. Esprema os limões e misture o suco com a água gelada. Adicione o xarope de alecrim aos poucos, provando até equilibrar. Sirva gelada, decorada com 1 ramo de alecrim por copo, se desejar.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "20 min",
+   "cook": "",
+   "steps": [
+    "Ferva 500 ml de água com o açúcar e o alecrim por 3 minutos. Deixe esfriar e coe.",
+    "Esprema os limões e misture o suco com a água gelada.",
+    "Adicione o xarope de alecrim aos poucos, provando até equilibrar.",
+    "Sirva gelada, decorada com 1 ramo de alecrim por copo, se desejar."
+   ],
+   "tips": [
+    "Apresentação: Sirva sempre bem geladas, em jarra ou taças transparentes para mostrar as frutas e as cores. Reponha o gelo ao longo da noite para manter o frescor."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-suco-de-abacaxi-com-hortela-e-agua-de-coco",
+  "menu": "gourmet",
+  "number": 49,
+  "name": "Suco de abacaxi com hortelã e água de coco",
+  "description": "Suco refrescante de abacaxi batido com hortelã e água de coco, sem açúcar adicionado.",
+  "kind": "bebida",
+  "category": "Bebidas",
+  "role": "bebida",
+  "yieldText": "6 porções",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Abacaxi",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "maduro em cubos",
+    "group": null
+   },
+   {
+    "name": "Água de coco",
+    "qty": 500.0,
+    "unit": "ml",
+    "note": "gelada",
+    "group": null
+   },
+   {
+    "name": "Hortelã",
+    "qty": 10.0,
+    "unit": "folha",
+    "note": "fresca",
+    "group": null
+   },
+   {
+    "name": "Suco de limão",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Gelo",
+    "qty": 1.0,
+    "unit": "xicara",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Coloque o abacaxi, a água de coco, a hortelã e o limão no liquidificador. Bata por 1 minuto, até ficar homogêneo. Sirva imediatamente com o gelo, sem coar para manter as fibras. Decore cada copo com 1 folha de hortelã.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "10 min",
+   "cook": "",
+   "steps": [
+    "Coloque o abacaxi, a água de coco, a hortelã e o limão no liquidificador.",
+    "Bata por 1 minuto, até ficar homogêneo.",
+    "Sirva imediatamente com o gelo, sem coar para manter as fibras.",
+    "Decore cada copo com 1 folha de hortelã."
+   ],
+   "tips": [
+    "Apresentação: Sirva sempre bem geladas, em jarra ou taças transparentes para mostrar as frutas e as cores. Reponha o gelo ao longo da noite para manter o frescor."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-cha-gelado-de-hibisco-com-laranja-e-canela",
+  "menu": "gourmet",
+  "number": 50,
+  "name": "Chá gelado de hibisco com laranja e canela",
+  "description": "Chá gelado rubi de hibisco com laranja e canela, servido bem gelado com gelo e hortelã.",
+  "kind": "bebida",
+  "category": "Bebidas",
+  "role": "bebida",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Flores de hibisco secas",
+    "qty": 4.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Água",
+    "qty": 1.5,
+    "unit": "l",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Laranja",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "em rodelas",
+    "group": null
+   },
+   {
+    "name": "Pau de canela",
+    "qty": 1.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Açúcar",
+    "qty": 4.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Gelo",
+    "qty": 1.0,
+    "unit": "xicara",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Ferva a água com a canela por 3 minutos, desligue e adicione o hibisco. Tampe e deixe em infusão por 10 minutos. Coe e adoce ainda morno. Leve à geladeira por 2 horas. Sirva com as rodelas de laranja e o gelo.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "25 min",
+   "cook": "",
+   "steps": [
+    "Ferva a água com a canela por 3 minutos, desligue e adicione o hibisco.",
+    "Tampe e deixe em infusão por 10 minutos. Coe e adoce ainda morno.",
+    "Leve à geladeira por 2 horas.",
+    "Sirva com as rodelas de laranja e o gelo."
+   ],
+   "tips": [
+    "Apresentação: Sirva sempre bem geladas, em jarra ou taças transparentes para mostrar as frutas e as cores. Reponha o gelo ao longo da noite para manter o frescor."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-agua-aromatizada-de-morango-manjericao-e-limao",
+  "menu": "gourmet",
+  "number": 51,
+  "name": "Água aromatizada de morango, manjericão e limão",
+  "description": "Água aromatizada delicada e perfumada, ideal para a mesa da ceia durante toda a noite.",
+  "kind": "bebida",
+  "category": "Bebidas",
+  "role": "bebida",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Água",
+    "qty": 2.0,
+    "unit": "l",
+    "note": "gelada",
+    "group": null
+   },
+   {
+    "name": "Morango",
+    "qty": 200.0,
+    "unit": "g",
+    "note": "fatiado",
+    "group": null
+   },
+   {
+    "name": "Limão siciliano",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "em rodelas",
+    "group": null
+   },
+   {
+    "name": "Manjericão",
+    "qty": 10.0,
+    "unit": "folha",
+    "note": "fresco",
+    "group": null
+   },
+   {
+    "name": "Gelo",
+    "qty": 1.0,
+    "unit": "xicara",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Coloque os morangos, o limão e o manjericão em uma jarra grande. Despeje a água gelada e misture delicadamente. Leve à geladeira por 1 hora para aromatizar. Sirva com o gelo, repondo a água ao longo da ceia.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "10 min",
+   "cook": "",
+   "steps": [
+    "Coloque os morangos, o limão e o manjericão em uma jarra grande.",
+    "Despeje a água gelada e misture delicadamente.",
+    "Leve à geladeira por 1 hora para aromatizar.",
+    "Sirva com o gelo, repondo a água ao longo da ceia."
+   ],
+   "tips": [
+    "Apresentação: Sirva sempre bem geladas, em jarra ou taças transparentes para mostrar as frutas e as cores. Reponha o gelo ao longo da noite para manter o frescor."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-vitamina-de-manga-com-maracuja-e-iogurte",
+  "menu": "gourmet",
+  "number": 52,
+  "name": "Vitamina de manga com maracujá e iogurte",
+  "description": "Vitamina cremosa de manga e maracujá com iogurte natural, sem açúcar adicionado.",
+  "kind": "bebida",
+  "category": "Bebidas",
+  "role": "bebida",
+  "yieldText": "4 porções",
+  "basePortions": 4,
+  "ingredients": [
+   {
+    "name": "Manga",
+    "qty": 2.0,
+    "unit": "un",
+    "note": "madura em cubos",
+    "group": null
+   },
+   {
+    "name": "Maracujá",
+    "qty": 2.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Iogurte natural integral",
+    "qty": 300.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Leite",
+    "qty": 200.0,
+    "unit": "ml",
+    "note": "gelado",
+    "group": null
+   },
+   {
+    "name": "Gelo",
+    "qty": 1.0,
+    "unit": "xicara",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Retire a polpa dos maracujás e coloque no liquidificador com a manga. Adicione o iogurte, o leite e o gelo. Bata por 1 minuto, até ficar cremosa e homogênea. Sirva imediatamente em copos altos.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 4 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "10 min",
+   "cook": "",
+   "steps": [
+    "Retire a polpa dos maracujás e coloque no liquidificador com a manga.",
+    "Adicione o iogurte, o leite e o gelo.",
+    "Bata por 1 minuto, até ficar cremosa e homogênea.",
+    "Sirva imediatamente em copos altos."
+   ],
+   "tips": [
+    "Apresentação: Sirva sempre bem geladas, em jarra ou taças transparentes para mostrar as frutas e as cores. Reponha o gelo ao longo da noite para manter o frescor."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-mocktail-de-roma-com-agua-tonica",
+  "menu": "gourmet",
+  "number": 53,
+  "name": "Mocktail de romã com água tônica",
+  "description": "Drink sem álcool de romã com tônica, limão e alecrim, servido em taça como um coquetel clássico.",
+  "kind": "bebida",
+  "category": "Bebidas",
+  "role": "bebida",
+  "yieldText": "4 porções",
+  "basePortions": 4,
+  "ingredients": [
+   {
+    "name": "Suco de romã",
+    "qty": 400.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Água tônica",
+    "qty": 400.0,
+    "unit": "ml",
+    "note": "gelada",
+    "group": null
+   },
+   {
+    "name": "Limão-taiti",
+    "qty": 1.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Alecrim",
+    "qty": 4.0,
+    "unit": "ramo",
+    "note": "fresco",
+    "group": null
+   },
+   {
+    "name": "Sementes de romã",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Gelo",
+    "qty": 1.0,
+    "unit": "xicara",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Encha as taças com o gelo. Divida o suco de romã entre as taças e complete com a água tônica. Esprema algumas gotas de limão em cada taça e misture delicadamente. Decore com as sementes de romã e 1 ramo de alecrim por taça.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 4 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "10 min",
+   "cook": "",
+   "steps": [
+    "Encha as taças com o gelo.",
+    "Divida o suco de romã entre as taças e complete com a água tônica.",
+    "Esprema algumas gotas de limão em cada taça e misture delicadamente.",
+    "Decore com as sementes de romã e 1 ramo de alecrim por taça."
+   ],
+   "tips": [
+    "Apresentação: Sirva sempre bem geladas, em jarra ou taças transparentes para mostrar as frutas e as cores. Reponha o gelo ao longo da noite para manter o frescor."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-chocolate-quente-gourmet-com-especiarias",
+  "menu": "gourmet",
+  "number": 54,
+  "name": "Chocolate quente gourmet com especiarias",
+  "description": "Chocolate quente encorpado com chocolate meio amargo, canela e toque de pimenta.",
+  "kind": "bebida",
+  "category": "Bebidas",
+  "role": "bebida",
+  "yieldText": "4 porções",
+  "basePortions": 4,
+  "ingredients": [
+   {
+    "name": "Leite integral",
+    "qty": 600.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Chocolate meio amargo",
+    "qty": 150.0,
+    "unit": "g",
+    "note": "picado",
+    "group": null
+   },
+   {
+    "name": "Cacau em pó",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Açúcar",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Pau de canela",
+    "qty": 1.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Pimenta caiena",
+    "qty": 1.0,
+    "unit": "pitada",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Aqueça o leite com a canela até quase ferver e retire a canela. Adicione o chocolate, o cacau e o açúcar, mexendo até derreter e engrossar levemente. Finalize com a pitada de pimenta e misture bem. Sirva bem quente em xícaras.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 4 porções. Pimentas e temperos fortes aumentam menos que o resto, para não pesar no sabor; prove e ajuste.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "15 min",
+   "cook": "",
+   "steps": [
+    "Aqueça o leite com a canela até quase ferver e retire a canela.",
+    "Adicione o chocolate, o cacau e o açúcar, mexendo até derreter e engrossar levemente.",
+    "Finalize com a pitada de pimenta e misture bem.",
+    "Sirva bem quente em xícaras."
+   ],
+   "tips": [
+    "Apresentação: Sirva sempre bem geladas, em jarra ou taças transparentes para mostrar as frutas e as cores. Reponha o gelo ao longo da noite para manter o frescor."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "gou-suco-de-maca-com-couve-gengibre-e-limao",
+  "menu": "gourmet",
+  "number": 55,
+  "name": "Suco de maçã com couve, gengibre e limão",
+  "description": "Suco verde natalino de maçã, couve e gengibre, fresco e levemente picante.",
+  "kind": "bebida",
+  "category": "Bebidas",
+  "role": "bebida",
+  "yieldText": "4 porções",
+  "basePortions": 4,
+  "ingredients": [
+   {
+    "name": "Maçã verde",
+    "qty": 4.0,
+    "unit": "un",
+    "note": "ou fuji",
+    "group": null
+   },
+   {
+    "name": "Couve sem o talo",
+    "qty": 4.0,
+    "unit": "folha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Gengibre",
+    "qty": 10.0,
+    "unit": "g",
+    "note": "fresco",
+    "group": null
+   },
+   {
+    "name": "Limão-taiti",
+    "qty": 1.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Água",
+    "qty": 500.0,
+    "unit": "ml",
+    "note": "gelada",
+    "group": null
+   },
+   {
+    "name": "Gelo",
+    "qty": 1.0,
+    "unit": "xicara",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Corte as maçãs em pedaços, retirando as sementes. Coloque todos os ingredientes no liquidificador, com o suco do limão. Bata por 1 minuto e coe apenas se preferir uma textura mais leve. Sirva imediatamente com o gelo.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 4 porções. Pimentas e temperos fortes aumentam menos que o resto, para não pesar no sabor; prove e ajuste.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "10 min",
+   "cook": "",
+   "steps": [
+    "Corte as maçãs em pedaços, retirando as sementes.",
+    "Coloque todos os ingredientes no liquidificador, com o suco do limão.",
+    "Bata por 1 minuto e coe apenas se preferir uma textura mais leve.",
+    "Sirva imediatamente com o gelo."
+   ],
+   "tips": [
+    "Apresentação: Sirva sempre bem geladas, em jarra ou taças transparentes para mostrar as frutas e as cores. Reponha o gelo ao longo da noite para manter o frescor."
+   ],
+   "swaps": [],
+   "storage": ""
+  }
+ }
+]

@@ -1,0 +1,4617 @@
+[
+ {
+  "id": "veg-salada-natalina-de-folhas-pera-e-nozes",
+  "menu": "vegetariano",
+  "number": 1,
+  "name": "Salada Natalina de Folhas, Pera e Nozes",
+  "description": "Folhas verdes com pera fatiada, nozes e vinagrete de laranja para abrir a ceia com frescor.",
+  "kind": "salgado",
+  "category": "Entradas",
+  "role": "salada",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Alface americana",
+    "qty": 1.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Rúcula",
+    "qty": 100.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Pera",
+    "qty": 2.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Nozes",
+    "qty": 80.0,
+    "unit": "g",
+    "note": "picadas",
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 4.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Suco de laranja",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Pimenta-do-reino",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Lave e seque as folhas e disponha em uma travessa ampla. Fatie as peras em lâminas finas e distribua sobre as folhas. Toste as nozes em frigideira seca por 3 minutos e salpique por cima. Misture azeite, suco de laranja, sal e pimenta e regue na hora de servir.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções. Pimentas e temperos fortes aumentam menos que o resto, para não pesar no sabor; prove e ajuste.",
+  "status": "rascunho",
+  "tags": [
+   "Vegano"
+  ],
+  "details": {
+   "prep": "20 min",
+   "cook": "",
+   "steps": [
+    "Lave e seque as folhas e disponha em uma travessa ampla.",
+    "Fatie as peras em lâminas finas e distribua sobre as folhas.",
+    "Toste as nozes em frigideira seca por 3 minutos e salpique por cima.",
+    "Misture azeite, suco de laranja, sal e pimenta e regue na hora de servir."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-pate-de-grao-de-bico-com-ervas",
+  "menu": "vegetariano",
+  "number": 2,
+  "name": "Patê de Grão-de-Bico com Ervas",
+  "description": "Patê cremoso de grão-de-bico temperado com limão e ervas, para torradas e canapés.",
+  "kind": "salgado",
+  "category": "Entradas",
+  "role": "entrada",
+  "yieldText": "10 porções",
+  "basePortions": 10,
+  "ingredients": [
+   {
+    "name": "Grão-de-bico cozido",
+    "qty": 400.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Tahine",
+    "qty": 3.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Suco de limão",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Alho",
+    "qty": 1.0,
+    "unit": "dente",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Água",
+    "qty": 4.0,
+    "unit": "colher-sopa",
+    "note": "gelada",
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Salsinha",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": "picada",
+    "group": null
+   }
+  ],
+  "method": "Escorra o grão-de-bico e reserve parte da água do cozimento. Bata no processador grão-de-bico, tahine, limão, alho, azeite e sal. Adicione a água gelada aos poucos até ficar cremoso. Transfira para um pote, finalize com salsinha e um fio de azeite e sirva com torradas.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 10 porções.",
+  "status": "rascunho",
+  "tags": [
+   "Vegano"
+  ],
+  "details": {
+   "prep": "25 min",
+   "cook": "",
+   "steps": [
+    "Escorra o grão-de-bico e reserve parte da água do cozimento.",
+    "Bata no processador grão-de-bico, tahine, limão, alho, azeite e sal.",
+    "Adicione a água gelada aos poucos até ficar cremoso.",
+    "Transfira para um pote, finalize com salsinha e um fio de azeite e sirva com torradas."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-canapes-de-pepino-com-creme-de-castanha",
+  "menu": "vegetariano",
+  "number": 3,
+  "name": "Canapés de Pepino com Creme de Castanha",
+  "description": "Rodelas firmes de pepino com creme de castanha-de-caju e tomate-cereja, servidas geladas.",
+  "kind": "salgado",
+  "category": "Entradas",
+  "role": "entrada",
+  "yieldText": "12 unidades",
+  "basePortions": 12,
+  "ingredients": [
+   {
+    "name": "Pepino japonês",
+    "qty": 2.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Castanha-de-caju crua",
+    "qty": 150.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Água",
+    "qty": 100.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Suco de limão",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Tomate-cereja",
+    "qty": 6.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cebolinha",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": "picada",
+    "group": null
+   }
+  ],
+  "method": "Deixe as castanhas de molho em água por 4 horas e escorra. Bata as castanhas com água, limão e sal até formar um creme liso e leve a geladeira por 30 minutos. Corte os pepinos em rodelas de 1 cm e seque com papel-toalha. Coloque 1 colher de chá de creme sobre cada rodela, decore com meio tomate-cereja e cebolinha.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 12 unidades.",
+  "status": "rascunho",
+  "tags": [
+   "Vegano"
+  ],
+  "details": {
+   "prep": "20 min",
+   "cook": "",
+   "steps": [
+    "Deixe as castanhas de molho em água por 4 horas e escorra.",
+    "Bata as castanhas com água, limão e sal até formar um creme liso e leve a geladeira por 30 minutos.",
+    "Corte os pepinos em rodelas de 1 cm e seque com papel-toalha.",
+    "Coloque 1 colher de chá de creme sobre cada rodela, decore com meio tomate-cereja e cebolinha."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-bruschetta-de-tomate-confit-e-manjericao",
+  "menu": "vegetariano",
+  "number": 4,
+  "name": "Bruschetta de Tomate Confit e Manjericão",
+  "description": "Fatias de pão integral tostadas com tomate confitado no azeite e folhas de manjericão.",
+  "kind": "salgado",
+  "category": "Entradas",
+  "role": "entrada",
+  "yieldText": "8 unidades",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Pão integral",
+    "qty": 8.0,
+    "unit": "fatia",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Tomate-cereja",
+    "qty": 400.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 4.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Alho",
+    "qty": 2.0,
+    "unit": "dente",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Manjericão",
+    "qty": 10.0,
+    "unit": "folha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Orégano seco",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Asse os tomates com metade do azeite, alho fatiado, sal e orégano a 180 °C por 20 minutos. Toste as fatias de pão em frigideira com o restante do azeite até dourar. Esfregue levemente o alho assado nas fatias ainda quentes. Distribua os tomates sobre o pão, finalize com manjericão e sirva em seguida.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 unidades.",
+  "status": "rascunho",
+  "tags": [
+   "Vegano"
+  ],
+  "details": {
+   "prep": "35 min",
+   "cook": "",
+   "steps": [
+    "Asse os tomates com metade do azeite, alho fatiado, sal e orégano a 180 °C por 20 minutos.",
+    "Toste as fatias de pão em frigideira com o restante do azeite até dourar.",
+    "Esfregue levemente o alho assado nas fatias ainda quentes.",
+    "Distribua os tomates sobre o pão, finalize com manjericão e sirva em seguida."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-salada-de-lentilha-com-legumes-assados",
+  "menu": "vegetariano",
+  "number": 5,
+  "name": "Salada de Lentilha com Legumes Assados",
+  "description": "Lentilha firme com cenoura, abobrinha e cebola roxa assadas, temperada com limão.",
+  "kind": "salgado",
+  "category": "Entradas",
+  "role": "salada",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Lentilha seca",
+    "qty": 300.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cenoura",
+    "qty": 2.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Abobrinha",
+    "qty": 1.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cebola roxa",
+    "qty": 1.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 3.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Suco de limão",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Hortelã",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": "picada",
+    "group": null
+   }
+  ],
+  "method": "Cozinhe a lentilha em água por 18 minutos, escorra e deixe esfriar. Corte cenoura, abobrinha e cebola em cubos e asse com azeite e metade do sal a 200 °C por 20 minutos. Misture a lentilha com os legumes assados ainda mornos. Tempere com limão, sal restante e hortelã, e sirva em temperatura ambiente.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [
+   "Vegano"
+  ],
+  "details": {
+   "prep": "40 min",
+   "cook": "",
+   "steps": [
+    "Cozinhe a lentilha em água por 18 minutos, escorra e deixe esfriar.",
+    "Corte cenoura, abobrinha e cebola em cubos e asse com azeite e metade do sal a 200 °C por 20 minutos.",
+    "Misture a lentilha com os legumes assados ainda mornos.",
+    "Tempere com limão, sal restante e hortelã, e sirva em temperatura ambiente."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-homus-de-beterraba-com-palitos-de-legumes",
+  "menu": "vegetariano",
+  "number": 6,
+  "name": "Homus de Beterraba com Palitos de Legumes",
+  "description": "Versão rosada do homus, com beterraba assada, acompanhada de palitos crocantes.",
+  "kind": "salgado",
+  "category": "Entradas",
+  "role": "entrada",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Grão-de-bico cozido",
+    "qty": 300.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Beterraba",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "média",
+    "group": null
+   },
+   {
+    "name": "Tahine",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Suco de limão",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cenoura",
+    "qty": 2.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Pepino japonês",
+    "qty": 2.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Asse a beterraba embrulhada em papel-alumínio a 200 °C por 40 minutos ou use beterraba já cozida e descasque. Bata grão-de-bico, beterraba, tahine, limão, azeite e sal até ficar cremoso. Corte cenoura e pepino em palitos de 8 cm. Sirva o homus em tigela com os palitos ao redor.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [
+   "Vegano"
+  ],
+  "details": {
+   "prep": "30 min",
+   "cook": "",
+   "steps": [
+    "Asse a beterraba embrulhada em papel-alumínio a 200 °C por 40 minutos ou use beterraba já cozida e descasque.",
+    "Bata grão-de-bico, beterraba, tahine, limão, azeite e sal até ficar cremoso.",
+    "Corte cenoura e pepino em palitos de 8 cm.",
+    "Sirva o homus em tigela com os palitos ao redor."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-caprese-de-mucarela-com-tomate-e-pesto",
+  "menu": "vegetariano",
+  "number": 7,
+  "name": "Caprese de Muçarela com Tomate e Pesto",
+  "description": "Clássico italiano em porções pequenas: tomate, muçarela de búfala e pesto de manjericão.",
+  "kind": "salgado",
+  "category": "Entradas",
+  "role": "salada",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Tomate",
+    "qty": 4.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Muçarela de búfala",
+    "qty": 300.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Manjericão",
+    "qty": 20.0,
+    "unit": "folha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 4.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Pimenta-do-reino",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Castanha-de-caju",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": "picada",
+    "group": null
+   }
+  ],
+  "method": "Fatie tomates e muçarela em rodelas de 0,5 cm. Monte em travessa alternando tomate, muçarela e manjericão. Bata metade do manjericão com azeite, castanha e sal para um pesto rústico. Regue a caprese com o pesto, finalize com pimenta e sirva fria.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções. Pimentas e temperos fortes aumentam menos que o resto, para não pesar no sabor; prove e ajuste.",
+  "status": "rascunho",
+  "tags": [
+   "Vegetariano"
+  ],
+  "details": {
+   "prep": "15 min",
+   "cook": "",
+   "steps": [
+    "Fatie tomates e muçarela em rodelas de 0,5 cm.",
+    "Monte em travessa alternando tomate, muçarela e manjericão.",
+    "Bata metade do manjericão com azeite, castanha e sal para um pesto rústico.",
+    "Regue a caprese com o pesto, finalize com pimenta e sirva fria."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-bolinho-de-abobrinha-assado",
+  "menu": "vegetariano",
+  "number": 8,
+  "name": "Bolinho de Abobrinha Assado",
+  "description": "Bolinhos dourados de abobrinha e queijo, assados em vez de fritos, com molho de iogurte.",
+  "kind": "salgado",
+  "category": "Entradas",
+  "role": "entrada",
+  "yieldText": "12 unidades",
+  "basePortions": 12,
+  "ingredients": [
+   {
+    "name": "Abobrinha",
+    "qty": 2.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Ovo",
+    "qty": 1.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Queijo parmesão ralado",
+    "qty": 80.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Farinha de aveia",
+    "qty": 4.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Iogurte natural",
+    "qty": 150.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Hortelã",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": "picada",
+    "group": null
+   }
+  ],
+  "method": "Rale a abobrinha, salpique metade do sal, deixe 10 minutos e esprema bem. Misture abobrinha, ovo, parmesão, farinha de aveia e sal restante até formar massa. Modele 12 bolinhos, disponha em forma untada e asse a 200 °C por 20 minutos, virando na metade. Misture iogurte e hortelã e sirva como molho ao lado.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 12 unidades.",
+  "status": "rascunho",
+  "tags": [
+   "Vegetariano"
+  ],
+  "details": {
+   "prep": "35 min",
+   "cook": "",
+   "steps": [
+    "Rale a abobrinha, salpique metade do sal, deixe 10 minutos e esprema bem.",
+    "Misture abobrinha, ovo, parmesão, farinha de aveia e sal restante até formar massa.",
+    "Modele 12 bolinhos, disponha em forma untada e asse a 200 °C por 20 minutos, virando na metade.",
+    "Misture iogurte e hortelã e sirva como molho ao lado."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-terrine-de-legumes-coloridos",
+  "menu": "vegetariano",
+  "number": 9,
+  "name": "Terrine de Legumes Coloridos",
+  "description": "Camadas de abobrinha, cenoura e pimentão prensadas e servidas fatiadas, bem natalinas.",
+  "kind": "salgado",
+  "category": "Entradas",
+  "role": "entrada",
+  "yieldText": "10 fatias",
+  "basePortions": 10,
+  "ingredients": [
+   {
+    "name": "Abobrinha",
+    "qty": 2.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cenoura",
+    "qty": 3.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Pimentão vermelho",
+    "qty": 2.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 3.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Ágar-ágar em pó",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Água",
+    "qty": 150.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Salsinha",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": "picada",
+    "group": null
+   }
+  ],
+  "method": "Fatie os legumes no sentido do comprimento e grelhe com azeite e sal até ficarem macios. Forre uma forma de bolo inglês com filme plástico e monte camadas alternadas de legumes. Dissolva o ágar-ágar na água, ferva por 2 minutos e despeje entre as camadas. Pressione, leve a geladeira por 3 horas, desenforme e fatie para servir.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 10 fatias.",
+  "status": "rascunho",
+  "tags": [
+   "Vegano"
+  ],
+  "details": {
+   "prep": "50 min",
+   "cook": "",
+   "steps": [
+    "Fatie os legumes no sentido do comprimento e grelhe com azeite e sal até ficarem macios.",
+    "Forre uma forma de bolo inglês com filme plástico e monte camadas alternadas de legumes.",
+    "Dissolva o ágar-ágar na água, ferva por 2 minutos e despeje entre as camadas.",
+    "Pressione, leve a geladeira por 3 horas, desenforme e fatie para servir."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-cuscuz-marroquino-natalino",
+  "menu": "vegetariano",
+  "number": 10,
+  "name": "Cuscuz Marroquino Natalino",
+  "description": "Cuscuz soltinho com damasco, castanhas e ervas, servido em pequenas porções.",
+  "kind": "salgado",
+  "category": "Entradas",
+  "role": "entrada",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Cuscuz marroquino",
+    "qty": 250.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Água",
+    "qty": 300.0,
+    "unit": "ml",
+    "note": "quente",
+    "group": null
+   },
+   {
+    "name": "Damasco seco",
+    "qty": 80.0,
+    "unit": "g",
+    "note": "picado",
+    "group": null
+   },
+   {
+    "name": "Castanha-do-pará",
+    "qty": 50.0,
+    "unit": "g",
+    "note": "picada",
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 3.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Salsinha",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": "picada",
+    "group": null
+   },
+   {
+    "name": "Raspas de laranja",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Despeje a água quente sobre o cuscuz, tampe e deixe hidratar por 5 minutos. Solte os grãos com um garfo e misture o azeite e o sal. Incorpore damasco, castanha, salsinha e raspas de laranja. Sirva morno em taças pequenas ou em travessa decorada.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [
+   "Vegano"
+  ],
+  "details": {
+   "prep": "20 min",
+   "cook": "",
+   "steps": [
+    "Despeje a água quente sobre o cuscuz, tampe e deixe hidratar por 5 minutos.",
+    "Solte os grãos com um garfo e misture o azeite e o sal.",
+    "Incorpore damasco, castanha, salsinha e raspas de laranja.",
+    "Sirva morno em taças pequenas ou em travessa decorada."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-espetinho-de-queijo-coalho-com-abacaxi",
+  "menu": "vegetariano",
+  "number": 11,
+  "name": "Espetinho de Queijo Coalho com Abacaxi",
+  "description": "Cubos de queijo coalho e abacaxi grelhados no palito, com toque de melado.",
+  "kind": "salgado",
+  "category": "Entradas",
+  "role": "entrada",
+  "yieldText": "8 unidades",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Queijo coalho",
+    "qty": 300.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Abacaxi",
+    "qty": 2.0,
+    "unit": "xicara",
+    "note": "em cubos",
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Melado de cana",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Pimenta calabresa",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Palito de madeira",
+    "qty": 8.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Deixe os palitos de molho em água por 15 minutos. Monte os espetinhos alternando queijo coalho e abacaxi. Grelhe em frigideira quente com azeite por 2 minutos de cada lado, até dourar. Pincele com melado, salpique pimenta calabresa e sirva quente.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 unidades. Pimentas e temperos fortes aumentam menos que o resto, para não pesar no sabor; prove e ajuste.",
+  "status": "rascunho",
+  "tags": [
+   "Vegetariano"
+  ],
+  "details": {
+   "prep": "20 min",
+   "cook": "",
+   "steps": [
+    "Deixe os palitos de molho em água por 15 minutos.",
+    "Monte os espetinhos alternando queijo coalho e abacaxi.",
+    "Grelhe em frigideira quente com azeite por 2 minutos de cada lado, até dourar.",
+    "Pincele com melado, salpique pimenta calabresa e sirva quente."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-salada-de-graos-com-roma-e-hortela",
+  "menu": "vegetariano",
+  "number": 12,
+  "name": "Salada de Grãos com Romã e Hortelã",
+  "description": "Mix de grãos integrais com sementes de romã, hortelã e vinagrete cítrico, bem festiva.",
+  "kind": "salgado",
+  "category": "Entradas",
+  "role": "salada",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Arroz integral cozido",
+    "qty": 200.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Quinoa cozida",
+    "qty": 150.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Romã",
+    "qty": 1.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Pepino japonês",
+    "qty": 1.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 3.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Suco de limão",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Hortelã",
+    "qty": 3.0,
+    "unit": "colher-sopa",
+    "note": "picada",
+    "group": null
+   }
+  ],
+  "method": "Misture o arroz integral e a quinoa já frios em uma tigela ampla. Adicione o pepino em cubos pequenos e metade das sementes de romã. Tempere com azeite, limão e sal e misture a hortelã. Finalize com o restante da romã por cima e sirva fria.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [
+   "Vegano"
+  ],
+  "details": {
+   "prep": "30 min",
+   "cook": "",
+   "steps": [
+    "Misture o arroz integral e a quinoa já frios em uma tigela ampla.",
+    "Adicione o pepino em cubos pequenos e metade das sementes de romã.",
+    "Tempere com azeite, limão e sal e misture a hortelã.",
+    "Finalize com o restante da romã por cima e sirva fria."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-assado-de-lentilha-e-nozes-com-molho-de-cogumelos",
+  "menu": "vegetariano",
+  "number": 13,
+  "name": "Assado de Lentilha e Nozes com Molho de Cogumelos",
+  "description": "Assado firme de lentilha e nozes, fatiado como prato central da ceia, com molho de cogumelos.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Lentilha cozida",
+    "qty": 400.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Nozes",
+    "qty": 100.0,
+    "unit": "g",
+    "note": "picadas",
+    "group": null
+   },
+   {
+    "name": "Cebola",
+    "qty": 1.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Alho",
+    "qty": 2.0,
+    "unit": "dente",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Farinha de linhaça",
+    "qty": 4.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Água",
+    "qty": 6.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Molho de soja",
+    "qty": 3.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cogumelo paris",
+    "qty": 200.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Hidrate a linhaça na água por 10 minutos. Refogue cebola e alho no azeite. Amasse metade da lentilha e misture com o restante, nozes, linhaça hidratada e molho de soja. Transfira para forma de bolo inglês untada e asse a 180 °C por 40 minutos. Salteie os cogumelos fatiados com azeite e uma pitada de sal, sirva o assado fatiado com o molho por cima.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [
+   "Vegano"
+  ],
+  "details": {
+   "prep": "1 hora e 10 min",
+   "cook": "",
+   "steps": [
+    "Hidrate a linhaça na água por 10 minutos. Refogue cebola e alho no azeite.",
+    "Amasse metade da lentilha e misture com o restante, nozes, linhaça hidratada e molho de soja.",
+    "Transfira para forma de bolo inglês untada e asse a 180 °C por 40 minutos.",
+    "Salteie os cogumelos fatiados com azeite e uma pitada de sal, sirva o assado fatiado com o molho por cima."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-peru-vegetal-de-grao-de-bico-e-gluten-seitan-natalino",
+  "menu": "vegetariano",
+  "number": 14,
+  "name": "Peru Vegetal de Grão-de-Bico e Glúten - Seitan Natalino",
+  "description": "Seitan temperado e assado com ervas, para fatiar e servir com molho, no lugar da ave da ceia.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Farinha de glúten",
+    "qty": 250.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Farinha de grão-de-bico",
+    "qty": 60.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Caldo de legumes",
+    "qty": 400.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Molho de soja",
+    "qty": 3.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Páprica defumada",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Alho em pó",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Ervas finas secas",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Misture as farinhas, páprica, alho em pó e ervas em uma tigela. Adicione caldo, molho de soja e azeite e sove por 5 minutos até ficar elástico. Modele em formato oval, embrulhe em papel- alumínio e asse a 180 °C por 50 minutos. Deixe descansar 15 minutos, fatie e sirva com molho de sua preferência.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [
+   "Vegano"
+  ],
+  "details": {
+   "prep": "1 hora e 20 min",
+   "cook": "",
+   "steps": [
+    "Misture as farinhas, páprica, alho em pó e ervas em uma tigela.",
+    "Adicione caldo, molho de soja e azeite e sove por 5 minutos até ficar elástico.",
+    "Modele em formato oval, embrulhe em papel- alumínio e asse a 180 °C por 50 minutos.",
+    "Deixe descansar 15 minutos, fatie e sirva com molho de sua preferência."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-lasanha-de-abobrinha-e-berinjela",
+  "menu": "vegetariano",
+  "number": 15,
+  "name": "Lasanha de Abobrinha e Berinjela",
+  "description": "Camadas de legumes grelhados, molho de tomate e queijo, sem massa, gratinada no forno.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Abobrinha",
+    "qty": 2.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Berinjela",
+    "qty": 2.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Molho de tomate caseiro",
+    "qty": 600.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Queijo muçarela fatiado",
+    "qty": 250.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Queijo parmesão ralado",
+    "qty": 50.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Orégano seco",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Fatie abobrinha e berinjela no comprimento e grelhe com azeite e sal até dourar levemente. Monte em refratário: molho, legumes, muçarela, repetindo as camadas. Finalize com molho e parmesão polvilhado com orégano. Asse a 200 °C por 25 minutos até gratinar e sirva quente.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [
+   "Vegetariano"
+  ],
+  "details": {
+   "prep": "55 min",
+   "cook": "",
+   "steps": [
+    "Fatie abobrinha e berinjela no comprimento e grelhe com azeite e sal até dourar levemente.",
+    "Monte em refratário: molho, legumes, muçarela, repetindo as camadas.",
+    "Finalize com molho e parmesão polvilhado com orégano.",
+    "Asse a 200 °C por 25 minutos até gratinar e sirva quente."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-risoto-de-cogumelos-e-alho-poro",
+  "menu": "vegetariano",
+  "number": 16,
+  "name": "Risoto de Cogumelos e Alho-Poro",
+  "description": "Risoto cremoso de arroz arbóreo com cogumelos salteados e alho-poro, finalizado com parmesão.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "6 porções",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Arroz arbóreo",
+    "qty": 300.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cogumelo paris",
+    "qty": 300.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Alho-poro",
+    "qty": 1.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cebola",
+    "qty": 1.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Caldo de legumes",
+    "qty": 1.0,
+    "unit": "l",
+    "note": "quente",
+    "group": null
+   },
+   {
+    "name": "Manteiga",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Queijo parmesão ralado",
+    "qty": 50.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Salteie os cogumelos no azeite até dourar e reserve. Refogue cebola e alho-poro na manteiga, junte o arroz e frite por 2 minutos. Adicione o caldo quente concha a concha, mexendo, por cerca de 18 minutos. Desligue, misture cogumelos, parmesão e sal, tampe por 2 minutos e sirva.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 porções.",
+  "status": "rascunho",
+  "tags": [
+   "Vegetariano"
+  ],
+  "details": {
+   "prep": "45 min",
+   "cook": "",
+   "steps": [
+    "Salteie os cogumelos no azeite até dourar e reserve.",
+    "Refogue cebola e alho-poro na manteiga, junte o arroz e frite por 2 minutos.",
+    "Adicione o caldo quente concha a concha, mexendo, por cerca de 18 minutos.",
+    "Desligue, misture cogumelos, parmesão e sal, tampe por 2 minutos e sirva."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-escondidinho-de-mandioca-com-proteina-de-soja",
+  "menu": "vegetariano",
+  "number": 17,
+  "name": "Escondidinho de Mandioca com Proteína de Soja",
+  "description": "Purê cremoso de mandioca sobre proteína de soja bem temperada, gratinado sem queijo.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Mandioca",
+    "qty": 1.0,
+    "unit": "kg",
+    "note": "descascada",
+    "group": null
+   },
+   {
+    "name": "Proteína texturizada de soja granulada",
+    "qty": 200.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cebola",
+    "qty": 1.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Tomate",
+    "qty": 2.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Alho",
+    "qty": 2.0,
+    "unit": "dente",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 3.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Leite de coco",
+    "qty": 200.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Salsinha",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": "picada",
+    "group": null
+   }
+  ],
+  "method": "Cozinhe a mandioca até ficar macia, amasse e misture leite de coco, metade do azeite e sal. Hidrate a proteína de soja em água quente por 15 minutos, escorra e esprema. Refogue cebola, alho e tomate, junte a proteína e cozinhe por 8 minutos. Monte em refratário com a proteína embaixo e o purê por cima, regue com azeite e asse a 200 °C por 15 minutos.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [
+   "Vegano"
+  ],
+  "details": {
+   "prep": "50 min",
+   "cook": "",
+   "steps": [
+    "Cozinhe a mandioca até ficar macia, amasse e misture leite de coco, metade do azeite e sal.",
+    "Hidrate a proteína de soja em água quente por 15 minutos, escorra e esprema.",
+    "Refogue cebola, alho e tomate, junte a proteína e cozinhe por 8 minutos.",
+    "Monte em refratário com a proteína embaixo e o purê por cima, regue com azeite e asse a 200 °C por 15 minutos."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-quiche-de-alho-poro-e-queijo",
+  "menu": "vegetariano",
+  "number": 18,
+  "name": "Quiche de Alho-Poro e Queijo",
+  "description": "Massa crocante com recheio cremoso de alho-poro, ovos e queijo, para servir em fatias.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "8 fatias",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Farinha de trigo integral",
+    "qty": 200.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Manteiga",
+    "qty": 100.0,
+    "unit": "g",
+    "note": "gelada",
+    "group": null
+   },
+   {
+    "name": "Água",
+    "qty": 4.0,
+    "unit": "colher-sopa",
+    "note": "gelada",
+    "group": null
+   },
+   {
+    "name": "Alho-poro",
+    "qty": 2.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Ovo",
+    "qty": 3.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Creme de leite",
+    "qty": 200.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Queijo muçarela ralado",
+    "qty": 100.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Misture farinha, manteiga e água até formar massa, gele por 20 minutos e forre uma forma de 24 cm. Refogue o alho-poro fatiado em um fio de azeite até murchar. Bata ovos, creme de leite e sal, junte alho-poro e muçarela. Despeje sobre a massa e asse a 180 °C por 35 minutos até firmar e dourar.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 fatias.",
+  "status": "rascunho",
+  "tags": [
+   "Vegetariano"
+  ],
+  "details": {
+   "prep": "1 hora",
+   "cook": "",
+   "steps": [
+    "Misture farinha, manteiga e água até formar massa, gele por 20 minutos e forre uma forma de 24 cm.",
+    "Refogue o alho-poro fatiado em um fio de azeite até murchar.",
+    "Bata ovos, creme de leite e sal, junte alho-poro e muçarela.",
+    "Despeje sobre a massa e asse a 180 °C por 35 minutos até firmar e dourar."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-nhoque-de-batata-doce-com-molho-de-tomate-rustico",
+  "menu": "vegetariano",
+  "number": 19,
+  "name": "Nhoque de Batata-Doce com Molho de Tomate Rústico",
+  "description": "Nhoque macio de batata-doce com molho de tomate assado e manjericão fresco.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "6 porções",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Batata-doce",
+    "qty": 600.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Farinha de trigo",
+    "qty": 150.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Tomate",
+    "qty": 800.0,
+    "unit": "g",
+    "note": "maduro",
+    "group": null
+   },
+   {
+    "name": "Alho",
+    "qty": 2.0,
+    "unit": "dente",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 3.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Manjericão",
+    "qty": 10.0,
+    "unit": "folha",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Asse ou cozinhe a batata-doce, amasse ainda morna e misture farinha e sal até formar massa macia. Modele rolinhos, corte em pedaços de 2 cm e reserve enfarinhados. Asse os tomates com alho e azeite a 200 °C por 25 minutos e amasse grosseiramente para o molho. Cozinhe o nhoque em água fervente até subir, transfira para o molho e finalize com manjericão.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 porções.",
+  "status": "rascunho",
+  "tags": [
+   "Vegano"
+  ],
+  "details": {
+   "prep": "50 min",
+   "cook": "",
+   "steps": [
+    "Asse ou cozinhe a batata-doce, amasse ainda morna e misture farinha e sal até formar massa macia.",
+    "Modele rolinhos, corte em pedaços de 2 cm e reserve enfarinhados.",
+    "Asse os tomates com alho e azeite a 200 °C por 25 minutos e amasse grosseiramente para o molho.",
+    "Cozinhe o nhoque em água fervente até subir, transfira para o molho e finalize com manjericão."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-cogumelos-recheados-com-quinoa-e-castanhas",
+  "menu": "vegetariano",
+  "number": 20,
+  "name": "Cogumelos Recheados com Quinoa e Castanhas",
+  "description": "Portobelos grandes recheados com quinoa temperada e castanhas, assados até dourar.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "6 porções",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Cogumelo portobelo",
+    "qty": 6.0,
+    "unit": "un",
+    "note": "grande",
+    "group": null
+   },
+   {
+    "name": "Quinoa cozida",
+    "qty": 150.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Castanha-do-pará",
+    "qty": 50.0,
+    "unit": "g",
+    "note": "picada",
+    "group": null
+   },
+   {
+    "name": "Cebola",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "pequena",
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Salsinha",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": "picada",
+    "group": null
+   },
+   {
+    "name": "Páprica doce",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Retire os talos dos cogumelos, pique-os e refogue com cebola no azeite. Misture quinoa, castanhas, páprica, sal e salsinha ao refogado. Recheie os cogumelos, disponha em assadeira untada. Asse a 190 °C por 18 minutos e sirva quente.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 porções.",
+  "status": "rascunho",
+  "tags": [
+   "Vegano"
+  ],
+  "details": {
+   "prep": "40 min",
+   "cook": "",
+   "steps": [
+    "Retire os talos dos cogumelos, pique-os e refogue com cebola no azeite.",
+    "Misture quinoa, castanhas, páprica, sal e salsinha ao refogado.",
+    "Recheie os cogumelos, disponha em assadeira untada.",
+    "Asse a 190 °C por 18 minutos e sirva quente."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-torta-salgada-de-palmito",
+  "menu": "vegetariano",
+  "number": 21,
+  "name": "Torta Salgada de Palmito",
+  "description": "Torta de liquidificador com recheio de palmito, milho e ervilha, clássica das ceias brasileiras.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "10 fatias",
+  "basePortions": 10,
+  "ingredients": [
+   {
+    "name": "Ovo",
+    "qty": 3.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Leite",
+    "qty": 240.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Óleo vegetal",
+    "qty": 120.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Farinha de trigo",
+    "qty": 200.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Fermento em pó",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Palmito",
+    "qty": 300.0,
+    "unit": "g",
+    "note": "picado",
+    "group": null
+   },
+   {
+    "name": "Milho verde",
+    "qty": 100.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Ervilha",
+    "qty": 100.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Refogue palmito, milho e ervilha com um fio de óleo e metade do sal por 5 minutos e deixe esfriar. Bata no liquidificador ovos, leite, óleo, farinha e sal restante. Misture o fermento por último e despeje metade da massa em forma untada. Distribua o recheio, cubra com o restante da massa e asse a 180 °C por 35 minutos.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 10 fatias.",
+  "status": "rascunho",
+  "tags": [
+   "Vegetariano"
+  ],
+  "details": {
+   "prep": "55 min",
+   "cook": "",
+   "steps": [
+    "Refogue palmito, milho e ervilha com um fio de óleo e metade do sal por 5 minutos e deixe esfriar.",
+    "Bata no liquidificador ovos, leite, óleo, farinha e sal restante.",
+    "Misture o fermento por último e despeje metade da massa em forma untada.",
+    "Distribua o recheio, cubra com o restante da massa e asse a 180 °C por 35 minutos."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-arroz-natalino-com-castanhas-e-uva-passa",
+  "menu": "vegetariano",
+  "number": 22,
+  "name": "Arroz Natalino com Castanhas e Uva-Passa",
+  "description": "Arroz soltinho com castanhas, cenoura e uva-passa, acompanhamento central da ceia sem carnes.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "acompanhamento",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Arroz branco",
+    "qty": 400.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Água",
+    "qty": 800.0,
+    "unit": "ml",
+    "note": "quente",
+    "group": null
+   },
+   {
+    "name": "Cenoura",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "ralada",
+    "group": null
+   },
+   {
+    "name": "Uva-passa",
+    "qty": 80.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Castanha-de-caju",
+    "qty": 80.0,
+    "unit": "g",
+    "note": "picada",
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cebola",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "pequena",
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Salsinha",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": "picada",
+    "group": null
+   }
+  ],
+  "method": "Refogue cebola e cenoura no azeite por 3 minutos. Junte o arroz, frite por 2 minutos, adicione água e sal e cozinhe tampado por 15 minutos. Desligue e deixe descansar por 10 minutos. Solte com garfo, misture uva-passa, castanhas e salsinha e sirva.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [
+   "Vegano"
+  ],
+  "details": {
+   "prep": "35 min",
+   "cook": "",
+   "steps": [
+    "Refogue cebola e cenoura no azeite por 3 minutos.",
+    "Junte o arroz, frite por 2 minutos, adicione água e sal e cozinhe tampado por 15 minutos.",
+    "Desligue e deixe descansar por 10 minutos.",
+    "Solte com garfo, misture uva-passa, castanhas e salsinha e sirva."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-farofa-natalina-de-banana-da-terra-e-castanhas",
+  "menu": "vegetariano",
+  "number": 23,
+  "name": "Farofa Natalina de Banana-da-Terra e Castanhas",
+  "description": "Farofa úmida de farinha de mandioca com banana-da-terra dourada e castanhas crocantes.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "acompanhamento",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Farinha de mandioca",
+    "qty": 300.0,
+    "unit": "g",
+    "note": "torrada",
+    "group": null
+   },
+   {
+    "name": "Banana-da-terra",
+    "qty": 2.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cebola",
+    "qty": 1.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 3.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Castanha-do-pará",
+    "qty": 60.0,
+    "unit": "g",
+    "note": "picada",
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cebolinha",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": "picada",
+    "group": null
+   }
+  ],
+  "method": "Doure os cubos de banana-da-terra no azeite e reserve. Na mesma panela, refogue a cebola até murchar. Adicione a farinha aos poucos, mexendo, e tempere com sal. Volte a banana, misture as castanhas e a cebolinha e sirva morna.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [
+   "Vegano"
+  ],
+  "details": {
+   "prep": "25 min",
+   "cook": "",
+   "steps": [
+    "Doure os cubos de banana-da-terra no azeite e reserve.",
+    "Na mesma panela, refogue a cebola até murchar.",
+    "Adicione a farinha aos poucos, mexendo, e tempere com sal.",
+    "Volte a banana, misture as castanhas e a cebolinha e sirva morna."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-batatas-assadas-com-alecrim-e-alho",
+  "menu": "vegetariano",
+  "number": 24,
+  "name": "Batatas Assadas com Alecrim e Alho",
+  "description": "Batatas douradas por fora e macias por dentro, com alecrim fresco e alho assado.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "acompanhamento",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Batata inglesa",
+    "qty": 1.0,
+    "unit": "kg",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 4.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Alho",
+    "qty": 4.0,
+    "unit": "dente",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Ramo de alecrim",
+    "qty": 2.0,
+    "unit": "un",
+    "note": "fresco",
+    "group": null
+   },
+   {
+    "name": "Sal grosso",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Pimenta-do-reino",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Corte as batatas em gomos com casca e cozinhe por 8 minutos em água com sal. Escorra, disponha em assadeira com azeite, alho com casca e alecrim. Asse a 210 °C por 30 minutos, virando na metade, até dourar. Finalize com sal grosso e pimenta e sirva quente.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções. Pimentas e temperos fortes aumentam menos que o resto, para não pesar no sabor; prove e ajuste.",
+  "status": "rascunho",
+  "tags": [
+   "Vegano"
+  ],
+  "details": {
+   "prep": "50 min",
+   "cook": "",
+   "steps": [
+    "Corte as batatas em gomos com casca e cozinhe por 8 minutos em água com sal.",
+    "Escorra, disponha em assadeira com azeite, alho com casca e alecrim.",
+    "Asse a 210 °C por 30 minutos, virando na metade, até dourar.",
+    "Finalize com sal grosso e pimenta e sirva quente."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-salpicao-vegano-de-grao-de-bico",
+  "menu": "vegetariano",
+  "number": 25,
+  "name": "Salpicão Vegano de Grão-de-Bico",
+  "description": "Versão sem frango do salpicão: grão-de-bico, cenoura, maçã e maionese vegana, com batata palha.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Grão-de-bico cozido",
+    "qty": 400.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cenoura",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "ralada",
+    "group": null
+   },
+   {
+    "name": "Maçã verde",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "em cubos",
+    "group": null
+   },
+   {
+    "name": "Milho verde",
+    "qty": 100.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Maionese vegana",
+    "qty": 150.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Suco de limão",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Batata palha",
+    "qty": 80.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Amasse levemente metade do grão-de-bico com um garfo. Misture grão-de-bico, cenoura, maçã, milho, maionese, limão e sal. Leve a geladeira por pelo menos 1 hora para firmar os sabores. Cubra com batata palha somente na hora de servir.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [
+   "Vegano"
+  ],
+  "details": {
+   "prep": "30 min",
+   "cook": "",
+   "steps": [
+    "Amasse levemente metade do grão-de-bico com um garfo.",
+    "Misture grão-de-bico, cenoura, maçã, milho, maionese, limão e sal.",
+    "Leve a geladeira por pelo menos 1 hora para firmar os sabores.",
+    "Cubra com batata palha somente na hora de servir."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-couve-flor-assada-inteira-com-molho-de-tahine",
+  "menu": "vegetariano",
+  "number": 26,
+  "name": "Couve-Flor Assada Inteira com Molho de Tahine",
+  "description": "Couve-flor inteira assada e dourada, servida como peça central com molho de tahine e romã.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "acompanhamento",
+  "yieldText": "6 porções",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Couve-flor",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "grande",
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 3.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Páprica defumada",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Tahine",
+    "qty": 3.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Suco de limão",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Água",
+    "qty": 4.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sementes de romã",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Cozinhe a couve-flor inteira no vapor por 10 minutos. Pincele com azeite, páprica e sal e asse a 200 °C por 30 minutos até dourar. Misture tahine, limão, água e uma pitada de sal até formar molho cremoso. Regue a couve-flor com o molho, salpique romã e sirva inteira na mesa.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 porções.",
+  "status": "rascunho",
+  "tags": [
+   "Vegano"
+  ],
+  "details": {
+   "prep": "55 min",
+   "cook": "",
+   "steps": [
+    "Cozinhe a couve-flor inteira no vapor por 10 minutos.",
+    "Pincele com azeite, páprica e sal e asse a 200 °C por 30 minutos até dourar.",
+    "Misture tahine, limão, água e uma pitada de sal até formar molho cremoso.",
+    "Regue a couve-flor com o molho, salpique romã e sirva inteira na mesa."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-moqueca-de-banana-da-terra-e-palmito",
+  "menu": "vegetariano",
+  "number": 27,
+  "name": "Moqueca de Banana-da-Terra e Palmito",
+  "description": "Moqueca sem peixe, com banana-da-terra, palmito, leite de coco e pimentões coloridos.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "6 porções",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Banana-da-terra",
+    "qty": 3.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Palmito",
+    "qty": 300.0,
+    "unit": "g",
+    "note": "em rodelas",
+    "group": null
+   },
+   {
+    "name": "Leite de coco",
+    "qty": 400.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Pimentão vermelho",
+    "qty": 1.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Pimentão amarelo",
+    "qty": 1.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cebola",
+    "qty": 1.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Tomate",
+    "qty": 2.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Azeite de dendê",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Coentro",
+    "qty": 3.0,
+    "unit": "colher-sopa",
+    "note": "picado",
+    "group": null
+   }
+  ],
+  "method": "Refogue cebola, pimentões e tomate no azeite de dendê por 5 minutos. Adicione banana em rodelas, palmito e leite de coco, tempere com sal. Cozinhe em fogo baixo por 15 minutos, sem mexer muito. Finalize com coentro e sirva com arroz branco.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 porções.",
+  "status": "rascunho",
+  "tags": [
+   "Vegano"
+  ],
+  "details": {
+   "prep": "40 min",
+   "cook": "",
+   "steps": [
+    "Refogue cebola, pimentões e tomate no azeite de dendê por 5 minutos.",
+    "Adicione banana em rodelas, palmito e leite de coco, tempere com sal.",
+    "Cozinhe em fogo baixo por 15 minutos, sem mexer muito.",
+    "Finalize com coentro e sirva com arroz branco."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-strogonoff-de-cogumelos",
+  "menu": "vegetariano",
+  "number": 28,
+  "name": "Strogonoff de Cogumelos",
+  "description": "Strogonoff cremoso de cogumelos variados com creme de leite, para acompanhar arroz e batata palha.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "6 porções",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Cogumelos variados",
+    "qty": 500.0,
+    "unit": "g",
+    "note": "fatiados",
+    "group": null
+   },
+   {
+    "name": "Cebola",
+    "qty": 1.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Alho",
+    "qty": 2.0,
+    "unit": "dente",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Creme de leite",
+    "qty": 200.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Molho de tomate",
+    "qty": 3.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Mostarda",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Batata palha",
+    "qty": 60.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Salteie os cogumelos no azeite em fogo alto até dourar e reserve. Refogue cebola e alho, junte molho de tomate e mostarda. Volte os cogumelos, adicione o creme de leite e o sal e aqueça sem ferver. Sirva com arroz e batata palha por cima.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 porções.",
+  "status": "rascunho",
+  "tags": [
+   "Vegetariano"
+  ],
+  "details": {
+   "prep": "30 min",
+   "cook": "",
+   "steps": [
+    "Salteie os cogumelos no azeite em fogo alto até dourar e reserve.",
+    "Refogue cebola e alho, junte molho de tomate e mostarda.",
+    "Volte os cogumelos, adicione o creme de leite e o sal e aqueça sem ferver.",
+    "Sirva com arroz e batata palha por cima."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-empadao-de-legumes-com-massa-integral",
+  "menu": "vegetariano",
+  "number": 29,
+  "name": "Empadão de Legumes com Massa Integral",
+  "description": "Empadão de massa integral com recheio cremoso de legumes, milho e requeijão.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "8 fatias",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Farinha de trigo integral",
+    "qty": 300.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Manteiga",
+    "qty": 150.0,
+    "unit": "g",
+    "note": "gelada",
+    "group": null
+   },
+   {
+    "name": "Ovo",
+    "qty": 1.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Legumes variados cozidos em cubos",
+    "qty": 300.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Milho verde",
+    "qty": 100.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Requeijão cremoso",
+    "qty": 150.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Gema de ovo",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "para pincelar",
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Misture farinha, manteiga, ovo e sal até formar massa e gele por 20 minutos. Misture legumes, milho, requeijão e ajuste o sal para o recheio. Forre uma forma com 2/3 da massa, coloque o recheio e cubra com o restante. Pincele com a gema e asse a 180 °C por 35 minutos até dourar.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 fatias.",
+  "status": "rascunho",
+  "tags": [
+   "Vegetariano"
+  ],
+  "details": {
+   "prep": "1 hora e 5 min",
+   "cook": "",
+   "steps": [
+    "Misture farinha, manteiga, ovo e sal até formar massa e gele por 20 minutos.",
+    "Misture legumes, milho, requeijão e ajuste o sal para o recheio.",
+    "Forre uma forma com 2/3 da massa, coloque o recheio e cubra com o restante.",
+    "Pincele com a gema e asse a 180 °C por 35 minutos até dourar."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-polenta-cremosa-com-ragu-de-lentilha",
+  "menu": "vegetariano",
+  "number": 30,
+  "name": "Polenta Cremosa com Ragu de Lentilha",
+  "description": "Polenta macia servida com ragu encorpado de lentilha e tomate, bem reconfortante.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "acompanhamento",
+  "yieldText": "6 porções",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Fubá de milho",
+    "qty": 200.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Água",
+    "qty": 1.0,
+    "unit": "l",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Lentilha cozida",
+    "qty": 300.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Molho de tomate",
+    "qty": 400.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cebola",
+    "qty": 1.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Alho",
+    "qty": 2.0,
+    "unit": "dente",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Salsinha",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": "picada",
+    "group": null
+   }
+  ],
+  "method": "Refogue cebola e alho no azeite, junte lentilha e molho de tomate e cozinhe por 12 minutos. Ferva a água com sal e adicione o fubá em chuva, mexendo sempre. Cozinhe a polenta por 20 minutos em fogo baixo até ficar cremosa. Sirva a polenta em pratos fundos com o ragu por cima e salsinha.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 porções.",
+  "status": "rascunho",
+  "tags": [
+   "Vegano"
+  ],
+  "details": {
+   "prep": "45 min",
+   "cook": "",
+   "steps": [
+    "Refogue cebola e alho no azeite, junte lentilha e molho de tomate e cozinhe por 12 minutos.",
+    "Ferva a água com sal e adicione o fubá em chuva, mexendo sempre.",
+    "Cozinhe a polenta por 20 minutos em fogo baixo até ficar cremosa.",
+    "Sirva a polenta em pratos fundos com o ragu por cima e salsinha."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-rabanada-vegana-assada-com-calda-de-laranja",
+  "menu": "vegetariano",
+  "number": 31,
+  "name": "Rabanada Vegana Assada com Calda de Laranja",
+  "description": "Fatias de pão amanhecido embebidas em leite vegetal com canela, assadas e servidas com calda de laranja.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "8 unidades",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Pão francês amanhecido",
+    "qty": 8.0,
+    "unit": "fatia",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Leite de coco",
+    "qty": 300.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Açúcar demerara",
+    "qty": 3.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Canela em pó",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Amido de milho",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Suco de laranja",
+    "qty": 200.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Açúcar demerara",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": "para a calda",
+    "group": null
+   }
+  ],
+  "method": "Misture leite de coco, açúcar, canela e amido até dissolver. Embeba as fatias dos dois lados e disponha em assadeira untada. Asse a 200 °C por 18 minutos, virando na metade, até dourar. Ferva suco de laranja com o açúcar da calda por 5 minutos e regue as rabanadas ao servir.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 unidades.",
+  "status": "rascunho",
+  "tags": [
+   "Vegano"
+  ],
+  "details": {
+   "prep": "35 min",
+   "cook": "",
+   "steps": [
+    "Misture leite de coco, açúcar, canela e amido até dissolver.",
+    "Embeba as fatias dos dois lados e disponha em assadeira untada.",
+    "Asse a 200 °C por 18 minutos, virando na metade, até dourar.",
+    "Ferva suco de laranja com o açúcar da calda por 5 minutos e regue as rabanadas ao servir."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-pave-vegano-de-chocolate-e-morango",
+  "menu": "vegetariano",
+  "number": 32,
+  "name": "Pavê Vegano de Chocolate e Morango",
+  "description": "Camadas de biscoito, creme de chocolate com leite de coco e morangos frescos.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Biscoito maisena sem leite e sem ovo",
+    "qty": 200.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Leite de coco",
+    "qty": 400.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Chocolate meio amargo sem leite",
+    "qty": 100.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Amido de milho",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Açúcar demerara",
+    "qty": 3.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Morango",
+    "qty": 250.0,
+    "unit": "g",
+    "note": "fatiado",
+    "group": null
+   },
+   {
+    "name": "Leite vegetal",
+    "qty": 100.0,
+    "unit": "ml",
+    "note": "para umedecer",
+    "group": null
+   }
+  ],
+  "method": "Aqueça leite de coco, amido e açúcar mexendo até engrossar, desligue e derreta o chocolate no creme. Umedeca os biscoitos no leite vegetal e monte camada em refratário. Alterne biscoito, creme de chocolate e morangos por 2 camadas. Gele por 4 horas e decore com morangos antes de servir.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [
+   "Vegano"
+  ],
+  "details": {
+   "prep": "30 min + 4 horas de geladeira",
+   "cook": "",
+   "steps": [
+    "Aqueça leite de coco, amido e açúcar mexendo até engrossar, desligue e derreta o chocolate no creme.",
+    "Umedeca os biscoitos no leite vegetal e monte camada em refratário.",
+    "Alterne biscoito, creme de chocolate e morangos por 2 camadas.",
+    "Gele por 4 horas e decore com morangos antes de servir."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-mousse-de-maracuja-vegana",
+  "menu": "vegetariano",
+  "number": 33,
+  "name": "Mousse de Maracujá Vegana",
+  "description": "Mousse aerada de maracujá com leite de coco e ágar-ágar, servida em taças individuais.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "6 taças",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Suco de maracujá concentrado",
+    "qty": 300.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Leite de coco",
+    "qty": 400.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Açúcar demerara",
+    "qty": 4.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Ágar-ágar em pó",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Água",
+    "qty": 100.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Maracujá",
+    "qty": 2.0,
+    "unit": "un",
+    "note": "para a calda",
+    "group": null
+   }
+  ],
+  "method": "Dissolva o ágar-ágar na água e ferva por 2 minutos. Bata no liquidificador suco, leite de coco, açúcar e o ágar ainda quente. Distribua em taças e gele por 2 horas. Sirva com a polpa fresca dos maracujás por cima.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 taças.",
+  "status": "rascunho",
+  "tags": [
+   "Vegano"
+  ],
+  "details": {
+   "prep": "20 min + 2 horas de geladeira",
+   "cook": "",
+   "steps": [
+    "Dissolva o ágar-ágar na água e ferva por 2 minutos.",
+    "Bata no liquidificador suco, leite de coco, açúcar e o ágar ainda quente.",
+    "Distribua em taças e gele por 2 horas.",
+    "Sirva com a polpa fresca dos maracujás por cima."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-cheesecake-vegano-de-frutas-vermelhas",
+  "menu": "vegetariano",
+  "number": 34,
+  "name": "Cheesecake Vegano de Frutas Vermelhas",
+  "description": "Base de castanhas e tâmaras com creme de castanha-de-caju e cobertura de frutas vermelhas.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "10 fatias",
+  "basePortions": 10,
+  "ingredients": [
+   {
+    "name": "Castanha-de-caju",
+    "qty": 150.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Tâmaras",
+    "qty": 100.0,
+    "unit": "g",
+    "note": "sem caroço",
+    "group": null
+   },
+   {
+    "name": "Castanha-de-caju",
+    "qty": 200.0,
+    "unit": "g",
+    "note": "para o creme",
+    "group": null
+   },
+   {
+    "name": "Leite de coco",
+    "qty": 100.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Açúcar demerara",
+    "qty": 3.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Suco de limão",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Frutas vermelhas",
+    "qty": 200.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Açúcar",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": "para a cobertura",
+    "group": null
+   }
+  ],
+  "method": "Processe castanhas da base com tâmaras até formar farofa úmida e forre uma forma de 20 cm. Bata as castanhas do creme demolhadas com leite de coco, açúcar e limão até ficar liso. Despeje sobre a base e gele por 4 horas. Cozinhe as frutas vermelhas com o açúcar por 5 minutos, esfrie e cubra o cheesecake.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 10 fatias.",
+  "status": "rascunho",
+  "tags": [
+   "Vegano"
+  ],
+  "details": {
+   "prep": "40 min + 4 horas de geladeira",
+   "cook": "",
+   "steps": [
+    "Processe castanhas da base com tâmaras até formar farofa úmida e forre uma forma de 20 cm.",
+    "Bata as castanhas do creme demolhadas com leite de coco, açúcar e limão até ficar liso.",
+    "Despeje sobre a base e gele por 4 horas.",
+    "Cozinhe as frutas vermelhas com o açúcar por 5 minutos, esfrie e cubra o cheesecake."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-salada-de-frutas-natalina-com-calda-de-hortela",
+  "menu": "vegetariano",
+  "number": 35,
+  "name": "Salada de Frutas Natalina com Calda de Hortelã",
+  "description": "Frutas da estação em cubos com calda leve de hortelã e limão, servida gelada em travessa.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Abacaxi",
+    "qty": 2.0,
+    "unit": "xicara",
+    "note": "em cubos",
+    "group": null
+   },
+   {
+    "name": "Manga",
+    "qty": 2.0,
+    "unit": "xicara",
+    "note": "em cubos",
+    "group": null
+   },
+   {
+    "name": "Morango",
+    "qty": 2.0,
+    "unit": "xicara",
+    "note": "cortado",
+    "group": null
+   },
+   {
+    "name": "Uva",
+    "qty": 1.0,
+    "unit": "xicara",
+    "note": "sem semente",
+    "group": null
+   },
+   {
+    "name": "Kiwi",
+    "qty": 2.0,
+    "unit": "un",
+    "note": "em cubos",
+    "group": null
+   },
+   {
+    "name": "Suco de limão",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Hortelã",
+    "qty": 10.0,
+    "unit": "folha",
+    "note": "picada",
+    "group": null
+   },
+   {
+    "name": "Melado de cana",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Corte todas as frutas em cubos de tamanho parecido. Misture suco de limão, melado e hortelã para a calda. Regue as frutas com a calda e misture delicadamente. Gele por 30 minutos e sirva em travessa ou taças.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [
+   "Vegano"
+  ],
+  "details": {
+   "prep": "20 min",
+   "cook": "",
+   "steps": [
+    "Corte todas as frutas em cubos de tamanho parecido.",
+    "Misture suco de limão, melado e hortelã para a calda.",
+    "Regue as frutas com a calda e misture delicadamente.",
+    "Gele por 30 minutos e sirva em travessa ou taças."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-bolo-de-cenoura-vegano-com-cobertura-de-chocolate",
+  "menu": "vegetariano",
+  "number": 36,
+  "name": "Bolo de Cenoura Vegano com Cobertura de Chocolate",
+  "description": "Bolo fofinho de cenoura sem ovo e sem leite, com cobertura brilhante de chocolate.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "12 fatias",
+  "basePortions": 12,
+  "ingredients": [
+   {
+    "name": "Cenoura",
+    "qty": 3.0,
+    "unit": "un",
+    "note": "média",
+    "group": null
+   },
+   {
+    "name": "Leite vegetal",
+    "qty": 240.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Óleo vegetal",
+    "qty": 120.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Açúcar demerara",
+    "qty": 200.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Farinha de trigo",
+    "qty": 300.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Fermento em pó",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Chocolate meio amargo sem leite",
+    "qty": 100.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Leite de coco",
+    "qty": 100.0,
+    "unit": "ml",
+    "note": "para a cobertura",
+    "group": null
+   }
+  ],
+  "method": "Bata cenoura, leite vegetal, óleo e açúcar no liquidificador. Misture com farinha e fermento em tigela até incorporar. Asse em forma untada a 180 °C por 35 minutos. Derreta o chocolate com leite de coco, espalhe sobre o bolo frio e sirva.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 12 fatias.",
+  "status": "rascunho",
+  "tags": [
+   "Vegano"
+  ],
+  "details": {
+   "prep": "50 min",
+   "cook": "",
+   "steps": [
+    "Bata cenoura, leite vegetal, óleo e açúcar no liquidificador.",
+    "Misture com farinha e fermento em tigela até incorporar.",
+    "Asse em forma untada a 180 °C por 35 minutos.",
+    "Derreta o chocolate com leite de coco, espalhe sobre o bolo frio e sirva."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-pudim-de-leite-de-coco-com-calda-de-ameixa",
+  "menu": "vegetariano",
+  "number": 37,
+  "name": "Pudim de Leite de Coco com Calda de Ameixa",
+  "description": "Pudim firme de leite de coco com ágar-ágar e calda clássica de ameixa, sem ovo e sem leite.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Leite de coco",
+    "qty": 600.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Açúcar demerara",
+    "qty": 4.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Amido de milho",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Ágar-ágar em pó",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Água",
+    "qty": 100.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Ameixa seca",
+    "qty": 150.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Açúcar",
+    "qty": 3.0,
+    "unit": "colher-sopa",
+    "note": "para a calda",
+    "group": null
+   },
+   {
+    "name": "Água",
+    "qty": 200.0,
+    "unit": "ml",
+    "note": "para a calda",
+    "group": null
+   }
+  ],
+  "method": "Dissolva amido e agar na água e misture ao leite de coco com o açúcar. Cozinhe mexendo até ferver por 2 minutos e despeje em forma. Gele por 3 horas até firmar. Ferva ameixas com açúcar e água por 8 minutos, desenforme o pudim e regue com a calda.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [
+   "Vegano"
+  ],
+  "details": {
+   "prep": "25 min + 3 horas de geladeira",
+   "cook": "",
+   "steps": [
+    "Dissolva amido e agar na água e misture ao leite de coco com o açúcar.",
+    "Cozinhe mexendo até ferver por 2 minutos e despeje em forma.",
+    "Gele por 3 horas até firmar.",
+    "Ferva ameixas com açúcar e água por 8 minutos, desenforme o pudim e regue com a calda."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-torta-de-maca-com-aveia-crocante",
+  "menu": "vegetariano",
+  "number": 38,
+  "name": "Torta de Maçã com Aveia Crocante",
+  "description": "Maçãs assadas com canela sob crocante de aveia e açúcar mascavo, servida morna.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "8 fatias",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Maçã",
+    "qty": 5.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Suco de limão",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Canela em pó",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Aveia em flocos",
+    "qty": 150.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Farinha de trigo integral",
+    "qty": 80.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Açúcar mascavo",
+    "qty": 80.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Óleo de coco",
+    "qty": 80.0,
+    "unit": "ml",
+    "note": "derretido",
+    "group": null
+   }
+  ],
+  "method": "Fatie as maçãs, misture com limão e metade da canela e disponha em refratário. Misture aveia, farinha, açúcar, canela restante e óleo de coco até formar farofa. Cubra as maçãs com a farofa, pressionando levemente. Asse a 180 °C por 30 minutos até dourar e sirva morna.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 fatias.",
+  "status": "rascunho",
+  "tags": [
+   "Vegano"
+  ],
+  "details": {
+   "prep": "45 min",
+   "cook": "",
+   "steps": [
+    "Fatie as maçãs, misture com limão e metade da canela e disponha em refratário.",
+    "Misture aveia, farinha, açúcar, canela restante e óleo de coco até formar farofa.",
+    "Cubra as maçãs com a farofa, pressionando levemente.",
+    "Asse a 180 °C por 30 minutos até dourar e sirva morna."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-brigadeiro-vegano-de-colher",
+  "menu": "vegetariano",
+  "number": 39,
+  "name": "Brigadeiro Vegano de Colher",
+  "description": "Brigadeiro cremoso de leite de coco e cacau, para servir em copinhos com granulado sem leite.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "10 copinhos",
+  "basePortions": 10,
+  "ingredients": [
+   {
+    "name": "Leite de coco",
+    "qty": 400.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cacau em pó",
+    "qty": 4.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Açúcar demerara",
+    "qty": 5.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Óleo de coco",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Extrato de baunilha",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Granulado sem leite",
+    "qty": 3.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Misture leite de coco, cacau e açúcar em panela até dissolver. Cozinhe em fogo médio mexendo sempre por cerca de 12 minutos até engrossar. Desligue, misture óleo de coco e baunilha. Distribua em copinhos, esfrie e finalize com granulado.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 10 copinhos.",
+  "status": "rascunho",
+  "tags": [
+   "Vegano"
+  ],
+  "details": {
+   "prep": "20 min",
+   "cook": "",
+   "steps": [
+    "Misture leite de coco, cacau e açúcar em panela até dissolver.",
+    "Cozinhe em fogo médio mexendo sempre por cerca de 12 minutos até engrossar.",
+    "Desligue, misture óleo de coco e baunilha.",
+    "Distribua em copinhos, esfrie e finalize com granulado."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-gelatina-vegana-de-uva-com-frutas",
+  "menu": "vegetariano",
+  "number": 40,
+  "name": "Gelatina Vegana de Uva com Frutas",
+  "description": "Gelatina vegetal de suco de uva integral com ágar-ágar e frutas picadas, bem colorida.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Suco de uva integral sem açúcar",
+    "qty": 700.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Ágar-ágar em pó",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Morango",
+    "qty": 1.0,
+    "unit": "xicara",
+    "note": "picado",
+    "group": null
+   },
+   {
+    "name": "Manga",
+    "qty": 1.0,
+    "unit": "xicara",
+    "note": "em cubos",
+    "group": null
+   },
+   {
+    "name": "Uva",
+    "qty": 1.0,
+    "unit": "xicara",
+    "note": "sem semente cortada ao meio",
+    "group": null
+   }
+  ],
+  "method": "Ferva o suco de uva e dissolva o ágar-ágar, fervendo por 2 minutos. Distribua as frutas em forma ou taças. Despeje o suco ainda quente sobre as frutas. Gele por 2 horas, desenforme se desejar e sirva fria.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [
+   "Vegano"
+  ],
+  "details": {
+   "prep": "15 min + 2 horas de geladeira",
+   "cook": "",
+   "steps": [
+    "Ferva o suco de uva e dissolva o ágar-ágar, fervendo por 2 minutos.",
+    "Distribua as frutas em forma ou taças.",
+    "Despeje o suco ainda quente sobre as frutas.",
+    "Gele por 2 horas, desenforme se desejar e sirva fria."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-manjar-vegano-de-coco-com-calda-de-maracuja",
+  "menu": "vegetariano",
+  "number": 41,
+  "name": "Manjar Vegano de Coco com Calda de Maracujá",
+  "description": "Manjar branco de coco, clássico brasileiro, em versão sem leite, com calda azedinha de maracujá.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Leite de coco",
+    "qty": 800.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Amido de milho",
+    "qty": 5.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Açúcar demerara",
+    "qty": 4.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Coco",
+    "qty": 50.0,
+    "unit": "g",
+    "note": "ralado sem açúcar",
+    "group": null
+   },
+   {
+    "name": "Suco de maracujá",
+    "qty": 200.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Açúcar",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": "para a calda",
+    "group": null
+   }
+  ],
+  "method": "Misture leite de coco, amido, açúcar e coco ralado e cozinhe mexendo até engrossar bem. Despeje em forma umedecida e gele por 3 horas. Ferva suco de maracujá com açúcar por 4 minutos para a calda e esfrie. Desenforme o manjar e regue com a calda.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [
+   "Vegano"
+  ],
+  "details": {
+   "prep": "20 min + 3 horas de geladeira",
+   "cook": "",
+   "steps": [
+    "Misture leite de coco, amido, açúcar e coco ralado e cozinhe mexendo até engrossar bem.",
+    "Despeje em forma umedecida e gele por 3 horas.",
+    "Ferva suco de maracujá com açúcar por 4 minutos para a calda e esfrie.",
+    "Desenforme o manjar e regue com a calda."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-bolo-de-frutas-secas-e-especiarias",
+  "menu": "vegetariano",
+  "number": 42,
+  "name": "Bolo de Frutas Secas e Especiarias",
+  "description": "Bolo denso e aromático com frutas secas, nozes e especiarias, típico do Natal.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "12 fatias",
+  "basePortions": 12,
+  "ingredients": [
+   {
+    "name": "Farinha de trigo integral",
+    "qty": 200.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Açúcar mascavo",
+    "qty": 150.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Ovo",
+    "qty": 2.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Leite",
+    "qty": 100.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Óleo vegetal",
+    "qty": 100.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Frutas cristalizadas",
+    "qty": 150.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Uva-passa",
+    "qty": 80.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Nozes",
+    "qty": 80.0,
+    "unit": "g",
+    "note": "picadas",
+    "group": null
+   },
+   {
+    "name": "Canela em pó",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Fermento em pó",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Bata ovos, açúcar, leite e óleo até misturar. Junte farinha, canela e fermento e misture até incorporar. Incorpore frutas cristalizadas, uva-passa e nozes enfarinhadas. Asse em forma untada a 180 °C por 45 minutos e esfrie antes de fatiar.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 12 fatias.",
+  "status": "rascunho",
+  "tags": [
+   "Vegetariano"
+  ],
+  "details": {
+   "prep": "1 hora e 10 min",
+   "cook": "",
+   "steps": [
+    "Bata ovos, açúcar, leite e óleo até misturar.",
+    "Junte farinha, canela e fermento e misture até incorporar.",
+    "Incorpore frutas cristalizadas, uva-passa e nozes enfarinhadas.",
+    "Asse em forma untada a 180 °C por 45 minutos e esfrie antes de fatiar."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-creme-de-papaia-com-cassis-sem-alcool",
+  "menu": "vegetariano",
+  "number": 43,
+  "name": "Creme de Papaia com Cassis Sem Álcool",
+  "description": "Creme gelado de mamão papaia com iogurte, servido com calda de groselha no lugar do licor.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "6 taças",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Mamão papaia",
+    "qty": 2.0,
+    "unit": "un",
+    "note": "maduro",
+    "group": null
+   },
+   {
+    "name": "Iogurte natural",
+    "qty": 300.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Mel",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Suco de groselha concentrado",
+    "qty": 150.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Açúcar",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": "para a calda",
+    "group": null
+   }
+  ],
+  "method": "Bata o mamão com iogurte e mel até formar creme liso. Leve ao freezer por 1 hora, mexendo uma vez na metade. Ferva suco de groselha com açúcar por 4 minutos até encorpar levemente e esfrie. Sirva o creme em taças com a calda por cima.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 taças.",
+  "status": "rascunho",
+  "tags": [
+   "Vegetariano"
+  ],
+  "details": {
+   "prep": "15 min + 1 hora de freezer",
+   "cook": "",
+   "steps": [
+    "Bata o mamão com iogurte e mel até formar creme liso.",
+    "Leve ao freezer por 1 hora, mexendo uma vez na metade.",
+    "Ferva suco de groselha com açúcar por 4 minutos até encorpar levemente e esfrie.",
+    "Sirva o creme em taças com a calda por cima."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-petit-gateau-vegano",
+  "menu": "vegetariano",
+  "number": 44,
+  "name": "Petit Gateau Vegano",
+  "description": "Bolinho individual de chocolate com centro cremoso, sem ovo e sem leite, servido quente.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "6 unidades",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Chocolate meio amargo sem leite",
+    "qty": 150.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Leite de coco",
+    "qty": 100.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Óleo de coco",
+    "qty": 3.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Açúcar demerara",
+    "qty": 4.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Farinha de trigo",
+    "qty": 80.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cacau em pó",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Fermento em pó",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Derreta o chocolate com leite de coco e óleo de coco em banho-maria. Misture açúcar, farinha, cacau e fermento ao chocolate derretido. Distribua em 6 forminhas untadas, preenchendo até 3/4. Asse a 200 °C por 9 minutos, com o centro ainda cremoso, e sirva em seguida.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 unidades.",
+  "status": "rascunho",
+  "tags": [
+   "Vegano"
+  ],
+  "details": {
+   "prep": "25 min",
+   "cook": "",
+   "steps": [
+    "Derreta o chocolate com leite de coco e óleo de coco em banho-maria.",
+    "Misture açúcar, farinha, cacau e fermento ao chocolate derretido.",
+    "Distribua em 6 forminhas untadas, preenchendo até 3/4.",
+    "Asse a 200 °C por 9 minutos, com o centro ainda cremoso, e sirva em seguida."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-sorvete-vegano-de-banana-com-cacau-e-amendoim",
+  "menu": "vegetariano",
+  "number": 45,
+  "name": "Sorvete Vegano de Banana com Cacau e Amendoim",
+  "description": "Sorvete cremoso de banana congelada batida com cacau e pasta de amendoim, sem açúcar adicionado.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "6 porções",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Banana",
+    "qty": 6.0,
+    "unit": "un",
+    "note": "madura",
+    "group": null
+   },
+   {
+    "name": "Cacau em pó",
+    "qty": 3.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Pasta de amendoim integral",
+    "qty": 3.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Leite vegetal",
+    "qty": 50.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Amendoim",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": "torrado picado",
+    "group": null
+   }
+  ],
+  "method": "Congele as bananas em rodelas por pelo menos 4 horas. Bata no processador banana congelada, cacau, pasta de amendoim e leite vegetal até ficar cremoso. Sirva imediatamente como sorvete macio ou congele por mais 1 hora para firmar. Finalize com amendoim picado por cima.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 porções.",
+  "status": "rascunho",
+  "tags": [
+   "Vegano"
+  ],
+  "details": {
+   "prep": "10 min + 4 horas de congelamento",
+   "cook": "",
+   "steps": [
+    "Congele as bananas em rodelas por pelo menos 4 horas.",
+    "Bata no processador banana congelada, cacau, pasta de amendoim e leite vegetal até ficar cremoso.",
+    "Sirva imediatamente como sorvete macio ou congele por mais 1 hora para firmar.",
+    "Finalize com amendoim picado por cima."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-suco-de-abacaxi-com-hortela-e-gengibre",
+  "menu": "vegetariano",
+  "number": 46,
+  "name": "Suco de Abacaxi com Hortelã e Gengibre",
+  "description": "Suco refrescante sem açúcar adicionado, com toque picante de gengibre fresco.",
+  "kind": "bebida",
+  "category": "Bebidas",
+  "role": "bebida",
+  "yieldText": "6 copos",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Abacaxi",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "maduro",
+    "group": null
+   },
+   {
+    "name": "Água",
+    "qty": 1.0,
+    "unit": "l",
+    "note": "gelada",
+    "group": null
+   },
+   {
+    "name": "Hortelã",
+    "qty": 10.0,
+    "unit": "folha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Gengibre",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": "ralado",
+    "group": null
+   },
+   {
+    "name": "Suco de limão",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Descasque e corte o abacaxi em cubos, aproveitando o miolo. Bata com água, hortelã, gengibre e limão até ficar homogêneo. Coe se preferir, ou sirva com a fibra do abacaxi. Sirva bem gelado em jarra com folhas de hortelã.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 copos. Pimentas e temperos fortes aumentam menos que o resto, para não pesar no sabor; prove e ajuste.",
+  "status": "rascunho",
+  "tags": [
+   "Vegano"
+  ],
+  "details": {
+   "prep": "10 min",
+   "cook": "",
+   "steps": [
+    "Descasque e corte o abacaxi em cubos, aproveitando o miolo.",
+    "Bata com água, hortelã, gengibre e limão até ficar homogêneo.",
+    "Coe se preferir, ou sirva com a fibra do abacaxi.",
+    "Sirva bem gelado em jarra com folhas de hortelã."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-agua-aromatizada-natalina-de-laranja-e-canela",
+  "menu": "vegetariano",
+  "number": 47,
+  "name": "Água Aromatizada Natalina de Laranja e Canela",
+  "description": "Água saborizada com laranja, maçã, canela e cravo, servida em jarra decorada para a mesa.",
+  "kind": "bebida",
+  "category": "Bebidas",
+  "role": "bebida",
+  "yieldText": "8 copos",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Água",
+    "qty": 2.0,
+    "unit": "l",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Laranja",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "em rodelas",
+    "group": null
+   },
+   {
+    "name": "Maçã",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "em fatias",
+    "group": null
+   },
+   {
+    "name": "Pau de canela",
+    "qty": 2.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cravo-da-índia",
+    "qty": 4.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Hortelã",
+    "qty": 6.0,
+    "unit": "folha",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Coloque todos os ingredientes em uma jarra grande. Complete com a água e misture levemente. Gele por pelo menos 1 hora para liberar os aromas. Sirva com as frutas dentro dos copos.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 copos.",
+  "status": "rascunho",
+  "tags": [
+   "Vegano"
+  ],
+  "details": {
+   "prep": "10 min + 1 hora de geladeira",
+   "cook": "",
+   "steps": [
+    "Coloque todos os ingredientes em uma jarra grande.",
+    "Complete com a água e misture levemente.",
+    "Gele por pelo menos 1 hora para liberar os aromas.",
+    "Sirva com as frutas dentro dos copos."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-cha-gelado-de-hibisco-com-frutas-vermelhas",
+  "menu": "vegetariano",
+  "number": 48,
+  "name": "Chá Gelado de Hibisco com Frutas Vermelhas",
+  "description": "Chá de hibisco bem gelado com frutas vermelhas maceradas, sem açúcar adicionado.",
+  "kind": "bebida",
+  "category": "Bebidas",
+  "role": "bebida",
+  "yieldText": "6 copos",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Hibisco seco",
+    "qty": 3.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Água",
+    "qty": 1.0,
+    "unit": "l",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Morango",
+    "qty": 1.0,
+    "unit": "xicara",
+    "note": "fatiado",
+    "group": null
+   },
+   {
+    "name": "Frutas vermelhas variadas",
+    "qty": 1.0,
+    "unit": "xicara",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Hortelã",
+    "qty": 10.0,
+    "unit": "folha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Gelo",
+    "qty": 2.0,
+    "unit": "xicara",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Ferva a água, desligue, adicione o hibisco e abafe por 10 minutos, depois coe. Deixe esfriar e leve a geladeira por 1 hora. Misture as frutas levemente maceradas e a hortelã. Sirva sobre o gelo em copos altos.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 copos.",
+  "status": "rascunho",
+  "tags": [
+   "Vegano"
+  ],
+  "details": {
+   "prep": "15 min + 1 hora de geladeira",
+   "cook": "",
+   "steps": [
+    "Ferva a água, desligue, adicione o hibisco e abafe por 10 minutos, depois coe.",
+    "Deixe esfriar e leve a geladeira por 1 hora.",
+    "Misture as frutas levemente maceradas e a hortelã.",
+    "Sirva sobre o gelo em copos altos."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-vitamina-vegana-de-banana-aveia-e-canela",
+  "menu": "vegetariano",
+  "number": 49,
+  "name": "Vitamina Vegana de Banana, Aveia e Canela",
+  "description": "Vitamina cremosa com leite vegetal, banana e aveia, para servir no início da ceia ou no café do dia 25.",
+  "kind": "bebida",
+  "category": "Bebidas",
+  "role": "bebida",
+  "yieldText": "4 copos",
+  "basePortions": 4,
+  "ingredients": [
+   {
+    "name": "Banana",
+    "qty": 3.0,
+    "unit": "un",
+    "note": "madura",
+    "group": null
+   },
+   {
+    "name": "Leite vegetal de aveia",
+    "qty": 600.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Aveia em flocos",
+    "qty": 4.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Canela em pó",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Pasta de amendoim integral",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Gelo",
+    "qty": 1.0,
+    "unit": "xicara",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Coloque todos os ingredientes no liquidificador. Bata por 1 minuto até ficar cremoso e homogêneo. Prove e ajuste a canela se desejar. Sirva em seguida em copos altos.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 4 copos.",
+  "status": "rascunho",
+  "tags": [
+   "Vegano"
+  ],
+  "details": {
+   "prep": "10 min",
+   "cook": "",
+   "steps": [
+    "Coloque todos os ingredientes no liquidificador.",
+    "Bata por 1 minuto até ficar cremoso e homogêneo.",
+    "Prove e ajuste a canela se desejar.",
+    "Sirva em seguida em copos altos."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-limonada-de-capim-santo",
+  "menu": "vegetariano",
+  "number": 50,
+  "name": "Limonada de Capim-Santo",
+  "description": "Limonada batida com capim-santo fresco, muito aromática e refrescante para acompanhar pratos assados.",
+  "kind": "bebida",
+  "category": "Bebidas",
+  "role": "bebida",
+  "yieldText": "6 copos",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Água",
+    "qty": 1.0,
+    "unit": "l",
+    "note": "gelada",
+    "group": null
+   },
+   {
+    "name": "Limão",
+    "qty": 4.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Capim-santo",
+    "qty": 10.0,
+    "unit": "folha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Gelo",
+    "qty": 1.0,
+    "unit": "xicara",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Melado de cana opcional",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Bata a água com o capim-santo por 30 segundos e coe. Volte ao liquidificador com o suco dos limões, gelo e melado, se usar. Bata rapidamente apenas para misturar e gelar. Sirva em seguida para manter a cor verde viva.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 copos.",
+  "status": "rascunho",
+  "tags": [
+   "Vegano"
+  ],
+  "details": {
+   "prep": "10 min",
+   "cook": "",
+   "steps": [
+    "Bata a água com o capim-santo por 30 segundos e coe.",
+    "Volte ao liquidificador com o suco dos limões, gelo e melado, se usar.",
+    "Bata rapidamente apenas para misturar e gelar.",
+    "Sirva em seguida para manter a cor verde viva."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-suco-verde-de-couve-maca-e-limao",
+  "menu": "vegetariano",
+  "number": 51,
+  "name": "Suco Verde de Couve, Maçã e Limão",
+  "description": "Suco verde clássico sem açúcar, com couve, maçã, limão e gengibre.",
+  "kind": "bebida",
+  "category": "Bebidas",
+  "role": "bebida",
+  "yieldText": "4 copos",
+  "basePortions": 4,
+  "ingredients": [
+   {
+    "name": "Couve",
+    "qty": 4.0,
+    "unit": "folha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Maçã",
+    "qty": 2.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Suco de limão",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Gengibre",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": "ralado",
+    "group": null
+   },
+   {
+    "name": "Água",
+    "qty": 800.0,
+    "unit": "ml",
+    "note": "gelada",
+    "group": null
+   },
+   {
+    "name": "Gelo",
+    "qty": 1.0,
+    "unit": "xicara",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Retire os talos grossos da couve e corte as maçãs retirando as sementes. Bata tudo no liquidificador por 1 minuto. Coe apenas se preferir uma textura mais leve. Sirva imediatamente, bem gelado.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 4 copos. Pimentas e temperos fortes aumentam menos que o resto, para não pesar no sabor; prove e ajuste.",
+  "status": "rascunho",
+  "tags": [
+   "Vegano"
+  ],
+  "details": {
+   "prep": "10 min",
+   "cook": "",
+   "steps": [
+    "Retire os talos grossos da couve e corte as maçãs retirando as sementes.",
+    "Bata tudo no liquidificador por 1 minuto.",
+    "Coe apenas se preferir uma textura mais leve.",
+    "Sirva imediatamente, bem gelado."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-ponche-sem-alcool-de-uva-e-maca",
+  "menu": "vegetariano",
+  "number": 52,
+  "name": "Ponche Sem Álcool de Uva e Maçã",
+  "description": "Ponche festivo de suco de uva integral com frutas picadas e água com gás, para brindar sem álcool.",
+  "kind": "bebida",
+  "category": "Bebidas",
+  "role": "bebida",
+  "yieldText": "8 taças",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Suco de uva integral sem açúcar",
+    "qty": 1.0,
+    "unit": "l",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Água com gás",
+    "qty": 500.0,
+    "unit": "ml",
+    "note": "gelada",
+    "group": null
+   },
+   {
+    "name": "Maçã",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "em cubos pequenos",
+    "group": null
+   },
+   {
+    "name": "Uva",
+    "qty": 1.0,
+    "unit": "xicara",
+    "note": "sem semente cortada ao meio",
+    "group": null
+   },
+   {
+    "name": "Laranja",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "em rodelas finas",
+    "group": null
+   },
+   {
+    "name": "Hortelã",
+    "qty": 10.0,
+    "unit": "folha",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Misture suco de uva, maçã, uva e laranja em uma jarra ou poncheira. Gele por pelo menos 1 hora. Adicione a água com gás somente na hora de servir. Sirva em taças com hortelã e frutas.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 taças.",
+  "status": "rascunho",
+  "tags": [
+   "Vegano"
+  ],
+  "details": {
+   "prep": "15 min + 1 hora de geladeira",
+   "cook": "",
+   "steps": [
+    "Misture suco de uva, maçã, uva e laranja em uma jarra ou poncheira.",
+    "Gele por pelo menos 1 hora.",
+    "Adicione a água com gás somente na hora de servir.",
+    "Sirva em taças com hortelã e frutas."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-cha-de-especiarias-natalino",
+  "menu": "vegetariano",
+  "number": 53,
+  "name": "Chá de Especiarias Natalino",
+  "description": "Chá quente de maçã e especiarias - canela, cravo, anis e gengibre - para encerrar a ceia.",
+  "kind": "bebida",
+  "category": "Bebidas",
+  "role": "bebida",
+  "yieldText": "6 xícaras",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Água",
+    "qty": 1.0,
+    "unit": "l",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Maçã",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "em fatias",
+    "group": null
+   },
+   {
+    "name": "Pau de canela",
+    "qty": 2.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cravo-da-índia",
+    "qty": 4.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Anis-estrelado",
+    "qty": 2.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Gengibre",
+    "qty": 1.0,
+    "unit": "colher-sopa",
+    "note": "em fatias",
+    "group": null
+   },
+   {
+    "name": "Casca de laranja",
+    "qty": 1.0,
+    "unit": "colher-cha",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Ferva a água com maçã, especiarias, gengibre e casca de laranja por 10 minutos. Desligue e abafe por mais 5 minutos. Coe e sirva quente em xícaras. Se desejar adoçar, cada pessoa adiciona melado a gosto na própria xícara.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 xícaras. Pimentas e temperos fortes aumentam menos que o resto, para não pesar no sabor; prove e ajuste.",
+  "status": "rascunho",
+  "tags": [
+   "Vegano"
+  ],
+  "details": {
+   "prep": "20 min",
+   "cook": "",
+   "steps": [
+    "Ferva a água com maçã, especiarias, gengibre e casca de laranja por 10 minutos.",
+    "Desligue e abafe por mais 5 minutos.",
+    "Coe e sirva quente em xícaras.",
+    "Se desejar adoçar, cada pessoa adiciona melado a gosto na própria xícara."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-vitamina-de-morango-com-iogurte",
+  "menu": "vegetariano",
+  "number": 54,
+  "name": "Vitamina de Morango com Iogurte",
+  "description": "Vitamina rosada de morango e iogurte natural, sem açúcar adicionado, adoçada só pela fruta.",
+  "kind": "bebida",
+  "category": "Bebidas",
+  "role": "bebida",
+  "yieldText": "4 copos",
+  "basePortions": 4,
+  "ingredients": [
+   {
+    "name": "Morango",
+    "qty": 300.0,
+    "unit": "g",
+    "note": "fresco",
+    "group": null
+   },
+   {
+    "name": "Iogurte natural",
+    "qty": 400.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Leite",
+    "qty": 200.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Banana",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "madura",
+    "group": null
+   },
+   {
+    "name": "Gelo",
+    "qty": 1.0,
+    "unit": "xicara",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Hortelã",
+    "qty": 4.0,
+    "unit": "folha",
+    "note": "para decorar",
+    "group": null
+   }
+  ],
+  "method": "Lave os morangos e retire as folhas. Bata morango, iogurte, leite, banana e gelo até ficar cremoso. Sirva em copos altos. Decore com hortelã e um morango na borda.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 4 copos.",
+  "status": "rascunho",
+  "tags": [
+   "Vegetariano"
+  ],
+  "details": {
+   "prep": "10 min",
+   "cook": "",
+   "steps": [
+    "Lave os morangos e retire as folhas.",
+    "Bata morango, iogurte, leite, banana e gelo até ficar cremoso.",
+    "Sirva em copos altos.",
+    "Decore com hortelã e um morango na borda."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "veg-suco-de-melancia-com-limao-e-hortela",
+  "menu": "vegetariano",
+  "number": 55,
+  "name": "Suco de Melancia com Limão e Hortelã",
+  "description": "Suco de melancia bem gelado com limão e hortelã, sem necessidade de água nem açúcar.",
+  "kind": "bebida",
+  "category": "Bebidas",
+  "role": "bebida",
+  "yieldText": "6 copos",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Melancia",
+    "qty": 6.0,
+    "unit": "xicara",
+    "note": "em cubos sem semente",
+    "group": null
+   },
+   {
+    "name": "Suco de limão",
+    "qty": 2.0,
+    "unit": "colher-sopa",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Hortelã",
+    "qty": 10.0,
+    "unit": "folha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Gelo",
+    "qty": 1.0,
+    "unit": "xicara",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Bata a melancia com limão e hortelã por 40 segundos. Não é necessário coar nem adicionar água. Sirva sobre o gelo em jarra. Decore com folhas de hortelã e sirva em seguida.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 copos.",
+  "status": "rascunho",
+  "tags": [
+   "Vegano"
+  ],
+  "details": {
+   "prep": "10 min",
+   "cook": "",
+   "steps": [
+    "Bata a melancia com limão e hortelã por 40 segundos.",
+    "Não é necessário coar nem adicionar água.",
+    "Sirva sobre o gelo em jarra.",
+    "Decore com folhas de hortelã e sirva em seguida."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ }
+]
