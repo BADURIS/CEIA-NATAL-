@@ -1,4 +1,7 @@
-export type Unit = "g" | "kg" | "ml" | "l" | "un" | "dente" | "ramo" | "folha" | "lata" | "caixa" | "pé";
+export type Unit =
+  | "g" | "kg" | "ml" | "l" | "un" | "dente" | "ramo" | "folha" | "lata" | "caixa" | "pé"
+  | "colher-sopa" | "colher-cha" | "xicara" | "pacote" | "maco" | "talo" | "vidro" | "envelope"
+  | "pitada" | "cacho" | "pedaco" | "fatia";
 
 export interface Ingredient {
   name: string;
@@ -8,13 +11,22 @@ export interface Ingredient {
   group: string | null;
 }
 
-export type Role = "principal" | "acompanhamento" | "salada" | "entrada" | "sobremesa";
+export type Role = "principal" | "acompanhamento" | "salada" | "entrada" | "sobremesa" | "bebida";
+
+/** Cardápios (nichos) do app. O de Natal é o catálogo original. */
+export type MenuId = "natal" | "economico" | "gourmet" | "fit" | "vegetariano";
 
 export interface Recipe {
   id: string;
   number: number;
   name: string;
-  kind: "salgado" | "sobremesa";
+  kind: "salgado" | "sobremesa" | "bebida";
+  menu: MenuId;
+  /** Frase curta da ficha (cardápios novos). */
+  description?: string;
+  /** Marcações como "Vegano" ou "Vegetariano". */
+  tags?: string[];
+  vessel?: string;
   category: string;
   role: Role;
   yieldText: string;
