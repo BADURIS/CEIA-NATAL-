@@ -6,7 +6,7 @@ import { useCeia } from "../store/ceia";
 
 export function Logo({ light = false }: { light?: boolean }) {
   return (
-    <Link to="/" className={`font-display text-2xl tracking-tight ${light ? "text-cream-50" : "text-pine-800"}`}>
+    <Link to="/cardapios" className={`font-display text-2xl tracking-tight ${light ? "text-cream-50" : "text-pine-800"}`}>
       ceia<span className="text-gold-500">.</span>fácil
     </Link>
   );
@@ -18,6 +18,7 @@ const ROLE_VISUAL: Record<Role, { icon: LucideIcon; from: string; to: string }> 
   salada: { icon: Salad, from: "#2C5240", to: "#A9C7A0" },
   entrada: { icon: Sandwich, from: "#8A5A3B", to: "#DCC48F" },
   sobremesa: { icon: CakeSlice, from: "#6B3A4A", to: "#E8C9B5" },
+  bebida: { icon: GlassWater, from: "#2E5A6B", to: "#A9D3D8" },
 };
 
 /** Espaço reservado para a foto licenciada (Fase 3). */

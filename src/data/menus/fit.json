@@ -1,0 +1,4255 @@
+[
+ {
+  "id": "fit-salada-natalina-de-quinoa-com-roma-e-nozes",
+  "menu": "fit",
+  "number": 1,
+  "name": "Salada Natalina de Quinoa com Romã e Nozes",
+  "description": "Quinoa colorida com romã, pepino e hortelã, fresca e festiva para abrir a ceia.",
+  "kind": "salgado",
+  "category": "Entradas",
+  "role": "salada",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Quinoa em grãos",
+    "qty": 200.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Água",
+    "qty": 400.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Romã",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "sementes",
+    "group": null
+   },
+   {
+    "name": "Pepino japonês",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "em cubos",
+    "group": null
+   },
+   {
+    "name": "Tomate-cereja",
+    "qty": 150.0,
+    "unit": "g",
+    "note": "cortado ao meio",
+    "group": null
+   },
+   {
+    "name": "Nozes",
+    "qty": 50.0,
+    "unit": "g",
+    "note": "picadas",
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 30.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Suco de limão",
+    "qty": 20.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 5.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Folhas de hortelã",
+    "qty": 10.0,
+    "unit": "g",
+    "note": "picadas",
+    "group": null
+   }
+  ],
+  "method": "Lave a quinoa, cozinhe na água por 15 minutos e deixe esfriar. Misture a quinoa com pepino, tomate, sementes de romã e hortelã. Tempere com azeite, limão e sal, misture bem. Finalize com as nozes por cima e sirva fria.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "35 min",
+   "cook": "",
+   "steps": [
+    "Lave a quinoa, cozinhe na água por 15 minutos e deixe esfriar.",
+    "Misture a quinoa com pepino, tomate, sementes de romã e hortelã.",
+    "Tempere com azeite, limão e sal, misture bem.",
+    "Finalize com as nozes por cima e sirva fria."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-salada-verde-com-manga-pepino-e-hortela",
+  "menu": "fit",
+  "number": 2,
+  "name": "Salada Verde com Manga, Pepino e Hortelã",
+  "description": "Folhas verdes com manga madura e vinagrete leve de limão, refrescante e colorida.",
+  "kind": "salgado",
+  "category": "Entradas",
+  "role": "salada",
+  "yieldText": "6 porções",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Alface americana",
+    "qty": 150.0,
+    "unit": "g",
+    "note": "rasgada",
+    "group": null
+   },
+   {
+    "name": "Rúcula",
+    "qty": 100.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Manga palmer",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "em tiras",
+    "group": null
+   },
+   {
+    "name": "Pepino japonês",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "em rodelas",
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 30.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Suco de limão",
+    "qty": 20.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 5.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Folhas de hortelã",
+    "qty": 10.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Lave e seque as folhas e disponha em uma travessa. Distribua a manga e o pepino sobre as folhas. Misture azeite, limão e sal e regue na hora de servir. Decore com folhas de hortelã.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "20 min",
+   "cook": "",
+   "steps": [
+    "Lave e seque as folhas e disponha em uma travessa.",
+    "Distribua a manga e o pepino sobre as folhas.",
+    "Misture azeite, limão e sal e regue na hora de servir.",
+    "Decore com folhas de hortelã."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-salpicao-leve-de-frango-com-iogurte-natural",
+  "menu": "fit",
+  "number": 3,
+  "name": "Salpicão Leve de Frango com Iogurte Natural",
+  "description": "Versão leve do clássico natalino, com iogurte no lugar da maionese e muitos legumes crocantes.",
+  "kind": "salgado",
+  "category": "Entradas",
+  "role": "salada",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Peito de frango cozido",
+    "qty": 500.0,
+    "unit": "g",
+    "note": "e desfiado",
+    "group": null
+   },
+   {
+    "name": "Iogurte natural desnatado",
+    "qty": 170.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cenoura",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "ralada, 150 g",
+    "group": null
+   },
+   {
+    "name": "Maçã verde",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "em cubos",
+    "group": null
+   },
+   {
+    "name": "Milho verde cozido",
+    "qty": 100.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Ervilha cozida",
+    "qty": 100.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Uva-passa",
+    "qty": 50.0,
+    "unit": "g",
+    "note": "sem semente",
+    "group": null
+   },
+   {
+    "name": "Suco de limão",
+    "qty": 20.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 5.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cheiro-verde",
+    "qty": 10.0,
+    "unit": "g",
+    "note": "picado",
+    "group": null
+   }
+  ],
+  "method": "Misture o frango desfiado com cenoura, maçã, milho, ervilha e uva- passa. Adicione o iogurte, o limão, o sal e o cheiro-verde. Misture até ficar cremoso e leve a geladeira por 30 minutos. Sirva frio, em pequenas porções.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "40 min",
+   "cook": "",
+   "steps": [
+    "Misture o frango desfiado com cenoura, maçã, milho, ervilha e uva- passa.",
+    "Adicione o iogurte, o limão, o sal e o cheiro-verde.",
+    "Misture até ficar cremoso e leve a geladeira por 30 minutos.",
+    "Sirva frio, em pequenas porções."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-pate-de-ricota-com-ervas-e-limao",
+  "menu": "fit",
+  "number": 4,
+  "name": "Patê de Ricota com Ervas e Limão",
+  "description": "Patê cremoso e leve para torradas integrais e palitos de legumes.",
+  "kind": "salgado",
+  "category": "Entradas",
+  "role": "entrada",
+  "yieldText": "10 porções",
+  "basePortions": 10,
+  "ingredients": [
+   {
+    "name": "Ricota",
+    "qty": 300.0,
+    "unit": "g",
+    "note": "fresca",
+    "group": null
+   },
+   {
+    "name": "Iogurte natural desnatado",
+    "qty": 100.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Suco de limão",
+    "qty": 20.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 10.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 5.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Salsinha",
+    "qty": 10.0,
+    "unit": "g",
+    "note": "picada",
+    "group": null
+   },
+   {
+    "name": "Cebolinha",
+    "qty": 5.0,
+    "unit": "g",
+    "note": "picada",
+    "group": null
+   },
+   {
+    "name": "Pimenta-do-reino moída",
+    "qty": 2.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Amasse a ricota com um garfo até ficar soltinha. Misture o iogurte, o limão e o azeite até formar um creme. Tempere com sal, pimenta, salsinha e cebolinha. Leve a geladeira por 20 minutos e sirva com torradas integrais.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 10 porções. Pimentas e temperos fortes aumentam menos que o resto, para não pesar no sabor; prove e ajuste.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "15 min",
+   "cook": "",
+   "steps": [
+    "Amasse a ricota com um garfo até ficar soltinha.",
+    "Misture o iogurte, o limão e o azeite até formar um creme.",
+    "Tempere com sal, pimenta, salsinha e cebolinha.",
+    "Leve a geladeira por 20 minutos e sirva com torradas integrais."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-pate-de-grao-de-bico-com-cenoura",
+  "menu": "fit",
+  "number": 5,
+  "name": "Patê de Grão-de-Bico com Cenoura",
+  "description": "Patê vegetal cremoso, com grão-de-bico, cenoura e tahine em pequena quantidade.",
+  "kind": "salgado",
+  "category": "Entradas",
+  "role": "entrada",
+  "yieldText": "10 porções",
+  "basePortions": 10,
+  "ingredients": [
+   {
+    "name": "Grão-de-bico cozido",
+    "qty": 250.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cenoura",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "cozida, 150 g",
+    "group": null
+   },
+   {
+    "name": "Tahine",
+    "qty": 20.0,
+    "unit": "g",
+    "note": "pasta de gergelim",
+    "group": null
+   },
+   {
+    "name": "Suco de limão",
+    "qty": 20.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Alho",
+    "qty": 1.0,
+    "unit": "dente",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Água",
+    "qty": 30.0,
+    "unit": "ml",
+    "note": "gelada",
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 5.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Páprica doce",
+    "qty": 2.0,
+    "unit": "g",
+    "note": "para decorar",
+    "group": null
+   }
+  ],
+  "method": "Bata no processador o grão-de-bico, a cenoura, o tahine, o limão e o alho. Adicione a água gelada aos poucos até ficar cremoso. Ajuste o sal e transfira para um pote. Decore com páprica e um fio de azeite e sirva com palitos de legumes.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 10 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "25 min",
+   "cook": "",
+   "steps": [
+    "Bata no processador o grão-de-bico, a cenoura, o tahine, o limão e o alho.",
+    "Adicione a água gelada aos poucos até ficar cremoso.",
+    "Ajuste o sal e transfira para um pote.",
+    "Decore com páprica e um fio de azeite e sirva com palitos de legumes."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-canapes-integrais-de-atum-com-cenoura",
+  "menu": "fit",
+  "number": 6,
+  "name": "Canapés Integrais de Atum com Cenoura",
+  "description": "Canapés práticos de pão integral com pasta de atum, cenoura e iogurte.",
+  "kind": "salgado",
+  "category": "Entradas",
+  "role": "entrada",
+  "yieldText": "12 unidades",
+  "basePortions": 12,
+  "ingredients": [
+   {
+    "name": "Pão de forma integral",
+    "qty": 6.0,
+    "unit": "fatia",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Atum em água",
+    "qty": 170.0,
+    "unit": "g",
+    "note": "escorrido",
+    "group": null
+   },
+   {
+    "name": "Iogurte natural desnatado",
+    "qty": 80.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cenoura",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "pequena ralada, 80 g",
+    "group": null
+   },
+   {
+    "name": "Suco de limão",
+    "qty": 10.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 5.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Salsinha",
+    "qty": 10.0,
+    "unit": "g",
+    "note": "picada",
+    "group": null
+   }
+  ],
+  "method": "Corte cada fatia de pão em 2 triângulos e toste levemente no forno a 180 graus por 5 minutos. Misture atum, iogurte, cenoura, limão, sal e salsinha. Distribua a pasta sobre os triângulos de pão. Sirva em seguida, decorados com salsinha.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 12 unidades.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "20 min",
+   "cook": "",
+   "steps": [
+    "Corte cada fatia de pão em 2 triângulos e toste levemente no forno a 180 graus por 5 minutos.",
+    "Misture atum, iogurte, cenoura, limão, sal e salsinha.",
+    "Distribua a pasta sobre os triângulos de pão.",
+    "Sirva em seguida, decorados com salsinha."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-bruschetta-integral-de-tomate-cereja-e-manjericao",
+  "menu": "fit",
+  "number": 7,
+  "name": "Bruschetta Integral de Tomate-Cereja e Manjericão",
+  "description": "Fatias integrais crocantes com tomate temperado, clássico leve e bonito.",
+  "kind": "salgado",
+  "category": "Entradas",
+  "role": "entrada",
+  "yieldText": "8 unidades",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Pão integral rústico",
+    "qty": 4.0,
+    "unit": "fatia",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Tomate-cereja",
+    "qty": 200.0,
+    "unit": "g",
+    "note": "em cubos",
+    "group": null
+   },
+   {
+    "name": "Alho",
+    "qty": 1.0,
+    "unit": "dente",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 20.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 5.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Folhas de manjericão",
+    "qty": 10.0,
+    "unit": "g",
+    "note": "fresco",
+    "group": null
+   }
+  ],
+  "method": "Toste as fatias de pão no forno a 200 graus por 6 minutos. Esfregue o alho levemente sobre as fatias ainda quentes. Misture o tomate com azeite e sal e distribua sobre o pão. Finalize com manjericão e sirva imediatamente.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 unidades.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "20 min",
+   "cook": "",
+   "steps": [
+    "Toste as fatias de pão no forno a 200 graus por 6 minutos.",
+    "Esfregue o alho levemente sobre as fatias ainda quentes.",
+    "Misture o tomate com azeite e sal e distribua sobre o pão.",
+    "Finalize com manjericão e sirva imediatamente."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-espetinhos-caprese-com-queijo-branco",
+  "menu": "fit",
+  "number": 8,
+  "name": "Espetinhos Caprese com Queijo Branco",
+  "description": "Espetinhos coloridos de tomate, queijo branco e manjericão, servidos em pequenas porções.",
+  "kind": "salgado",
+  "category": "Entradas",
+  "role": "salada",
+  "yieldText": "12 unidades",
+  "basePortions": 12,
+  "ingredients": [
+   {
+    "name": "Tomate-cereja",
+    "qty": 200.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Queijo minas frescal em cubos",
+    "qty": 200.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Folhas de manjericão",
+    "qty": 10.0,
+    "unit": "g",
+    "note": "fresco",
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 15.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 3.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Palitos de madeira",
+    "qty": 12.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Monte cada palito com 1 tomate, 1 folha de manjericão e 1 cubo de queijo. Repita até formar 12 espetinhos. Regue com azeite e polvilhe o sal na hora de servir. Mantenha refrigerado até a ceia.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 12 unidades.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "15 min",
+   "cook": "",
+   "steps": [
+    "Monte cada palito com 1 tomate, 1 folha de manjericão e 1 cubo de queijo.",
+    "Repita até formar 12 espetinhos.",
+    "Regue com azeite e polvilhe o sal na hora de servir.",
+    "Mantenha refrigerado até a ceia."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-ceviche-de-manga-com-cebola-roxa-e-coentro",
+  "menu": "fit",
+  "number": 9,
+  "name": "Ceviche de Manga com Cebola Roxa e Coentro",
+  "description": "Entrada fria, doce e ácida na medida, sem cozimento e muito refrescante.",
+  "kind": "salgado",
+  "category": "Entradas",
+  "role": "entrada",
+  "yieldText": "6 porções",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Manga palmer",
+    "qty": 2.0,
+    "unit": "un",
+    "note": "em cubos, 500 g",
+    "group": null
+   },
+   {
+    "name": "Cebola roxa",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "em fatias finas, 100 g",
+    "group": null
+   },
+   {
+    "name": "Suco de limão",
+    "qty": 40.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Pimenta dedo-de-moça",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "sem sementes picada",
+    "group": null
+   },
+   {
+    "name": "Coentro",
+    "qty": 10.0,
+    "unit": "g",
+    "note": "picado",
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 5.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Deixe a cebola de molho em água gelada por 10 minutos e escorra. Misture manga, cebola, limão, pimenta, coentro e sal. Leve a geladeira por 20 minutos. Sirva frio em tacinhas pequenas.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 porções. Pimentas e temperos fortes aumentam menos que o resto, para não pesar no sabor; prove e ajuste.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "20 min + 20 min de geladeira",
+   "cook": "",
+   "steps": [
+    "Deixe a cebola de molho em água gelada por 10 minutos e escorra.",
+    "Misture manga, cebola, limão, pimenta, coentro e sal.",
+    "Leve a geladeira por 20 minutos.",
+    "Sirva frio em tacinhas pequenas."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-tabua-leve-de-frutas-queijo-branco-e-oleaginosas",
+  "menu": "fit",
+  "number": 10,
+  "name": "Tábua Leve de Frutas, Queijo Branco e Oleaginosas",
+  "description": "Tábua festiva e equilibrada com frutas da época, queijo branco e castanhas.",
+  "kind": "salgado",
+  "category": "Entradas",
+  "role": "entrada",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Queijo minas frescal em cubos",
+    "qty": 200.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Uva verde",
+    "qty": 200.0,
+    "unit": "g",
+    "note": "sem semente",
+    "group": null
+   },
+   {
+    "name": "Morango",
+    "qty": 200.0,
+    "unit": "g",
+    "note": "fresco",
+    "group": null
+   },
+   {
+    "name": "Maçã",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "em fatias",
+    "group": null
+   },
+   {
+    "name": "Castanha-de-caju",
+    "qty": 50.0,
+    "unit": "g",
+    "note": "sem sal",
+    "group": null
+   },
+   {
+    "name": "Nozes",
+    "qty": 50.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Folhas de hortelã",
+    "qty": 10.0,
+    "unit": "g",
+    "note": "para decorar",
+    "group": null
+   }
+  ],
+  "method": "Lave e seque bem todas as frutas. Distribua queijo, frutas e oleaginosas em uma tábua grande, alternando as cores. Decore com folhas de hortelã. Sirva em temperatura ambiente, em pequenas porções.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "15 min",
+   "cook": "",
+   "steps": [
+    "Lave e seque bem todas as frutas.",
+    "Distribua queijo, frutas e oleaginosas em uma tábua grande, alternando as cores.",
+    "Decore com folhas de hortelã.",
+    "Sirva em temperatura ambiente, em pequenas porções."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-bolinhos-assados-de-batata-doce-com-aveia",
+  "menu": "fit",
+  "number": 11,
+  "name": "Bolinhos Assados de Batata-Doce com Aveia",
+  "description": "Bolinhos dourados no forno, sem fritura, ótimos para petiscar antes da ceia.",
+  "kind": "salgado",
+  "category": "Entradas",
+  "role": "entrada",
+  "yieldText": "12 unidades",
+  "basePortions": 12,
+  "ingredients": [
+   {
+    "name": "Batata-doce cozida",
+    "qty": 400.0,
+    "unit": "g",
+    "note": "e amassada",
+    "group": null
+   },
+   {
+    "name": "Aveia em flocos finos",
+    "qty": 80.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Ovo",
+    "qty": 1.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Queijo parmesão ralado",
+    "qty": 50.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 5.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cheiro-verde",
+    "qty": 10.0,
+    "unit": "g",
+    "note": "picado",
+    "group": null
+   },
+   {
+    "name": "Páprica defumada",
+    "qty": 2.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Misture todos os ingredientes até formar uma massa firme. Modele 12 bolinhos com as mãos levemente umedecidas. Asse em forma untada a 200 graus por 25 minutos, virando na metade. Sirva quentes, com patê de ricota.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 12 unidades.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "45 min",
+   "cook": "",
+   "steps": [
+    "Misture todos os ingredientes até formar uma massa firme.",
+    "Modele 12 bolinhos com as mãos levemente umedecidas.",
+    "Asse em forma untada a 200 graus por 25 minutos, virando na metade.",
+    "Sirva quentes, com patê de ricota."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-rolinhos-de-abobrinha-grelhada-com-ricota",
+  "menu": "fit",
+  "number": 12,
+  "name": "Rolinhos de Abobrinha Grelhada com Ricota",
+  "description": "Fatias de abobrinha grelhada recheadas com ricota temperada e tomate seco caseiro.",
+  "kind": "salgado",
+  "category": "Entradas",
+  "role": "entrada",
+  "yieldText": "10 unidades",
+  "basePortions": 10,
+  "ingredients": [
+   {
+    "name": "Abobrinha italiana",
+    "qty": 2.0,
+    "unit": "un",
+    "note": "400 g",
+    "group": null
+   },
+   {
+    "name": "Ricota",
+    "qty": 200.0,
+    "unit": "g",
+    "note": "fresca temperada com sal e ervas",
+    "group": null
+   },
+   {
+    "name": "Tomate-cereja",
+    "qty": 100.0,
+    "unit": "g",
+    "note": "bem picado",
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 10.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 3.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Palitos de madeira",
+    "qty": 10.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Corte a abobrinha em fatias finas no sentido do comprimento e grelhe 1 minuto de cada lado. Misture a ricota com o tomate picado. Coloque 1 colher de chá de recheio em cada fatia e enrole. Prenda com palito, regue com azeite e sirva.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 10 unidades.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "30 min",
+   "cook": "",
+   "steps": [
+    "Corte a abobrinha em fatias finas no sentido do comprimento e grelhe 1 minuto de cada lado.",
+    "Misture a ricota com o tomate picado.",
+    "Coloque 1 colher de chá de recheio em cada fatia e enrole.",
+    "Prenda com palito, regue com azeite e sirva."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-peru-assado-com-ervas-e-laranja",
+  "menu": "fit",
+  "number": 13,
+  "name": "Peru Assado com Ervas e Laranja",
+  "description": "O clássico da ceia em versão mais leve, marinado com laranja e ervas, sem excesso de gordura.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "12 porções",
+  "basePortions": 12,
+  "ingredients": [
+   {
+    "name": "Peru",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "inteiro limpo, aprox. 3,5 kg",
+    "group": null
+   },
+   {
+    "name": "Suco de laranja natural",
+    "qty": 300.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Alho",
+    "qty": 4.0,
+    "unit": "dente",
+    "note": "amassados",
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 30.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 15.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Alecrim",
+    "qty": 10.0,
+    "unit": "g",
+    "note": "fresco",
+    "group": null
+   },
+   {
+    "name": "Tomilho",
+    "qty": 10.0,
+    "unit": "g",
+    "note": "fresco",
+    "group": null
+   },
+   {
+    "name": "Laranja",
+    "qty": 2.0,
+    "unit": "un",
+    "note": "em rodelas para decorar",
+    "group": null
+   }
+  ],
+  "method": "Misture suco de laranja, alho, azeite, sal e ervas e espalhe por todo o peru. Deixe marinar na geladeira por pelo menos 2 horas. Asse coberto com papel-alumínio a 180 graus por 2 horas e 30 minutos. Retire o papel, asse por mais 40 minutos até dourar e sirva com rodelas de laranja.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 12 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "3 h 30 min",
+   "cook": "",
+   "steps": [
+    "Misture suco de laranja, alho, azeite, sal e ervas e espalhe por todo o peru.",
+    "Deixe marinar na geladeira por pelo menos 2 horas.",
+    "Asse coberto com papel-alumínio a 180 graus por 2 horas e 30 minutos.",
+    "Retire o papel, asse por mais 40 minutos até dourar e sirva com rodelas de laranja."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-frango-natalino-assado-com-maca-e-alecrim",
+  "menu": "fit",
+  "number": 14,
+  "name": "Frango Natalino Assado com Maçã e Alecrim",
+  "description": "Frango inteiro assado com maçãs, suculento e perfumado, alternativa econômica ao peru.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Frango",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "inteiro limpo, aprox. 1,8 kg",
+    "group": null
+   },
+   {
+    "name": "Maçã",
+    "qty": 2.0,
+    "unit": "un",
+    "note": "em cubos",
+    "group": null
+   },
+   {
+    "name": "Cebola em pétalas",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "150 g",
+    "group": null
+   },
+   {
+    "name": "Alho",
+    "qty": 3.0,
+    "unit": "dente",
+    "note": "amassados",
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 20.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 12.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Alecrim",
+    "qty": 10.0,
+    "unit": "g",
+    "note": "fresco",
+    "group": null
+   },
+   {
+    "name": "Água",
+    "qty": 100.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Tempere o frango com alho, sal e azeite, por dentro e por fora. Recheie com parte da maçã e da cebola e amarre as coxas. Distribua o restante da maçã e da cebola na assadeira com a água. Asse a 200 graus por 1 hora e 40 minutos, regando na metade do tempo.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "1 h 50 min",
+   "cook": "",
+   "steps": [
+    "Tempere o frango com alho, sal e azeite, por dentro e por fora.",
+    "Recheie com parte da maçã e da cebola e amarre as coxas.",
+    "Distribua o restante da maçã e da cebola na assadeira com a água.",
+    "Asse a 200 graus por 1 hora e 40 minutos, regando na metade do tempo."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-peito-de-peru-grelhado-com-molho-de-iogurte-e-mostarda",
+  "menu": "fit",
+  "number": 15,
+  "name": "Peito de Peru Grelhado com Molho de Iogurte e Mostarda",
+  "description": "Fatias grelhadas de peito de peru com molho frio e leve de iogurte.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "6 porções",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Peito de peru em filés",
+    "qty": 800.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Iogurte natural desnatado",
+    "qty": 170.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Mostarda",
+    "qty": 20.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 15.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Suco de limão",
+    "qty": 10.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 8.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Pimenta-do-reino moída",
+    "qty": 2.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Tempere os filés com sal, pimenta e azeite e deixe descansar por 15 minutos. Grelhe em frigideira bem quente por 4 minutos de cada lado. Misture iogurte, mostarda e limão até formar o molho. Sirva os filés fatiados com o molho por cima.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 porções. Pimentas e temperos fortes aumentam menos que o resto, para não pesar no sabor; prove e ajuste.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "40 min",
+   "cook": "",
+   "steps": [
+    "Tempere os filés com sal, pimenta e azeite e deixe descansar por 15 minutos.",
+    "Grelhe em frigideira bem quente por 4 minutos de cada lado.",
+    "Misture iogurte, mostarda e limão até formar o molho.",
+    "Sirva os filés fatiados com o molho por cima."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-lombo-suino-magro-assado-com-abacaxi",
+  "menu": "fit",
+  "number": 16,
+  "name": "Lombo Suíno Magro Assado com Abacaxi",
+  "description": "Lombo assado com abacaxi, agridoce natural da fruta, sem calda açucarada.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Lombo suíno",
+    "qty": 1.0,
+    "unit": "kg",
+    "note": "limpo",
+    "group": null
+   },
+   {
+    "name": "Abacaxi",
+    "qty": 300.0,
+    "unit": "g",
+    "note": "em rodelas",
+    "group": null
+   },
+   {
+    "name": "Alho",
+    "qty": 3.0,
+    "unit": "dente",
+    "note": "amassados",
+    "group": null
+   },
+   {
+    "name": "Suco de limão",
+    "qty": 20.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 10.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Páprica doce",
+    "qty": 5.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Água",
+    "qty": 100.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Tempere o lombo com alho, limão, sal e páprica e marine por 30 minutos. Sele todos os lados em panela quente, sem óleo extra. Transfira para assadeira, cubra com o abacaxi e adicione a água. Asse a 190 graus por 1 hora e 10 minutos e fatie para servir.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "1 h 40 min",
+   "cook": "",
+   "steps": [
+    "Tempere o lombo com alho, limão, sal e páprica e marine por 30 minutos.",
+    "Sele todos os lados em panela quente, sem óleo extra.",
+    "Transfira para assadeira, cubra com o abacaxi e adicione a água.",
+    "Asse a 190 graus por 1 hora e 10 minutos e fatie para servir."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-file-de-tilapia-assado-com-crosta-de-aveia-e-limao",
+  "menu": "fit",
+  "number": 17,
+  "name": "Filé de Tilápia Assado com Crosta de Aveia e Limão",
+  "description": "Peixe leve assado com crosta crocante de aveia, pronto em poucos minutos.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "6 porções",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Filé de tilápia",
+    "qty": 800.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Aveia em flocos finos",
+    "qty": 60.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Queijo parmesão ralado",
+    "qty": 30.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Suco de limão",
+    "qty": 20.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 10.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 8.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Raspas de limão",
+    "qty": 5.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Tempere os filés com limão e sal por 10 minutos. Misture aveia, parmesão e raspas de limão. Passe a mistura sobre os filés, pressionando levemente. Asse a 200 graus por 20 minutos até dourar e sirva com legumes.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "35 min",
+   "cook": "",
+   "steps": [
+    "Tempere os filés com limão e sal por 10 minutos.",
+    "Misture aveia, parmesão e raspas de limão.",
+    "Passe a mistura sobre os filés, pressionando levemente.",
+    "Asse a 200 graus por 20 minutos até dourar e sirva com legumes."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-salmao-assado-com-ervas-e-legumes",
+  "menu": "fit",
+  "number": 18,
+  "name": "Salmão Assado com Ervas e Legumes",
+  "description": "Salmão assado em uma só assadeira com legumes coloridos, prático e festivo.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "6 porções",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Filé de salmão em postas",
+    "qty": 800.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Batata-doce",
+    "qty": 300.0,
+    "unit": "g",
+    "note": "em cubos",
+    "group": null
+   },
+   {
+    "name": "Abobrinha",
+    "qty": 200.0,
+    "unit": "g",
+    "note": "em rodelas",
+    "group": null
+   },
+   {
+    "name": "Tomate-cereja",
+    "qty": 200.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 20.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 10.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Ervas finas secas",
+    "qty": 10.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Distribua os legumes em uma assadeira, tempere com metade do azeite e do sal. Asse os legumes a 200 graus por 15 minutos. Coloque o salmão sobre os legumes, tempere com ervas, sal e azeite restante. Asse por mais 15 minutos e sirva na própria assadeira.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "40 min",
+   "cook": "",
+   "steps": [
+    "Distribua os legumes em uma assadeira, tempere com metade do azeite e do sal.",
+    "Asse os legumes a 200 graus por 15 minutos.",
+    "Coloque o salmão sobre os legumes, tempere com ervas, sal e azeite restante.",
+    "Asse por mais 15 minutos e sirva na própria assadeira."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-bacalhau-assado-com-legumes-ao-forno",
+  "menu": "fit",
+  "number": 19,
+  "name": "Bacalhau Assado com Legumes ao Forno",
+  "description": "Bacalhau dessalgado assado com batata, pimentão e cebola, em versão com pouco azeite.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Bacalhau dessalgado em postas",
+    "qty": 800.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Batata em rodelas cozida",
+    "qty": 500.0,
+    "unit": "g",
+    "note": "al dente",
+    "group": null
+   },
+   {
+    "name": "Pimentão vermelho",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "em tiras",
+    "group": null
+   },
+   {
+    "name": "Pimentão amarelo",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "em tiras",
+    "group": null
+   },
+   {
+    "name": "Cebola em pétalas",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "150 g",
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 40.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Azeitona preta",
+    "qty": 100.0,
+    "unit": "g",
+    "note": "sem caroço",
+    "group": null
+   },
+   {
+    "name": "Cheiro-verde",
+    "qty": 10.0,
+    "unit": "g",
+    "note": "picado",
+    "group": null
+   }
+  ],
+  "method": "Monte camadas de batata, bacalhau, pimentões e cebola em um refratário. Regue com o azeite e distribua as azeitonas. Cubra com papel-alumínio e asse a 190 graus por 35 minutos. Retire o papel, asse por 10 minutos, finalize com cheiro-verde e sirva.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "1 h 10 min",
+   "cook": "",
+   "steps": [
+    "Monte camadas de batata, bacalhau, pimentões e cebola em um refratário.",
+    "Regue com o azeite e distribua as azeitonas.",
+    "Cubra com papel-alumínio e asse a 190 graus por 35 minutos.",
+    "Retire o papel, asse por 10 minutos, finalize com cheiro-verde e sirva."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-chester-assado-com-legumes-coloridos",
+  "menu": "fit",
+  "number": 20,
+  "name": "Chester Assado com Legumes Coloridos",
+  "description": "Ave natalina assada sobre cama de legumes, que assam no próprio caldo.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "10 porções",
+  "basePortions": 10,
+  "ingredients": [
+   {
+    "name": "Chester",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "limpo, aprox. 2,5 kg",
+    "group": null
+   },
+   {
+    "name": "Cenoura",
+    "qty": 400.0,
+    "unit": "g",
+    "note": "em pedaços",
+    "group": null
+   },
+   {
+    "name": "Batata",
+    "qty": 400.0,
+    "unit": "g",
+    "note": "em cubos grandes",
+    "group": null
+   },
+   {
+    "name": "Cebola em pétalas",
+    "qty": 200.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Alho",
+    "qty": 3.0,
+    "unit": "dente",
+    "note": "amassados",
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 25.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 12.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Alecrim",
+    "qty": 10.0,
+    "unit": "g",
+    "note": "fresco",
+    "group": null
+   }
+  ],
+  "method": "Tempere o chester com alho, sal e azeite e deixe descansar por 30 minutos. Distribua os legumes no fundo de uma assadeira grande. Coloque o chester sobre os legumes, cubra com papel-alumínio. Asse a 180 graus por 2 horas, retire o papel e doure por 30 minutos.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 10 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "2 h 40 min",
+   "cook": "",
+   "steps": [
+    "Tempere o chester com alho, sal e azeite e deixe descansar por 30 minutos.",
+    "Distribua os legumes no fundo de uma assadeira grande.",
+    "Coloque o chester sobre os legumes, cubra com papel-alumínio.",
+    "Asse a 180 graus por 2 horas, retire o papel e doure por 30 minutos."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-escondidinho-leve-de-batata-doce-com-frango",
+  "menu": "fit",
+  "number": 21,
+  "name": "Escondidinho Leve de Batata-Doce com Frango",
+  "description": "Purê de batata-doce sobre frango desfiado temperado, gratinado com pouco queijo.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Batata-doce cozida",
+    "qty": 800.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Peito de frango cozido",
+    "qty": 600.0,
+    "unit": "g",
+    "note": "e desfiado",
+    "group": null
+   },
+   {
+    "name": "Cebola",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "picada, 150 g",
+    "group": null
+   },
+   {
+    "name": "Tomate",
+    "qty": 2.0,
+    "unit": "un",
+    "note": "picado",
+    "group": null
+   },
+   {
+    "name": "Leite desnatado",
+    "qty": 100.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Queijo muçarela ralado",
+    "qty": 80.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 10.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 8.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cheiro-verde",
+    "qty": 10.0,
+    "unit": "g",
+    "note": "picado",
+    "group": null
+   }
+  ],
+  "method": "Refogue cebola, tomate e frango no azeite, tempere com sal e cheiro-verde. Amasse a batata-doce com o leite e uma pitada de sal até formar um purê. Monte o frango em um refratário e cubra com o purê. Polvilhe o queijo e gratine a 200 graus por 20 minutos.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "1 h",
+   "cook": "",
+   "steps": [
+    "Refogue cebola, tomate e frango no azeite, tempere com sal e cheiro-verde.",
+    "Amasse a batata-doce com o leite e uma pitada de sal até formar um purê.",
+    "Monte o frango em um refratário e cubra com o purê.",
+    "Polvilhe o queijo e gratine a 200 graus por 20 minutos."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-arroz-integral-natalino-com-castanhas-e-cenoura",
+  "menu": "fit",
+  "number": 22,
+  "name": "Arroz Integral Natalino com Castanhas e Cenoura",
+  "description": "Arroz integral festivo com cenoura, uva-passa e castanhas, acompanhamento clássico da ceia.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "acompanhamento",
+  "yieldText": "10 porções",
+  "basePortions": 10,
+  "ingredients": [
+   {
+    "name": "Arroz integral",
+    "qty": 300.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Água",
+    "qty": 900.0,
+    "unit": "ml",
+    "note": "quente",
+    "group": null
+   },
+   {
+    "name": "Cenoura",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "ralada, 150 g",
+    "group": null
+   },
+   {
+    "name": "Uva-passa",
+    "qty": 50.0,
+    "unit": "g",
+    "note": "sem semente",
+    "group": null
+   },
+   {
+    "name": "Castanha-do-pará",
+    "qty": 50.0,
+    "unit": "g",
+    "note": "picada",
+    "group": null
+   },
+   {
+    "name": "Cebola",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "pequena picada",
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 10.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 8.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Salsinha",
+    "qty": 10.0,
+    "unit": "g",
+    "note": "picada",
+    "group": null
+   }
+  ],
+  "method": "Refogue a cebola no azeite, junte o arroz e refogue por 2 minutos. Adicione a água e o sal e cozinhe em fogo baixo por 40 minutos. Misture cenoura, uva-passa e castanhas ao arroz pronto. Finalize com salsinha e sirva quente.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 10 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "50 min",
+   "cook": "",
+   "steps": [
+    "Refogue a cebola no azeite, junte o arroz e refogue por 2 minutos.",
+    "Adicione a água e o sal e cozinhe em fogo baixo por 40 minutos.",
+    "Misture cenoura, uva-passa e castanhas ao arroz pronto.",
+    "Finalize com salsinha e sirva quente."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-farofa-leve-de-aveia-com-cenoura-e-cebola",
+  "menu": "fit",
+  "number": 23,
+  "name": "Farofa Leve de Aveia com Cenoura e Cebola",
+  "description": "Farofa úmida e leve feita com aveia, no lugar da farinha refinada, sem manteiga em excesso.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "acompanhamento",
+  "yieldText": "10 porções",
+  "basePortions": 10,
+  "ingredients": [
+   {
+    "name": "Aveia em flocos grossos",
+    "qty": 200.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cebola",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "picada, 150 g",
+    "group": null
+   },
+   {
+    "name": "Cenoura",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "ralada, 150 g",
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 20.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Ovo",
+    "qty": 2.0,
+    "unit": "un",
+    "note": "cozido picado",
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 8.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cheiro-verde",
+    "qty": 10.0,
+    "unit": "g",
+    "note": "picado",
+    "group": null
+   }
+  ],
+  "method": "Refogue a cebola no azeite até murchar. Junte a cenoura e refogue por 3 minutos. Adicione a aveia e mexa em fogo baixo por 5 minutos até tostar levemente. Misture o ovo picado, o sal e o cheiro-verde e sirva.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 10 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "25 min",
+   "cook": "",
+   "steps": [
+    "Refogue a cebola no azeite até murchar.",
+    "Junte a cenoura e refogue por 3 minutos.",
+    "Adicione a aveia e mexa em fogo baixo por 5 minutos até tostar levemente.",
+    "Misture o ovo picado, o sal e o cheiro-verde e sirva."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-lentilha-natalina-com-legumes",
+  "menu": "fit",
+  "number": 24,
+  "name": "Lentilha Natalina com Legumes",
+  "description": "Lentilha temperada com legumes, tradicional na virada e perfeita para a ceia.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "acompanhamento",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Lentilha seca",
+    "qty": 300.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cenoura",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "em cubos, 150 g",
+    "group": null
+   },
+   {
+    "name": "Cebola",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "picada, 150 g",
+    "group": null
+   },
+   {
+    "name": "Alho",
+    "qty": 2.0,
+    "unit": "dente",
+    "note": "picados",
+    "group": null
+   },
+   {
+    "name": "Louro",
+    "qty": 1.0,
+    "unit": "folha",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 10.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 8.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Água",
+    "qty": 900.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Deixe a lentilha de molho por 30 minutos e escorra. Refogue cebola e alho no azeite, junte lentilha, cenoura e louro. Cubra com a água e cozinhe por 30 minutos até ficar macia. Ajuste o sal, retire o louro e sirva quente.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "45 min",
+   "cook": "",
+   "steps": [
+    "Deixe a lentilha de molho por 30 minutos e escorra.",
+    "Refogue cebola e alho no azeite, junte lentilha, cenoura e louro.",
+    "Cubra com a água e cozinhe por 30 minutos até ficar macia.",
+    "Ajuste o sal, retire o louro e sirva quente."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-quinoa-natalina-com-legumes-e-castanhas",
+  "menu": "fit",
+  "number": 25,
+  "name": "Quinoa Natalina com Legumes e Castanhas",
+  "description": "Quinoa soltinha com legumes coloridos e castanhas, prato completo e festivo.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "acompanhamento",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Quinoa em grãos",
+    "qty": 250.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Água",
+    "qty": 500.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cenoura",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "em cubos pequenos",
+    "group": null
+   },
+   {
+    "name": "Vagem",
+    "qty": 100.0,
+    "unit": "g",
+    "note": "picada",
+    "group": null
+   },
+   {
+    "name": "Milho verde cozido",
+    "qty": 100.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Castanha-de-caju",
+    "qty": 50.0,
+    "unit": "g",
+    "note": "picada",
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 15.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 8.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Cozinhe a quinoa na água com sal por 15 minutos e reserve. Cozinhe cenoura e vagem no vapor por 8 minutos. Misture quinoa, legumes, milho e castanhas. Regue com azeite, ajuste o sal e sirva morna.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "35 min",
+   "cook": "",
+   "steps": [
+    "Cozinhe a quinoa na água com sal por 15 minutos e reserve.",
+    "Cozinhe cenoura e vagem no vapor por 8 minutos.",
+    "Misture quinoa, legumes, milho e castanhas.",
+    "Regue com azeite, ajuste o sal e sirva morna."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-torta-integral-de-frango-com-legumes",
+  "menu": "fit",
+  "number": 26,
+  "name": "Torta Integral de Frango com Legumes",
+  "description": "Torta de liquidificador com farinha integral e recheio de frango com legumes.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "10 porções",
+  "basePortions": 10,
+  "ingredients": [
+   {
+    "name": "Farinha de trigo integral",
+    "qty": 200.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Leite desnatado",
+    "qty": 300.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Ovo",
+    "qty": 2.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 60.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Fermento em pó",
+    "qty": 10.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Frango cozido",
+    "qty": 400.0,
+    "unit": "g",
+    "note": "desfiado temperado",
+    "group": null
+   },
+   {
+    "name": "Legumes cozidos picados",
+    "qty": 150.0,
+    "unit": "g",
+    "note": "cenoura, ervilha e milho",
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 5.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Bata no liquidificador leite, ovos, azeite, farinha e sal. Misture o fermento por último, sem bater. Despeje metade da massa em forma untada, distribua frango e legumes e cubra com o restante. Asse a 180 graus por 40 minutos até dourar.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 10 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "1 h 5 min",
+   "cook": "",
+   "steps": [
+    "Bata no liquidificador leite, ovos, azeite, farinha e sal.",
+    "Misture o fermento por último, sem bater.",
+    "Despeje metade da massa em forma untada, distribua frango e legumes e cubra com o restante.",
+    "Asse a 180 graus por 40 minutos até dourar."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-lasanha-leve-de-abobrinha-com-frango",
+  "menu": "fit",
+  "number": 27,
+  "name": "Lasanha Leve de Abobrinha com Frango",
+  "description": "Camadas de abobrinha no lugar da massa, com frango e molho de tomate caseiro.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Abobrinha italiana",
+    "qty": 3.0,
+    "unit": "un",
+    "note": "em fatias finas, 600 g",
+    "group": null
+   },
+   {
+    "name": "Frango cozido",
+    "qty": 500.0,
+    "unit": "g",
+    "note": "desfiado",
+    "group": null
+   },
+   {
+    "name": "Molho de tomate caseiro",
+    "qty": 400.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Queijo minas frescal fatiado",
+    "qty": 200.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Queijo parmesão ralado",
+    "qty": 50.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 8.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Orégano seco",
+    "qty": 5.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Grelhe rapidamente as fatias de abobrinha para retirar o excesso de água. Monte camadas de abobrinha, frango, molho e queijo minas em um refratário. Finalize com molho e parmesão e polvilhe orégano. Asse a 200 graus por 30 minutos e deixe descansar por 10 minutos antes de servir.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "1 h",
+   "cook": "",
+   "steps": [
+    "Grelhe rapidamente as fatias de abobrinha para retirar o excesso de água.",
+    "Monte camadas de abobrinha, frango, molho e queijo minas em um refratário.",
+    "Finalize com molho e parmesão e polvilhe orégano.",
+    "Asse a 200 graus por 30 minutos e deixe descansar por 10 minutos antes de servir."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-grao-de-bico-assado-com-legumes-e-especiarias",
+  "menu": "fit",
+  "number": 28,
+  "name": "Grão-de-Bico Assado com Legumes e Especiarias",
+  "description": "Prato vegetariano completo, assado em uma só forma, com especiarias natalinas.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "6 porções",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Grão-de-bico cozido",
+    "qty": 400.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Abóbora cabotiá",
+    "qty": 300.0,
+    "unit": "g",
+    "note": "em cubos",
+    "group": null
+   },
+   {
+    "name": "Cebola roxa em pétalas",
+    "qty": 1.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Tomate-cereja",
+    "qty": 200.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 20.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Páprica doce",
+    "qty": 5.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cominho em pó",
+    "qty": 3.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 8.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Distribua todos os legumes e o grão-de-bico em uma assadeira grande. Tempere com azeite, páprica, cominho e sal e misture bem. Asse a 200 graus por 35 minutos, mexendo na metade. Sirva quente, acompanhado de arroz integral ou quinoa.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 porções. Pimentas e temperos fortes aumentam menos que o resto, para não pesar no sabor; prove e ajuste.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "50 min",
+   "cook": "",
+   "steps": [
+    "Distribua todos os legumes e o grão-de-bico em uma assadeira grande.",
+    "Tempere com azeite, páprica, cominho e sal e misture bem.",
+    "Asse a 200 graus por 35 minutos, mexendo na metade.",
+    "Sirva quente, acompanhado de arroz integral ou quinoa."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-tofu-grelhado-com-legumes-e-molho-de-laranja",
+  "menu": "fit",
+  "number": 29,
+  "name": "Tofu Grelhado com Legumes e Molho de Laranja",
+  "description": "Tofu dourado na frigideira com legumes salteados e molho agridoce natural de laranja.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "4 porções",
+  "basePortions": 4,
+  "ingredients": [
+   {
+    "name": "Tofu firme",
+    "qty": 400.0,
+    "unit": "g",
+    "note": "em fatias",
+    "group": null
+   },
+   {
+    "name": "Brócolis",
+    "qty": 200.0,
+    "unit": "g",
+    "note": "em floretes",
+    "group": null
+   },
+   {
+    "name": "Cenoura",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "em tiras, 150 g",
+    "group": null
+   },
+   {
+    "name": "Suco de laranja natural",
+    "qty": 150.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Molho de soja com teor reduzido de sódio",
+    "qty": 20.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 10.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Gengibre",
+    "qty": 5.0,
+    "unit": "g",
+    "note": "ralado",
+    "group": null
+   }
+  ],
+  "method": "Marine o tofu no molho de soja com gengibre por 15 minutos. Grelhe as fatias no azeite por 3 minutos de cada lado e reserve. Salteie brócolis e cenoura na mesma frigideira por 5 minutos. Adicione o suco de laranja, deixe reduzir por 3 minutos e sirva sobre o tofu e os legumes.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 4 porções. Pimentas e temperos fortes aumentam menos que o resto, para não pesar no sabor; prove e ajuste.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "40 min",
+   "cook": "",
+   "steps": [
+    "Marine o tofu no molho de soja com gengibre por 15 minutos.",
+    "Grelhe as fatias no azeite por 3 minutos de cada lado e reserve.",
+    "Salteie brócolis e cenoura na mesma frigideira por 5 minutos.",
+    "Adicione o suco de laranja, deixe reduzir por 3 minutos e sirva sobre o tofu e os legumes."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-pernil-magro-desfiado-com-vinagrete-de-maca-verde",
+  "menu": "fit",
+  "number": 30,
+  "name": "Pernil Magro Desfiado com Vinagrete de Maçã Verde",
+  "description": "Pernil cozido e desfiado, servido com vinagrete crocante de maçã, versão leve do clássico.",
+  "kind": "salgado",
+  "category": "Pratos principais",
+  "role": "principal",
+  "yieldText": "10 porções",
+  "basePortions": 10,
+  "ingredients": [
+   {
+    "name": "Pernil suíno sem gordura aparente",
+    "qty": 1.0,
+    "unit": "kg",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cebola",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "150 g",
+    "group": null
+   },
+   {
+    "name": "Alho",
+    "qty": 3.0,
+    "unit": "dente",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Maçã verde",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "em cubos pequenos",
+    "group": null
+   },
+   {
+    "name": "Tomate",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "picado",
+    "group": null
+   },
+   {
+    "name": "Vinagre de maçã",
+    "qty": 30.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Azeite de oliva",
+    "qty": 20.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Sal",
+    "qty": 12.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cheiro-verde",
+    "qty": 10.0,
+    "unit": "g",
+    "note": "picado",
+    "group": null
+   }
+  ],
+  "method": "Cozinhe o pernil na pressão com cebola, alho, sal e água por 50 minutos. Desfie a carne ainda quente, descartando gorduras visíveis. Misture maçã, tomate, vinagre, azeite e cheiro-verde para o vinagrete. Sirva o pernil desfiado coberto com o vinagrete.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 10 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "2 h",
+   "cook": "",
+   "steps": [
+    "Cozinhe o pernil na pressão com cebola, alho, sal e água por 50 minutos.",
+    "Desfie a carne ainda quente, descartando gorduras visíveis.",
+    "Misture maçã, tomate, vinagre, azeite e cheiro-verde para o vinagrete.",
+    "Sirva o pernil desfiado coberto com o vinagrete."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-salada-de-frutas-natalina-com-hortela-e-limao",
+  "menu": "fit",
+  "number": 31,
+  "name": "Salada de Frutas Natalina com Hortelã e Limão",
+  "description": "Frutas da época picadas com calda natural de limão e hortelã, sem açúcar adicionado.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "10 porções",
+  "basePortions": 10,
+  "ingredients": [
+   {
+    "name": "Abacaxi",
+    "qty": 300.0,
+    "unit": "g",
+    "note": "em cubos",
+    "group": null
+   },
+   {
+    "name": "Manga",
+    "qty": 200.0,
+    "unit": "g",
+    "note": "em cubos",
+    "group": null
+   },
+   {
+    "name": "Morango",
+    "qty": 200.0,
+    "unit": "g",
+    "note": "em pedaços",
+    "group": null
+   },
+   {
+    "name": "Uva verde",
+    "qty": 200.0,
+    "unit": "g",
+    "note": "sem semente cortada ao meio",
+    "group": null
+   },
+   {
+    "name": "Kiwi",
+    "qty": 2.0,
+    "unit": "un",
+    "note": "em cubos",
+    "group": null
+   },
+   {
+    "name": "Suco de limão",
+    "qty": 30.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Folhas de hortelã",
+    "qty": 10.0,
+    "unit": "g",
+    "note": "picadas",
+    "group": null
+   }
+  ],
+  "method": "Pique todas as frutas em tamanhos parecidos. Misture em uma tigela grande com o suco de limão. Adicione a hortelã e misture delicadamente. Leve a geladeira por 30 minutos e sirva em taças.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 10 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "25 min",
+   "cook": "",
+   "steps": [
+    "Pique todas as frutas em tamanhos parecidos.",
+    "Misture em uma tigela grande com o suco de limão.",
+    "Adicione a hortelã e misture delicadamente.",
+    "Leve a geladeira por 30 minutos e sirva em taças."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-mousse-leve-de-maracuja-com-iogurte-natural",
+  "menu": "fit",
+  "number": 32,
+  "name": "Mousse Leve de Maracujá com Iogurte Natural",
+  "description": "Mousse cremosa de maracujá com iogurte, adoçada apenas pela fruta e pouca quantidade de mel opcional.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Iogurte natural desnatado",
+    "qty": 340.0,
+    "unit": "g",
+    "note": "2 potes",
+    "group": null
+   },
+   {
+    "name": "Suco natural de maracujá concentrado sem açúcar",
+    "qty": 200.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Gelatina incolor sem sabor",
+    "qty": 12.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Água",
+    "qty": 50.0,
+    "unit": "ml",
+    "note": "para hidratar a gelatina",
+    "group": null
+   },
+   {
+    "name": "Polpa de maracujá com sementes",
+    "qty": 100.0,
+    "unit": "g",
+    "note": "para decorar",
+    "group": null
+   }
+  ],
+  "method": "Hidrate a gelatina na água e dissolva conforme a embalagem. Bata iogurte e suco de maracujá até ficar homogêneo. Misture a gelatina dissolvida ainda morna. Distribua em taças, gele por 2 horas e decore com a polpa.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "20 min + 2 h de geladeira",
+   "cook": "",
+   "steps": [
+    "Hidrate a gelatina na água e dissolva conforme a embalagem.",
+    "Bata iogurte e suco de maracujá até ficar homogêneo.",
+    "Misture a gelatina dissolvida ainda morna.",
+    "Distribua em taças, gele por 2 horas e decore com a polpa."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-mousse-de-cacau-com-banana-e-abacate",
+  "menu": "fit",
+  "number": 33,
+  "name": "Mousse de Cacau com Banana e Abacate",
+  "description": "Mousse intensa de cacau, cremosa pela banana e pelo abacate, sem açúcar adicionado.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "6 porções",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Banana nanica",
+    "qty": 2.0,
+    "unit": "un",
+    "note": "madura, 240 g",
+    "group": null
+   },
+   {
+    "name": "Abacate",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "maduro, 200 g de polpa",
+    "group": null
+   },
+   {
+    "name": "Cacau em pó 100% sem açúcar",
+    "qty": 30.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Leite desnatado",
+    "qty": 50.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Extrato de baunilha",
+    "qty": 5.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Bata todos os ingredientes no liquidificador até ficar bem cremoso. Prove e ajuste a textura com um pouco mais de leite, se necessário. Distribua em taças pequenas. Gele por 1 hora e sirva com raspas de cacau ou morango.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "15 min + 1 h de geladeira",
+   "cook": "",
+   "steps": [
+    "Bata todos os ingredientes no liquidificador até ficar bem cremoso.",
+    "Prove e ajuste a textura com um pouco mais de leite, se necessário.",
+    "Distribua em taças pequenas.",
+    "Gele por 1 hora e sirva com raspas de cacau ou morango."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-pave-leve-de-morango-com-iogurte-e-aveia",
+  "menu": "fit",
+  "number": 34,
+  "name": "Pavê Leve de Morango com Iogurte e Aveia",
+  "description": "Camadas de iogurte, morango e aveia, versão leve do pavê tradicional de Natal.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Morango",
+    "qty": 400.0,
+    "unit": "g",
+    "note": "picado",
+    "group": null
+   },
+   {
+    "name": "Iogurte grego natural sem açúcar",
+    "qty": 340.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Aveia em flocos",
+    "qty": 100.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Leite desnatado",
+    "qty": 100.0,
+    "unit": "ml",
+    "note": "para umedecer",
+    "group": null
+   },
+   {
+    "name": "Castanha-de-caju",
+    "qty": 20.0,
+    "unit": "g",
+    "note": "picada para decorar",
+    "group": null
+   }
+  ],
+  "method": "Umedeça a aveia no leite por 10 minutos. Monte camadas de aveia umedecida, iogurte e morango em um refratário. Repita as camadas até terminar, finalizando com morango. Gele por 2 horas, decore com castanhas e sirva.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "30 min + 2 h de geladeira",
+   "cook": "",
+   "steps": [
+    "Umedeça a aveia no leite por 10 minutos.",
+    "Monte camadas de aveia umedecida, iogurte e morango em um refratário.",
+    "Repita as camadas até terminar, finalizando com morango.",
+    "Gele por 2 horas, decore com castanhas e sirva."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-manjar-leve-de-coco-com-calda-de-ameixa",
+  "menu": "fit",
+  "number": 35,
+  "name": "Manjar Leve de Coco com Calda de Ameixa",
+  "description": "Manjar de coco em versão com menos açúcar, com calda natural de ameixa seca.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "10 porções",
+  "basePortions": 10,
+  "ingredients": [
+   {
+    "name": "Leite desnatado",
+    "qty": 500.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Leite de coco",
+    "qty": 200.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Amido de milho",
+    "qty": 50.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Coco",
+    "qty": 50.0,
+    "unit": "g",
+    "note": "ralado sem açúcar",
+    "group": null
+   },
+   {
+    "name": "Açúcar demerara",
+    "qty": 30.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Ameixa seca",
+    "qty": 150.0,
+    "unit": "g",
+    "note": "sem caroço",
+    "group": null
+   },
+   {
+    "name": "Água",
+    "qty": 200.0,
+    "unit": "ml",
+    "note": "para a calda",
+    "group": null
+   }
+  ],
+  "method": "Dissolva o amido no leite, junte leite de coco, coco e açúcar e cozinhe mexendo até engrossar. Despeje em forma levemente umedecida e gele por 3 horas. Ferva a ameixa na água por 10 minutos até formar uma calda leve. Desenforme o manjar e sirva com a calda fria.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 10 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "30 min + 3 h de geladeira",
+   "cook": "",
+   "steps": [
+    "Dissolva o amido no leite, junte leite de coco, coco e açúcar e cozinhe mexendo até engrossar.",
+    "Despeje em forma levemente umedecida e gele por 3 horas.",
+    "Ferva a ameixa na água por 10 minutos até formar uma calda leve.",
+    "Desenforme o manjar e sirva com a calda fria."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-rabanada-assada-integral-com-canela",
+  "menu": "fit",
+  "number": 36,
+  "name": "Rabanada Assada Integral com Canela",
+  "description": "Rabanada de forno com pão integral e leite desnatado, sem fritura e com pouco açúcar.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "10 unidades",
+  "basePortions": 10,
+  "ingredients": [
+   {
+    "name": "Pão integral amanhecido",
+    "qty": 10.0,
+    "unit": "fatia",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Leite desnatado",
+    "qty": 300.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Ovo",
+    "qty": 2.0,
+    "unit": "un",
+    "note": "batido",
+    "group": null
+   },
+   {
+    "name": "Açúcar demerara",
+    "qty": 20.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Canela em pó",
+    "qty": 5.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Extrato de baunilha",
+    "qty": 5.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Misture leite, baunilha e metade do açúcar. Passe cada fatia na mistura de leite e depois no ovo batido. Disponha em forma untada e asse a 200 graus por 25 minutos, virando na metade. Polvilhe açúcar restante misturado com canela e sirva morna.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 10 unidades.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "40 min",
+   "cook": "",
+   "steps": [
+    "Misture leite, baunilha e metade do açúcar.",
+    "Passe cada fatia na mistura de leite e depois no ovo batido.",
+    "Disponha em forma untada e asse a 200 graus por 25 minutos, virando na metade.",
+    "Polvilhe açúcar restante misturado com canela e sirva morna."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-pudim-de-chia-com-leite-de-coco-e-manga",
+  "menu": "fit",
+  "number": 37,
+  "name": "Pudim de Chia com Leite de Coco e Manga",
+  "description": "Pudim de chia cremoso com manga fresca, servido em taças individuais.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "6 porções",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Sementes de chia",
+    "qty": 60.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Leite de coco",
+    "qty": 200.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Leite desnatado",
+    "qty": 200.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Manga palmer",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "madura em cubos, 300 g",
+    "group": null
+   },
+   {
+    "name": "Extrato de baunilha",
+    "qty": 5.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Misture chia, leite de coco, leite e baunilha em uma tigela. Deixe descansar 10 minutos e misture novamente para não empelotar. Gele por pelo menos 4 horas. Sirva em taças com a manga picada por cima.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "10 min + 4 h de geladeira",
+   "cook": "",
+   "steps": [
+    "Misture chia, leite de coco, leite e baunilha em uma tigela.",
+    "Deixe descansar 10 minutos e misture novamente para não empelotar.",
+    "Gele por pelo menos 4 horas.",
+    "Sirva em taças com a manga picada por cima."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-gelatina-natural-de-uva-com-frutas-picadas",
+  "menu": "fit",
+  "number": 38,
+  "name": "Gelatina Natural de Uva com Frutas Picadas",
+  "description": "Gelatina feita com suco integral de uva e frutas frescas, sem corantes e sem açúcar adicionado.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Suco de uva integral sem açúcar",
+    "qty": 500.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Gelatina incolor sem sabor",
+    "qty": 12.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Água",
+    "qty": 50.0,
+    "unit": "ml",
+    "note": "para hidratar a gelatina",
+    "group": null
+   },
+   {
+    "name": "Morango",
+    "qty": 100.0,
+    "unit": "g",
+    "note": "picado",
+    "group": null
+   },
+   {
+    "name": "Uva verde",
+    "qty": 100.0,
+    "unit": "g",
+    "note": "cortada ao meio",
+    "group": null
+   }
+  ],
+  "method": "Hidrate e dissolva a gelatina conforme a embalagem. Misture ao suco de uva ainda morno. Distribua as frutas em taças e complete com o suco. Gele por 3 horas até firmar e sirva.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "20 min + 3 h de geladeira",
+   "cook": "",
+   "steps": [
+    "Hidrate e dissolva a gelatina conforme a embalagem.",
+    "Misture ao suco de uva ainda morno.",
+    "Distribua as frutas em taças e complete com o suco.",
+    "Gele por 3 horas até firmar e sirva."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-sorbet-de-manga-com-hortela",
+  "menu": "fit",
+  "number": 39,
+  "name": "Sorbet de Manga com Hortelã",
+  "description": "Sorbet caseiro só de fruta, batido e congelado, sem açúcar e sem lactose.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "6 porções",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Manga",
+    "qty": 600.0,
+    "unit": "g",
+    "note": "madura congelada em cubos",
+    "group": null
+   },
+   {
+    "name": "Suco de limão",
+    "qty": 20.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Folhas de hortelã",
+    "qty": 10.0,
+    "unit": "g",
+    "note": "fresca",
+    "group": null
+   }
+  ],
+  "method": "Bata a manga congelada com limão e hortelã no processador. Pare para raspar as laterais e bata até ficar cremoso. Leve ao freezer por 30 minutos para firmar, se necessário. Sirva em bolas, decorado com hortelã.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "15 min + 3 h de freezer",
+   "cook": "",
+   "steps": [
+    "Bata a manga congelada com limão e hortelã no processador.",
+    "Pare para raspar as laterais e bata até ficar cremoso.",
+    "Leve ao freezer por 30 minutos para firmar, se necessário.",
+    "Sirva em bolas, decorado com hortelã."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-sorbet-de-morango-com-banana",
+  "menu": "fit",
+  "number": 40,
+  "name": "Sorbet de Morango com Banana",
+  "description": "Sorbet rosa e cremoso de morango e banana congelados, pronto sem sorveteira.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "6 porções",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Morango",
+    "qty": 400.0,
+    "unit": "g",
+    "note": "congelado",
+    "group": null
+   },
+   {
+    "name": "Banana nanica",
+    "qty": 2.0,
+    "unit": "un",
+    "note": "congelada em rodelas, 240 g",
+    "group": null
+   },
+   {
+    "name": "Leite desnatado",
+    "qty": 50.0,
+    "unit": "ml",
+    "note": "ou água",
+    "group": null
+   }
+  ],
+  "method": "Bata morango e banana congelados com o leite no processador. Raspe as laterais e bata até obter textura de sorvete cremoso. Sirva imediatamente ou congele por 1 hora para firmar mais. Decore com morangos frescos.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "15 min + 2 h de freezer",
+   "cook": "",
+   "steps": [
+    "Bata morango e banana congelados com o leite no processador.",
+    "Raspe as laterais e bata até obter textura de sorvete cremoso.",
+    "Sirva imediatamente ou congele por 1 hora para firmar mais.",
+    "Decore com morangos frescos."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-bolo-integral-de-maca-canela-e-aveia",
+  "menu": "fit",
+  "number": 41,
+  "name": "Bolo Integral de Maçã, Canela e Aveia",
+  "description": "Bolo úmido de maçã com aveia e canela, cheiro de Natal em versão integral.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "12 fatias",
+  "basePortions": 12,
+  "ingredients": [
+   {
+    "name": "Farinha de trigo integral",
+    "qty": 200.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Aveia em flocos finos",
+    "qty": 100.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Maçã",
+    "qty": 2.0,
+    "unit": "un",
+    "note": "ralada com casca, 300 g",
+    "group": null
+   },
+   {
+    "name": "Ovo",
+    "qty": 3.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Açúcar mascavo",
+    "qty": 80.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Óleo vegetal",
+    "qty": 80.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Fermento em pó",
+    "qty": 10.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Canela em pó",
+    "qty": 5.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Misture ovos, açúcar e óleo até ficar homogêneo. Junte maçã ralada, farinha, aveia e canela e misture bem. Adicione o fermento por último. Asse em forma untada a 180 graus por 35 minutos.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 12 fatias.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "55 min",
+   "cook": "",
+   "steps": [
+    "Misture ovos, açúcar e óleo até ficar homogêneo.",
+    "Junte maçã ralada, farinha, aveia e canela e misture bem.",
+    "Adicione o fermento por último.",
+    "Asse em forma untada a 180 graus por 35 minutos."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-bolo-de-cenoura-integral-com-cobertura-de-cacau",
+  "menu": "fit",
+  "number": 42,
+  "name": "Bolo de Cenoura Integral com Cobertura de Cacau",
+  "description": "Clássico bolo de cenoura em versão integral, com cobertura simples de cacau.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "12 fatias",
+  "basePortions": 12,
+  "ingredients": [
+   {
+    "name": "Cenoura",
+    "qty": 300.0,
+    "unit": "g",
+    "note": "em pedaços",
+    "group": null
+   },
+   {
+    "name": "Ovo",
+    "qty": 3.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Óleo vegetal",
+    "qty": 80.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Açúcar mascavo",
+    "qty": 100.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Farinha de trigo integral",
+    "qty": 220.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Fermento em pó",
+    "qty": 10.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cacau em pó 100%",
+    "qty": 30.0,
+    "unit": "g",
+    "note": "para a cobertura",
+    "group": null
+   },
+   {
+    "name": "Leite desnatado",
+    "qty": 100.0,
+    "unit": "ml",
+    "note": "para a cobertura",
+    "group": null
+   },
+   {
+    "name": "Açúcar mascavo",
+    "qty": 20.0,
+    "unit": "g",
+    "note": "para a cobertura",
+    "group": null
+   }
+  ],
+  "method": "Bata cenoura, ovos, óleo e açúcar no liquidificador. Misture com a farinha e o fermento em uma tigela. Asse a 180 graus por 35 minutos em forma untada. Ferva cacau, leite e açúcar da cobertura por 3 minutos e espalhe sobre o bolo morno.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 12 fatias.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "55 min",
+   "cook": "",
+   "steps": [
+    "Bata cenoura, ovos, óleo e açúcar no liquidificador.",
+    "Misture com a farinha e o fermento em uma tigela.",
+    "Asse a 180 graus por 35 minutos em forma untada.",
+    "Ferva cacau, leite e açúcar da cobertura por 3 minutos e espalhe sobre o bolo morno."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-cookies-integrais-de-aveia-banana-e-cacau",
+  "menu": "fit",
+  "number": 43,
+  "name": "Cookies Integrais de Aveia, Banana e Cacau",
+  "description": "Cookies macios de 5 ingredientes, sem açúcar adicionado, ótimos com chá natalino.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "12 unidades",
+  "basePortions": 12,
+  "ingredients": [
+   {
+    "name": "Banana nanica",
+    "qty": 2.0,
+    "unit": "un",
+    "note": "madura amassada, 240 g",
+    "group": null
+   },
+   {
+    "name": "Aveia em flocos",
+    "qty": 150.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cacau em pó 100% sem açúcar",
+    "qty": 20.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Uva-passa",
+    "qty": 50.0,
+    "unit": "g",
+    "note": "sem semente",
+    "group": null
+   },
+   {
+    "name": "Canela em pó",
+    "qty": 3.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Amasse a banana e misture com aveia, cacau e canela. Junte a uva-passa e deixe a massa descansar por 10 minutos. Modele 12 cookies em forma com papel manteiga. Asse a 180 graus por 15 minutos e deixe esfriar.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 12 unidades.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "30 min",
+   "cook": "",
+   "steps": [
+    "Amasse a banana e misture com aveia, cacau e canela.",
+    "Junte a uva-passa e deixe a massa descansar por 10 minutos.",
+    "Modele 12 cookies em forma com papel manteiga.",
+    "Asse a 180 graus por 15 minutos e deixe esfriar."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-taca-de-iogurte-com-frutas-vermelhas-e-granola-caseira",
+  "menu": "fit",
+  "number": 44,
+  "name": "Taça de Iogurte com Frutas Vermelhas e Granola Caseira",
+  "description": "Taça montada na hora, com iogurte natural, frutas vermelhas e granola sem açúcar.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "6 porções",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Iogurte natural desnatado",
+    "qty": 510.0,
+    "unit": "g",
+    "note": "3 potes",
+    "group": null
+   },
+   {
+    "name": "Morango",
+    "qty": 200.0,
+    "unit": "g",
+    "note": "picado",
+    "group": null
+   },
+   {
+    "name": "Mirtilo",
+    "qty": 100.0,
+    "unit": "g",
+    "note": "ou uva roxa picada",
+    "group": null
+   },
+   {
+    "name": "Granola caseira sem açúcar",
+    "qty": 90.0,
+    "unit": "g",
+    "note": "aveia tostada com castanhas e canela",
+    "group": null
+   },
+   {
+    "name": "Folhas de hortelã",
+    "qty": 10.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Distribua metade do iogurte em 6 taças. Faça uma camada de frutas e uma de granola. Repita com o restante do iogurte e das frutas. Finalize com granola e hortelã e sirva na hora.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "20 min",
+   "cook": "",
+   "steps": [
+    "Distribua metade do iogurte em 6 taças.",
+    "Faça uma camada de frutas e uma de granola.",
+    "Repita com o restante do iogurte e das frutas.",
+    "Finalize com granola e hortelã e sirva na hora."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-compota-de-maca-com-especiarias-natalinas",
+  "menu": "fit",
+  "number": 45,
+  "name": "Compota de Maçã com Especiarias Natalinas",
+  "description": "Maçãs cozidas com canela, cravo e laranja, para servir morna ou fria, sem açúcar adicionado.",
+  "kind": "sobremesa",
+  "category": "Sobremesas",
+  "role": "sobremesa",
+  "yieldText": "8 porções",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Maçã",
+    "qty": 6.0,
+    "unit": "un",
+    "note": "em cubos, 900 g",
+    "group": null
+   },
+   {
+    "name": "Água",
+    "qty": 200.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Suco de laranja natural",
+    "qty": 50.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Pau de canela",
+    "qty": 1.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cravo-da-índia",
+    "qty": 3.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Raspas de laranja",
+    "qty": 5.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Coloque todos os ingredientes em uma panela. Cozinhe em fogo baixo por 25 minutos, mexendo de vez em quando. Retire canela e cravos quando a maçã estiver macia e o caldo levemente espesso. Sirva morna ou fria, pura ou com iogurte natural.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 porções.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "35 min",
+   "cook": "",
+   "steps": [
+    "Coloque todos os ingredientes em uma panela.",
+    "Cozinhe em fogo baixo por 25 minutos, mexendo de vez em quando.",
+    "Retire canela e cravos quando a maçã estiver macia e o caldo levemente espesso.",
+    "Sirva morna ou fria, pura ou com iogurte natural."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-agua-aromatizada-de-laranja-maca-e-canela",
+  "menu": "fit",
+  "number": 46,
+  "name": "Água Aromatizada de Laranja, Maçã e Canela",
+  "description": "Água festiva e perfumada para acompanhar toda a ceia, sem açúcar.",
+  "kind": "bebida",
+  "category": "Bebidas",
+  "role": "bebida",
+  "yieldText": "8 copos (2 litros)",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Água filtrada",
+    "qty": 2.0,
+    "unit": "l",
+    "note": "gelada",
+    "group": null
+   },
+   {
+    "name": "Laranja",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "em rodelas",
+    "group": null
+   },
+   {
+    "name": "Maçã",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "em fatias finas",
+    "group": null
+   },
+   {
+    "name": "Pau de canela",
+    "qty": 2.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Gelo",
+    "qty": 200.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Coloque laranja, maçã e canela em uma jarra grande. Complete com a água gelada e misture. Leve a geladeira por pelo menos 1 hora. Sirva com gelo, com as frutas na jarra.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 copos (2 litros).",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "10 min + 1 h de geladeira",
+   "cook": "",
+   "steps": [
+    "Coloque laranja, maçã e canela em uma jarra grande.",
+    "Complete com a água gelada e misture.",
+    "Leve a geladeira por pelo menos 1 hora.",
+    "Sirva com gelo, com as frutas na jarra."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-agua-aromatizada-de-morango-limao-e-hortela",
+  "menu": "fit",
+  "number": 47,
+  "name": "Água Aromatizada de Morango, Limão e Hortelã",
+  "description": "Água aromatizada rosa e refrescante, bonita para a mesa de Natal.",
+  "kind": "bebida",
+  "category": "Bebidas",
+  "role": "bebida",
+  "yieldText": "8 copos (2 litros)",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Água filtrada",
+    "qty": 2.0,
+    "unit": "l",
+    "note": "gelada",
+    "group": null
+   },
+   {
+    "name": "Morango",
+    "qty": 200.0,
+    "unit": "g",
+    "note": "em fatias",
+    "group": null
+   },
+   {
+    "name": "Limão",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "em rodelas",
+    "group": null
+   },
+   {
+    "name": "Folhas de hortelã",
+    "qty": 15.0,
+    "unit": "g",
+    "note": "fresca",
+    "group": null
+   },
+   {
+    "name": "Gelo",
+    "qty": 200.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Amasse levemente a hortelã para liberar o aroma. Coloque morango, limão e hortelã em uma jarra e complete com a água. Gele por pelo menos 1 hora. Sirva com gelo.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 copos (2 litros).",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "10 min + 1 h de geladeira",
+   "cook": "",
+   "steps": [
+    "Amasse levemente a hortelã para liberar o aroma.",
+    "Coloque morango, limão e hortelã em uma jarra e complete com a água.",
+    "Gele por pelo menos 1 hora.",
+    "Sirva com gelo."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-suco-natural-de-abacaxi-com-hortela",
+  "menu": "fit",
+  "number": 48,
+  "name": "Suco Natural de Abacaxi com Hortelã",
+  "description": "Suco clássico e refrescante, batido na hora, sem açúcar adicionado.",
+  "kind": "bebida",
+  "category": "Bebidas",
+  "role": "bebida",
+  "yieldText": "6 copos",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Abacaxi",
+    "qty": 600.0,
+    "unit": "g",
+    "note": "maduro em pedaços",
+    "group": null
+   },
+   {
+    "name": "Água",
+    "qty": 800.0,
+    "unit": "ml",
+    "note": "gelada",
+    "group": null
+   },
+   {
+    "name": "Folhas de hortelã",
+    "qty": 15.0,
+    "unit": "g",
+    "note": "fresca",
+    "group": null
+   },
+   {
+    "name": "Gelo",
+    "qty": 100.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Bata abacaxi, água e hortelã no liquidificador por 1 minuto. Coe apenas se preferir, mantendo parte das fibras quando possível. Sirva imediatamente com gelo. Decore os copos com folhas de hortelã.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 copos.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "15 min",
+   "cook": "",
+   "steps": [
+    "Bata abacaxi, água e hortelã no liquidificador por 1 minuto.",
+    "Coe apenas se preferir, mantendo parte das fibras quando possível.",
+    "Sirva imediatamente com gelo.",
+    "Decore os copos com folhas de hortelã."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-suco-de-melancia-com-gengibre-e-limao",
+  "menu": "fit",
+  "number": 49,
+  "name": "Suco de Melancia com Gengibre e Limão",
+  "description": "Suco hidratante de melancia com toque picante de gengibre.",
+  "kind": "bebida",
+  "category": "Bebidas",
+  "role": "bebida",
+  "yieldText": "6 copos",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Melancia",
+    "qty": 800.0,
+    "unit": "g",
+    "note": "sem sementes em pedaços",
+    "group": null
+   },
+   {
+    "name": "Suco de limão",
+    "qty": 20.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Gengibre",
+    "qty": 5.0,
+    "unit": "g",
+    "note": "fresco ralado",
+    "group": null
+   },
+   {
+    "name": "Gelo",
+    "qty": 100.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Bata a melancia com gengibre e limão até ficar homogêneo. Não é necessário adicionar água, a melancia solta bastante suco. Sirva imediatamente com gelo. Decore com uma fatia fina de limão.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 copos. Pimentas e temperos fortes aumentam menos que o resto, para não pesar no sabor; prove e ajuste.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "15 min",
+   "cook": "",
+   "steps": [
+    "Bata a melancia com gengibre e limão até ficar homogêneo.",
+    "Não é necessário adicionar água, a melancia solta bastante suco.",
+    "Sirva imediatamente com gelo.",
+    "Decore com uma fatia fina de limão."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-suco-verde-de-couve-maca-pepino-e-limao",
+  "menu": "fit",
+  "number": 50,
+  "name": "Suco Verde de Couve, Maçã, Pepino e Limão",
+  "description": "Suco verde equilibrado, com maçã para adoçar naturalmente.",
+  "kind": "bebida",
+  "category": "Bebidas",
+  "role": "bebida",
+  "yieldText": "4 copos",
+  "basePortions": 4,
+  "ingredients": [
+   {
+    "name": "Couve sem o talo",
+    "qty": 2.0,
+    "unit": "folha",
+    "note": "40 g",
+    "group": null
+   },
+   {
+    "name": "Maçã",
+    "qty": 2.0,
+    "unit": "un",
+    "note": "em pedaços, 300 g",
+    "group": null
+   },
+   {
+    "name": "Pepino japonês",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "150 g",
+    "group": null
+   },
+   {
+    "name": "Suco de limão",
+    "qty": 30.0,
+    "unit": "ml",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Água",
+    "qty": 500.0,
+    "unit": "ml",
+    "note": "gelada",
+    "group": null
+   },
+   {
+    "name": "Gelo",
+    "qty": 100.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Bata todos os ingredientes no liquidificador por 2 minutos. Coe em peneira grossa apenas se necessário. Sirva imediatamente com gelo. Consuma logo após o preparo para manter a cor.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 4 copos.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "15 min",
+   "cook": "",
+   "steps": [
+    "Bata todos os ingredientes no liquidificador por 2 minutos.",
+    "Coe em peneira grossa apenas se necessário.",
+    "Sirva imediatamente com gelo.",
+    "Consuma logo após o preparo para manter a cor."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-cha-gelado-de-hibisco-com-laranja-e-especiarias",
+  "menu": "fit",
+  "number": 51,
+  "name": "Chá Gelado de Hibisco com Laranja e Especiarias",
+  "description": "Chá gelado vermelho, cor de Natal, com laranja, canela e cravo, sem açúcar.",
+  "kind": "bebida",
+  "category": "Bebidas",
+  "role": "bebida",
+  "yieldText": "8 copos",
+  "basePortions": 8,
+  "ingredients": [
+   {
+    "name": "Flores secas de hibisco",
+    "qty": 30.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Água",
+    "qty": 1.5,
+    "unit": "l",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Laranja",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "em rodelas",
+    "group": null
+   },
+   {
+    "name": "Pau de canela",
+    "qty": 1.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cravo-da-índia",
+    "qty": 3.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Água",
+    "qty": 500.0,
+    "unit": "ml",
+    "note": "gelada para completar",
+    "group": null
+   }
+  ],
+  "method": "Ferva 1,5 litro de água com canela e cravo por 5 minutos. Desligue, junte o hibisco e a laranja e deixe em infusão por 10 minutos. Coe, complete com água gelada e leve a geladeira. Sirva bem gelado, com rodelas de laranja.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 8 copos.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "25 min + 1 h de geladeira",
+   "cook": "",
+   "steps": [
+    "Ferva 1,5 litro de água com canela e cravo por 5 minutos.",
+    "Desligue, junte o hibisco e a laranja e deixe em infusão por 10 minutos.",
+    "Coe, complete com água gelada e leve a geladeira.",
+    "Sirva bem gelado, com rodelas de laranja."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-cha-de-maca-com-canela-e-cravo",
+  "menu": "fit",
+  "number": 52,
+  "name": "Chá de Maçã com Canela e Cravo",
+  "description": "Chá quentinho e perfumado para encerrar a ceia, sem açúcar adicionado.",
+  "kind": "bebida",
+  "category": "Bebidas",
+  "role": "bebida",
+  "yieldText": "6 xícaras",
+  "basePortions": 6,
+  "ingredients": [
+   {
+    "name": "Maçã com casca",
+    "qty": 2.0,
+    "unit": "un",
+    "note": "em fatias, 300 g",
+    "group": null
+   },
+   {
+    "name": "Água",
+    "qty": 1.0,
+    "unit": "l",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Pau de canela",
+    "qty": 2.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Cravo-da-índia",
+    "qty": 4.0,
+    "unit": "un",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Casca de laranja",
+    "qty": 5.0,
+    "unit": "g",
+    "note": "sem a parte branca",
+    "group": null
+   }
+  ],
+  "method": "Coloque todos os ingredientes em uma panela. Ferva em fogo baixo por 15 minutos. Desligue e deixe descansar tampado por 5 minutos. Coe e sirva quente.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 6 xícaras.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "25 min",
+   "cook": "",
+   "steps": [
+    "Coloque todos os ingredientes em uma panela.",
+    "Ferva em fogo baixo por 15 minutos.",
+    "Desligue e deixe descansar tampado por 5 minutos.",
+    "Coe e sirva quente."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-vitamina-de-banana-com-aveia-e-canela",
+  "menu": "fit",
+  "number": 53,
+  "name": "Vitamina de Banana com Aveia e Canela",
+  "description": "Vitamina cremosa para o café da manhã de Natal ou lanche da ceia.",
+  "kind": "bebida",
+  "category": "Bebidas",
+  "role": "bebida",
+  "yieldText": "4 copos",
+  "basePortions": 4,
+  "ingredients": [
+   {
+    "name": "Banana nanica",
+    "qty": 3.0,
+    "unit": "un",
+    "note": "madura, 360 g",
+    "group": null
+   },
+   {
+    "name": "Leite desnatado",
+    "qty": 600.0,
+    "unit": "ml",
+    "note": "gelado",
+    "group": null
+   },
+   {
+    "name": "Aveia em flocos",
+    "qty": 40.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Canela em pó",
+    "qty": 3.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Gelo",
+    "qty": 100.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Bata todos os ingredientes no liquidificador por 1 minuto. Sirva imediatamente. Polvilhe um pouco de canela por cima de cada copo. Se quiser mais cremosa, use banana congelada.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 4 copos.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "10 min",
+   "cook": "",
+   "steps": [
+    "Bata todos os ingredientes no liquidificador por 1 minuto.",
+    "Sirva imediatamente.",
+    "Polvilhe um pouco de canela por cima de cada copo.",
+    "Se quiser mais cremosa, use banana congelada."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-vitamina-de-morango-com-iogurte-natural",
+  "menu": "fit",
+  "number": 54,
+  "name": "Vitamina de Morango com Iogurte Natural",
+  "description": "Vitamina rosa e cremosa, com morango fresco e iogurte, sem açúcar adicionado.",
+  "kind": "bebida",
+  "category": "Bebidas",
+  "role": "bebida",
+  "yieldText": "4 copos",
+  "basePortions": 4,
+  "ingredients": [
+   {
+    "name": "Morango",
+    "qty": 300.0,
+    "unit": "g",
+    "note": "fresco limpo",
+    "group": null
+   },
+   {
+    "name": "Iogurte natural desnatado",
+    "qty": 340.0,
+    "unit": "g",
+    "note": "2 potes",
+    "group": null
+   },
+   {
+    "name": "Leite desnatado",
+    "qty": 200.0,
+    "unit": "ml",
+    "note": "gelado",
+    "group": null
+   },
+   {
+    "name": "Gelo",
+    "qty": 100.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Bata morango, iogurte, leite e gelo até ficar cremoso. Sirva imediatamente em copos altos. Decore com um morango na borda do copo. Consuma logo após o preparo.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 4 copos.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "10 min",
+   "cook": "",
+   "steps": [
+    "Bata morango, iogurte, leite e gelo até ficar cremoso.",
+    "Sirva imediatamente em copos altos.",
+    "Decore com um morango na borda do copo.",
+    "Consuma logo após o preparo."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ },
+ {
+  "id": "fit-ponche-natalino-sem-alcool-de-uva-com-frutas",
+  "menu": "fit",
+  "number": 55,
+  "name": "Ponche Natalino sem Álcool de Uva com Frutas",
+  "description": "Ponche festivo de suco de uva integral com frutas picadas e água com gás, para brindar em família.",
+  "kind": "bebida",
+  "category": "Bebidas",
+  "role": "bebida",
+  "yieldText": "10 copos",
+  "basePortions": 10,
+  "ingredients": [
+   {
+    "name": "Suco de uva integral sem açúcar",
+    "qty": 1.0,
+    "unit": "l",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Água com gás",
+    "qty": 500.0,
+    "unit": "ml",
+    "note": "gelada",
+    "group": null
+   },
+   {
+    "name": "Morango",
+    "qty": 200.0,
+    "unit": "g",
+    "note": "picado",
+    "group": null
+   },
+   {
+    "name": "Maçã",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "em cubos pequenos",
+    "group": null
+   },
+   {
+    "name": "Laranja",
+    "qty": 1.0,
+    "unit": "un",
+    "note": "em cubos pequenos",
+    "group": null
+   },
+   {
+    "name": "Folhas de hortelã",
+    "qty": 15.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   },
+   {
+    "name": "Gelo",
+    "qty": 200.0,
+    "unit": "g",
+    "note": null,
+    "group": null
+   }
+  ],
+  "method": "Misture o suco de uva com as frutas picadas em uma jarra grande. Leve a geladeira por 1 hora para os sabores se misturarem. Na hora de servir, junte a água com gás e o gelo. Sirva com hortelã, sem coar as frutas.",
+  "scaleNotes": "Quantidades calculadas a partir da ficha de 10 copos.",
+  "status": "rascunho",
+  "tags": [],
+  "details": {
+   "prep": "20 min + 1 h de geladeira",
+   "cook": "",
+   "steps": [
+    "Misture o suco de uva com as frutas picadas em uma jarra grande.",
+    "Leve a geladeira por 1 hora para os sabores se misturarem.",
+    "Na hora de servir, junte a água com gás e o gelo.",
+    "Sirva com hortelã, sem coar as frutas."
+   ],
+   "tips": [],
+   "swaps": [],
+   "storage": ""
+  }
+ }
+]

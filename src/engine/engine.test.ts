@@ -5,7 +5,7 @@ import { consolidate } from "./shopping";
 import type { Drink, Recipe } from "../data/types";
 
 const pave: Recipe = {
-  id: "pave", number: 1, name: "Pavê", kind: "sobremesa", category: "x", role: "sobremesa", yieldText: "",
+  id: "pave", menu: "natal", number: 1, name: "Pavê", kind: "sobremesa", category: "x", role: "sobremesa", yieldText: "",
   basePortions: 8, method: "", scaleNotes: "", status: "rascunho",
   ingredients: [
     { name: "Leite condensado", qty: 395, unit: "g", note: null, group: null },
@@ -92,8 +92,8 @@ test("ficha de bebida escala pelo volume e gelo vai para Bebidas em sacos", asyn
   assert.equal(gelo.display, "1 saco de 5 kg");
 });
 
-test("todas as 58 receitas têm ficha completa", async () => {
-  const { recipes } = await import("../data/catalog");
+test("todas as 58 receitas do Natal têm ficha completa", async () => {
+  const { natalRecipes: recipes } = await import("../data/catalog");
   assert.equal(recipes.length, 58);
   for (const r of recipes) {
     assert.ok(r.details, `sem detalhes: ${r.id}`);
@@ -148,4 +148,35 @@ test("nota de forno só aparece em receita que vai ao forno", async () => {
   const { byId } = await import("../data/catalog");
   assert.doesNotMatch(batchPlan(byId.get("pave-de-chocolate")!, 30)!.note, /forno/);
   assert.match(batchPlan(byId.get("pudim-de-leite-condensado")!, 30)!.note, /forno/);
+});
+
+test("pimenta e temperos fortes: dobrar as pessoas aumenta só pela metade", () => {
+  const picante: Recipe = {
+    ...pave, id: "picante", basePortions: 8,
+    ingredients: [
+      { name: "Pimenta calabresa", qty: 2, unit: "colher-cha", note: null, group: null },
+      { name: "Curry", qty: 10, unit: "g", note: null, group: null },
+      { name: "Pimentão", qty: 300, unit: "g", note: null, group: null },
+    ],
+  };
+  const s = scaleRecipe(picante, 16);
+  assert.equal(s[0].scaledQty, 3); // 2 colheres viram 3, não 4
+  assert.equal(s[1].scaledQty, 15);
+  assert.equal(s[2].scaledQty, 600); // pimentão não é tempero forte
+  assert.equal(scaleRecipe(picante, 4)[0].scaledQty, 1.25); // metade das pessoas: não corta pela metade
+});
+
+test("cardápios novos: 55 fichas cada, com ingredientes e preparo", async () => {
+  const { recipesOf, recipes } = await import("../data/catalog");
+  for (const m of ["economico", "gourmet", "fit", "vegetariano"] as const) {
+    const list = recipesOf(m);
+    assert.equal(list.length, 55, m);
+    const count = (k: string) => list.filter((r) => r.category === k).length;
+    assert.deepEqual([count("Entradas"), count("Pratos principais"), count("Sobremesas"), count("Bebidas")], [12, 18, 15, 10], m);
+    for (const r of list) {
+      assert.ok(r.ingredients.length >= 3 && r.ingredients.every((i) => i.name), r.id);
+      assert.ok(r.details!.steps.length >= 2 && r.basePortions > 0, r.id);
+    }
+  }
+  assert.equal(new Set(recipes.map((r) => r.id)).size, recipes.length, "ids únicos");
 });

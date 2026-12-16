@@ -3,6 +3,7 @@ import { useState } from "react";
 import { Link } from "../lib/router";
 import { DishVisual, DraftNotice, GuestControl, PageHeader } from "../components/ui";
 import { byId } from "../data/catalog";
+import { menuById } from "../data/menus";
 import { drinkAmount, formatQty } from "../engine/scale";
 import { recipeQtyView } from "../engine/units";
 import { batchPlan } from "../engine/plan";
@@ -21,8 +22,8 @@ export default function MyCeia() {
           {empty && (
             <div className="card p-10 text-center">
               <p className="font-display text-2xl text-pine-800">Sua ceia está vazia</p>
-              <p className="mt-2 text-pine-700/70">Comece escolhendo os pratos salgados.</p>
-              <Link to="/salgados" className="btn-primary mt-6">Escolher pratos <ArrowRight className="h-4 w-4" /></Link>
+              <p className="mt-2 text-pine-700/70">Comece escolhendo um cardápio.</p>
+              <Link to="/cardapios" className="btn-primary mt-6">Escolher cardápio <ArrowRight className="h-4 w-4" /></Link>
             </div>
           )}
           {lines.map((l) => {
@@ -35,7 +36,7 @@ export default function MyCeia() {
                   <div className="min-w-0 flex-1">
                     <p className="font-display text-lg leading-snug text-pine-800">{r.name}</p>
                     <p className="text-xs text-pine-700/70">
-                      <span className="hidden sm:inline">{r.category} · </span>~{l.portions} porções{l.share < 1 && ` · ${Math.round(l.share * 100)}% da porção`}{(() => { const b = batchPlan(r, guests, l.share); return b ? ` · ${b.label}` : ""; })()}
+                      <span className="hidden sm:inline">{r.menu !== "natal" && `${menuById.get(r.menu)?.name} · `}{r.category} · </span>~{l.portions} porções{l.share < 1 && ` · ${Math.round(l.share * 100)}% da porção`}{(() => { const b = batchPlan(r, guests, l.share); return b ? ` · ${b.label}` : ""; })()}
                     </p>
                   </div>
                   <Link to={`/receita/${r.id}`} aria-label="Editar" className="rounded-full p-1.5 text-pine-700 hover:bg-cream-200"><Pencil className="h-4 w-4" /></Link>
