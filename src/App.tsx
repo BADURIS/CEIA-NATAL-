@@ -5,6 +5,8 @@ import Catalog from "./pages/Catalog";
 import RecipePage from "./pages/RecipePage";
 import Drinks from "./pages/Drinks";
 import Menus from "./pages/Menus";
+import SalesPage from "./pages/SalesPage";
+import LegalPage from "./pages/LegalPage";
 import { useCeia } from "./store/ceia";
 import MyCeia from "./pages/MyCeia";
 import ShoppingList from "./pages/ShoppingList";
@@ -18,7 +20,7 @@ function Bebidas() {
   return menu === "natal" ? <Drinks /> : <Catalog kind="bebida" />;
 }
 
-/** Entrada do app: mostra o login; quem já está liberado vai direto para a escolha do cardápio. */
+/** Tela de entrada do app: mostra o login; quem já está liberado vai direto para os cardápios. */
 function Entrada() {
   const { status } = useAuth();
   const navigate = useNavigate();
@@ -28,6 +30,15 @@ function Entrada() {
   return <AccessGate>{null}</AccessGate>;
 }
 
+/** Mantém compatibilidade com links antigos de /oferta apontando para a raiz. */
+function RedirectOferta() {
+  const navigate = useNavigate();
+  useEffect(() => {
+    navigate("/");
+  }, [navigate]);
+  return <SalesPage />;
+}
+
 export default function App() {
   const { pathname } = useLocation();
   useEffect(() => {
@@ -35,7 +46,12 @@ export default function App() {
   }, [pathname]);
   return (
     <Routes>
-      <Route path="/" element={<Entrada />} />
+      <Route path="/" element={<SalesPage />} />
+      <Route path="/oferta" element={<RedirectOferta />} />
+      <Route path="/entrar" element={<Entrada />} />
+      <Route path="/privacidade" element={<LegalPage kind="privacidade" />} />
+      <Route path="/termos" element={<LegalPage kind="termos" />} />
+      <Route path="/reembolso" element={<LegalPage kind="reembolso" />} />
       <Route element={<AccessGate><Layout /></AccessGate>}>
         <Route path="/cardapios" element={<Menus />} />
         <Route path="/salgados" element={<Catalog kind="salgado" />} />

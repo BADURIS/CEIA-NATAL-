@@ -9,7 +9,7 @@ const SUPABASE_URL = (import.meta.env.VITE_SUPABASE_URL as string | undefined)?.
 const viaProxy = typeof window !== "undefined" && !/^(localhost|127\.0\.0\.1)$/.test(window.location.hostname) && !import.meta.env.DEV;
 const URL = SUPABASE_URL && (viaProxy ? `${window.location.origin}/sb` : SUPABASE_URL);
 const KEY = import.meta.env.VITE_SUPABASE_ANON_KEY as string | undefined;
-export const CHECKOUT_URL = (import.meta.env.VITE_CHECKOUT_URL as string | undefined) || "";
+export const CHECKOUT_URL = (import.meta.env.VITE_CHECKOUT_URL as string | undefined) || "https://pay.kiwify.com.br/HAtUPH1";
 export const authConfigured = Boolean(URL && KEY);
 
 const STORAGE = "ceia-facil:sessao";
@@ -154,7 +154,8 @@ function errorFromLink(): string | null {
     const p = new URLSearchParams(raw);
     const err = p.get("error") || "";
     const desc = p.get("error_description") || "";
-    window.history.replaceState(null, "", window.location.pathname);
+    window.history.replaceState(null, "", window.location.pathname + "#entrar");
+    window.dispatchEvent(new HashChangeEvent("hashchange"));
     if (/cadastro_sem_compra|Database error saving new user/i.test(desc)) return MSGS.cadastro_sem_compra;
     if (/provider is not enabled/i.test(desc)) return MSGS.provider_not_enabled;
     return MSGS[err] || MSGS[desc] || "Não foi possível entrar com o Google. Verifique se usou o mesmo e-mail da compra.";

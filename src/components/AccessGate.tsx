@@ -1,5 +1,6 @@
 import { useState, type FormEvent, type ReactNode } from "react";
-import { ArrowRight, Eye, EyeOff, Lock, Sparkles } from "../lib/icons";
+import { ArrowRight, ChevronLeft, Eye, EyeOff, Lock, Sparkles } from "../lib/icons";
+import { Link } from "../lib/router";
 import { CHECKOUT_URL, SEM_CONEXAO, useAuth } from "../lib/auth";
 import { Logo } from "./ui";
 
@@ -244,9 +245,15 @@ export function LoginForm() {
 
       {CHECKOUT_URL && (
         <p className="mt-4 border-t border-pine-900/10 pt-4 text-center text-sm text-pine-700/85">
-          Ainda não comprou? <a href={CHECKOUT_URL} className="font-semibold text-pine-900 underline">Garanta seu acesso</a>
+          Ainda não comprou? <a href={CHECKOUT_URL} className="font-semibold text-pine-900 underline">Garanta seu acesso · R$ 28,99</a>
         </p>
       )}
+      <div className="mt-3 flex items-center justify-between text-xs text-pine-700/80">
+        <Link to="/" className="inline-flex min-h-[36px] items-center gap-1 font-medium underline">
+          <ChevronLeft className="h-3.5 w-3.5" /> Ver página do app
+        </Link>
+        <Link to="/privacidade" className="min-h-[36px] py-2 underline">Privacidade (LGPD)</Link>
+      </div>
     </div>
   );
 }
