@@ -116,7 +116,7 @@ export default function Menus() {
                 </span>
                 <h2 className="mt-3 text-[1.35rem] font-bold leading-tight text-white sm:text-2xl">{m.name}</h2>
                 <p className="mt-1 text-sm leading-snug text-[#F3E7D3]/85">{v.texto}</p>
-                <p className="mt-auto flex items-center gap-1.5 pt-3 text-xs font-semibold text-[#E8C46A]">
+                <p className="mt-auto flex items-center gap-1.5 whitespace-nowrap pt-3 text-xs font-semibold text-[#E8C46A]">
                   <UtensilsCrossed className="h-3.5 w-3.5" /> {total(m.id)} receitas
                   {active && (
                     <span className="ml-2 inline-flex items-center gap-1 rounded-full bg-white/10 px-2 py-0.5 text-[11px] text-white">
