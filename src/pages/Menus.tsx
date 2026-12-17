@@ -1,13 +1,11 @@
-import { ArrowRight, Check, Crown, Leaf, PiggyBank, Sprout, TreePine, UtensilsCrossed, type LucideIcon } from "../lib/icons";
+import { ArrowRight, Check, UtensilsCrossed } from "../lib/icons";
+import { MenuIcon, SNOW_BG } from "../components/MenuIcon";
 import { Link, useNavigate } from "../lib/router";
 import { MENUS } from "../data/menus";
 import { natalRecipes, recipesOf } from "../data/catalog";
 import { drinks } from "../data/drinks";
 import type { MenuId } from "../data/types";
 import { useCeia } from "../store/ceia";
-
-/** Ícones provisórios: o João vai desenhar um ícone próprio para cada cardápio. */
-const ICON: Record<MenuId, LucideIcon> = { natal: TreePine, economico: PiggyBank, gourmet: Crown, fit: Leaf, vegetariano: Sprout };
 
 function counts(id: MenuId) {
   if (id === "natal") {
@@ -50,7 +48,6 @@ export default function Menus() {
 
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {MENUS.map((m, i) => {
-          const Icon = ICON[m.id];
           const active = m.id === menu;
           return (
             <button
@@ -59,10 +56,12 @@ export default function Menus() {
               style={{ animationDelay: `${i * 60}ms` }}
               className="card group animate-rise overflow-hidden text-left transition hover:-translate-y-0.5 hover:shadow-glow focus-visible:outline-2 focus-visible:outline-gold-500"
             >
-              <div className="relative flex h-28 items-end justify-between p-5" style={{ background: `linear-gradient(135deg, ${m.from}, ${m.to})` }}>
-                <div className="absolute inset-0 opacity-15" style={{ backgroundImage: "radial-gradient(circle at 1px 1px, white 1px, transparent 0)", backgroundSize: "14px 14px" }} />
-                <span className="relative flex h-14 w-14 items-center justify-center rounded-2xl bg-white/15 ring-1 ring-white/30 backdrop-blur">
-                  <Icon className="h-7 w-7 text-white" strokeWidth={1.6} />
+              <div
+                className="relative flex h-28 items-end justify-between p-5"
+                style={{ backgroundImage: `${SNOW_BG}, linear-gradient(135deg, ${m.from}, ${m.to})`, backgroundSize: "96px 96px, auto" }}
+              >
+                <span className="relative flex h-[72px] w-[72px] items-center justify-center rounded-2xl bg-white/15 shadow-lg ring-1 ring-white/30 backdrop-blur transition duration-300 group-hover:-rotate-3 group-hover:scale-105">
+                  <MenuIcon id={m.id} className="h-14 w-14" />
                 </span>
                 {active && (
                   <span className="relative inline-flex items-center gap-1 rounded-full bg-white/90 px-2.5 py-1 text-xs font-semibold text-pine-800">
