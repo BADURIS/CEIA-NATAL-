@@ -24,6 +24,8 @@ export function HashRouter({ children }: { children: ReactNode }) {
   useEffect(() => {
     const f = () => setPath(current());
     window.addEventListener("hashchange", f);
+    // Sincroniza: o login pode trocar o endereço (link do e-mail → #conta) antes deste ouvinte existir.
+    f();
     return () => window.removeEventListener("hashchange", f);
   }, []);
   const navigate = (to: string | number) => (typeof to === "number" ? window.history.go(to) : (window.location.hash = toHash(to)));
