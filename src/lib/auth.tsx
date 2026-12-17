@@ -28,6 +28,8 @@ interface AuthState {
   signIn: (email: string, password: string) => Promise<void>;
   signUp: (email: string, password: string) => Promise<"logado" | "confirmar-email">;
   recover: (email: string) => Promise<void>;
+  /** Erro ao abrir link de e-mail (expirado/usado). */
+  linkErro: string | null;
   signOut: () => void;
   updatePassword: (password: string) => Promise<void>;
   recheck: () => Promise<void>;
@@ -145,8 +147,35 @@ function sessionFromLink(): Session | null {
   return toSession({ access_token: access, refresh_token: refresh, expires_in: Number(p.get("expires_in") || 3600) }, email);
 }
 
+/**
+ * Link do e-mail aponta direto para o nosso site: #token_hash=...&type=recovery
+ * O app troca o código por uma sessão via /sb (proxy), sem o cliente passar pelo supabase.co.
+ * Bônus: como o código fica depois do "#", antivírus de e-mail que "abrem" o link não queimam o código.
+ */
+async function sessionFromTokenHash(): Promise<Session | null> {
+  const h = window.location.hash;
+  if (!h.includes("token_hash=")) return null;
+  const p = new URLSearchParams(h.slice(1));
+  const token_hash = p.get("token_hash");
+  const type = p.get("type") || "recovery";
+  window.history.replaceState(null, "", window.location.pathname + "#conta");
+  window.dispatchEvent(new HashChangeEvent("hashchange"));
+  if (!token_hash) return null;
+  const res = await rede(`${URL}/auth/v1/verify`, {
+    method: "POST",
+    headers: { apikey: KEY!, "Content-Type": "application/json" },
+    body: JSON.stringify({ type, token_hash }),
+  });
+  const d = await res.json().catch(() => ({}));
+  if (!res.ok || !d.access_token) throw new Error(LINK_INVALIDO);
+  return toSession(d, d.user?.email || "");
+}
+
+export const LINK_INVALIDO = "Este link expirou ou já foi usado. Peça um novo em \"Esqueci minha senha\".";
+
 export function AuthProvider({ children }: { children: ReactNode }) {
   const [session, setSession] = useState<Session | null>(null);
+  const [linkErro, setLinkErro] = useState<string | null>(null);
   const [status, setStatus] = useState<Status>(authConfigured ? "carregando" : "sem-config");
 
   const evaluate = useCallback(async (s: Session | null, rethrow = false) => {
@@ -170,9 +199,18 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   }, []);
 
   useEffect(() => {
-    const fromLink = authConfigured ? sessionFromLink() : null;
-    if (fromLink) save(fromLink);
-    evaluate(fromLink ?? load());
+    (async () => {
+      let fromLink: Session | null = null;
+      if (authConfigured) {
+        try {
+          fromLink = (await sessionFromTokenHash()) ?? sessionFromLink();
+        } catch (err) {
+          setLinkErro((err as Error).message);
+        }
+      }
+      if (fromLink) save(fromLink);
+      evaluate(fromLink ?? load());
+    })();
   }, [evaluate]);
 
   const signIn = async (email: string, password: string) => {
@@ -221,7 +259,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     await evaluate(session ?? load());
   };
 
-  return <Ctx.Provider value={{ status, email: session?.email ?? null, signIn, signUp, recover, signOut, updatePassword, recheck }}>{children}</Ctx.Provider>;
+  return <Ctx.Provider value={{ status, email: session?.email ?? null, signIn, signUp, recover, signOut, updatePassword, recheck, linkErro }}>{children}</Ctx.Provider>;
 }
 
 export const useAuth = () => {
