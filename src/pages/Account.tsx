@@ -1,7 +1,7 @@
 import { useState, type FormEvent } from "react";
 import { Lock, User } from "../lib/icons";
 import { PageHeader } from "../components/ui";
-import { useAuth } from "../lib/auth";
+import { SEM_CONEXAO, useAuth } from "../lib/auth";
 
 export default function Account() {
   const { email, signOut, updatePassword } = useAuth();
@@ -18,7 +18,8 @@ export default function Account() {
       setPw("");
       setMsg({ ok: true, text: "Senha atualizada." });
     } catch (err) {
-      setMsg({ ok: false, text: (err as Error).message });
+      const m = (err as Error).message;
+      setMsg({ ok: false, text: /fetch|network|load failed/i.test(m) ? SEM_CONEXAO : m });
     } finally {
       setBusy(false);
     }

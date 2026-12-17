@@ -5,7 +5,14 @@
  */
 import { createContext, useCallback, useContext, useEffect, useState, type ReactNode } from "react";
 
-const URL = (import.meta.env.VITE_SUPABASE_URL as string | undefined)?.replace(/\/$/, "");
+const SUPABASE_URL = (import.meta.env.VITE_SUPABASE_URL as string | undefined)?.replace(/\/$/, "");
+/**
+ * No site publicado, o navegador fala com o Supabase pelo próprio domínio (/sb, ver vercel.json).
+ * Assim o cliente nunca acessa *.supabase.co direto — algumas operadoras, redes de trabalho e
+ * bloqueadores barram esse endereço e o login falhava com "Failed to fetch".
+ */
+const viaProxy = typeof window !== "undefined" && !/^(localhost|127\.0\.0\.1)$/.test(window.location.hostname) && !import.meta.env.DEV;
+const URL = SUPABASE_URL && (viaProxy ? `${window.location.origin}/sb` : SUPABASE_URL);
 const KEY = import.meta.env.VITE_SUPABASE_ANON_KEY as string | undefined;
 export const CHECKOUT_URL = (import.meta.env.VITE_CHECKOUT_URL as string | undefined) || "";
 export const authConfigured = Boolean(URL && KEY);
@@ -43,8 +50,26 @@ const MSGS: Record<string, string> = {
   "Database error saving new user": "Não encontramos compra aprovada para este e-mail. Use o mesmo e-mail da compra — se pagou agora, aguarde alguns minutos.",
 };
 
+/** Mensagem quando o navegador nem chega ao servidor (internet caiu, rede do trabalho, antivírus ou bloqueador). */
+export const SEM_CONEXAO =
+  "Não conseguimos conectar ao servidor. Confira sua internet e tente de novo. Se estiver na internet do trabalho ou com antivírus/bloqueador de anúncios, tente pelo celular no 4G.";
+
+/** fetch com 1 nova tentativa automática; falha de rede vira mensagem em português. */
+async function rede(url: string, init: RequestInit): Promise<Response> {
+  try {
+    return await fetch(url, init);
+  } catch {
+    await new Promise((r) => setTimeout(r, 1500));
+    try {
+      return await fetch(url, init);
+    } catch {
+      throw new Error(SEM_CONEXAO);
+    }
+  }
+}
+
 async function api(path: string, body: unknown, token?: string) {
-  const res = await fetch(`${URL}${path}`, {
+  const res = await rede(`${URL}${path}`, {
     method: "POST",
     headers: { apikey: KEY!, "Content-Type": "application/json", Authorization: `Bearer ${token ?? KEY}` },
     body: JSON.stringify(body),
@@ -92,7 +117,7 @@ async function fresh(s: Session): Promise<Session> {
 }
 
 async function hasAccess(s: Session): Promise<boolean> {
-  const res = await fetch(`${URL}/rest/v1/rpc/has_access`, {
+  const res = await rede(`${URL}/rest/v1/rpc/has_access`, {
     method: "POST",
     headers: { apikey: KEY!, "Content-Type": "application/json", Authorization: `Bearer ${s.access_token}` },
     body: "{}",
@@ -124,7 +149,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const [session, setSession] = useState<Session | null>(null);
   const [status, setStatus] = useState<Status>(authConfigured ? "carregando" : "sem-config");
 
-  const evaluate = useCallback(async (s: Session | null) => {
+  const evaluate = useCallback(async (s: Session | null, rethrow = false) => {
     if (!authConfigured) return setStatus("sem-config");
     if (!s) {
       setSession(null);
@@ -134,10 +159,13 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       const f = await fresh(s);
       setSession(f);
       setStatus((await hasAccess(f)) ? "liberado" : "sem-acesso");
-    } catch {
-      save(null);
+    } catch (err) {
+      const semRede = (err as Error).message === SEM_CONEXAO;
+      // Sem internet: NÃO apaga a sessão salva (o cliente não perde o acesso por uma queda de rede).
+      if (!semRede) save(null);
       setSession(null);
       setStatus("deslogado");
+      if (rethrow) throw err;
     }
   }, []);
 
@@ -151,8 +179,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     const d = await api("/auth/v1/token?grant_type=password", { email: email.trim().toLowerCase(), password });
     const s = toSession(d, email);
     save(s);
-    setStatus("carregando");
-    await evaluate(s);
+    await evaluate(s, true);
   };
 
   const signUp = async (email: string, password: string) => {
@@ -160,8 +187,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     if (!d.access_token) return "confirmar-email" as const;
     const s = toSession(d, email);
     save(s);
-    setStatus("carregando");
-    await evaluate(s);
+    await evaluate(s, true);
     return "logado" as const;
   };
 
@@ -179,7 +205,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const updatePassword = async (password: string) => {
     if (!session) throw new Error("Entre novamente para trocar a senha.");
     const s = await fresh(session);
-    const res = await fetch(`${URL}/auth/v1/user`, {
+    const res = await rede(`${URL}/auth/v1/user`, {
       method: "PUT",
       headers: { apikey: KEY!, "Content-Type": "application/json", Authorization: `Bearer ${s.access_token}` },
       body: JSON.stringify({ password }),
