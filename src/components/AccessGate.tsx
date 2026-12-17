@@ -67,13 +67,13 @@ function NoAccess() {
 type Mode = "entrar" | "criar" | "esqueci";
 
 export function LoginForm() {
-  const { signIn, signUp, recover } = useAuth();
-  const [mode, setMode] = useState<Mode>("entrar");
+  const { signIn, signUp, recover, linkErro } = useAuth();
+  const [mode, setMode] = useState<Mode>(linkErro ? "esqueci" : "entrar");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [show, setShow] = useState(false);
   const [busy, setBusy] = useState(false);
-  const [msg, setMsg] = useState<{ ok: boolean; text: string } | null>(null);
+  const [msg, setMsg] = useState<{ ok: boolean; text: string } | null>(linkErro ? { ok: false, text: linkErro } : null);
 
   const submit = async (e: FormEvent) => {
     e.preventDefault();
