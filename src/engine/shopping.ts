@@ -136,7 +136,7 @@ function describeDrink(it: ShoppingItem, lines: DrinkLine[]): string {
 }
 
 export function toText(items: ShoppingItem[], guests: number): string {
-  const lines = [`ceia.fácil — Lista de compras (${guests} convidados)`, ""];
+  const lines = [`Ceia Fácil — Lista de compras (${guests} convidados)`, ""];
   for (const s of MARKET_SECTIONS) {
     const group = items.filter((i) => i.section === s);
     if (!group.length) continue;

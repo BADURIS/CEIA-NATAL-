@@ -7,7 +7,7 @@ import { useCeia } from "../store/ceia";
 export function Logo({ light = false }: { light?: boolean }) {
   return (
     <Link to="/cardapios" className={`font-display text-2xl tracking-tight ${light ? "text-cream-50" : "text-pine-800"}`}>
-      ceia<span className="text-gold-500">.</span>fácil
+      Ceia <span className="text-gold-500">Fácil</span>
     </Link>
   );
 }

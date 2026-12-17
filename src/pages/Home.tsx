@@ -94,7 +94,7 @@ export default function Home() {
 
       {/* FEATURES */}
       <section className="mx-auto max-w-6xl px-5 py-20">
-        <p className="eyebrow text-center">Por que ceia.fácil</p>
+        <p className="eyebrow text-center">Por que Ceia Fácil</p>
         <h2 className="mx-auto mt-2 max-w-2xl text-center text-4xl text-pine-800">Uma ceia bonita, completa e sem gastar além do necessário</h2>
         <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {FEATURES.map((f) => (
