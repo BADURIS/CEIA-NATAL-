@@ -1,16 +1,11 @@
 /**
- * Login e acesso pago via Supabase (REST direto, sem SDK).
+ * Login e acesso pago via Supabase (REST direto + OAuth Google, sem SDK).
  * Regra: só entra no app quem tem compra aprovada (entitlement ativo) para o e-mail da conta.
  * O acesso é conferido no servidor pela função has_access() — o navegador nunca decide sozinho.
  */
 import { createContext, useCallback, useContext, useEffect, useState, type ReactNode } from "react";
 
 const SUPABASE_URL = (import.meta.env.VITE_SUPABASE_URL as string | undefined)?.replace(/\/$/, "");
-/**
- * No site publicado, o navegador fala com o Supabase pelo próprio domínio (/sb, ver vercel.json).
- * Assim o cliente nunca acessa *.supabase.co direto — algumas operadoras, redes de trabalho e
- * bloqueadores barram esse endereço e o login falhava com "Failed to fetch".
- */
 const viaProxy = typeof window !== "undefined" && !/^(localhost|127\.0\.0\.1)$/.test(window.location.hostname) && !import.meta.env.DEV;
 const URL = SUPABASE_URL && (viaProxy ? `${window.location.origin}/sb` : SUPABASE_URL);
 const KEY = import.meta.env.VITE_SUPABASE_ANON_KEY as string | undefined;
@@ -19,14 +14,25 @@ export const authConfigured = Boolean(URL && KEY);
 
 const STORAGE = "ceia-facil:sessao";
 
-interface Session { access_token: string; refresh_token: string; expires_at: number; email: string }
+export type AuthProviderKind = "google" | "email";
+interface Session {
+  access_token: string;
+  refresh_token: string;
+  expires_at: number;
+  email: string;
+  provider?: AuthProviderKind;
+}
 type Status = "carregando" | "sem-config" | "deslogado" | "sem-acesso" | "liberado";
 
 interface AuthState {
   status: Status;
   email: string | null;
+  provider: AuthProviderKind;
+  oauthError: string | null;
+  clearOAuthError: () => void;
   signIn: (email: string, password: string) => Promise<void>;
   signUp: (email: string, password: string) => Promise<"logado" | "confirmar-email">;
+  signInWithGoogle: () => void;
   recover: (email: string) => Promise<void>;
   signOut: () => void;
   updatePassword: (password: string) => Promise<void>;
@@ -48,13 +54,13 @@ const MSGS: Record<string, string> = {
   P0001: "Não encontramos compra aprovada para este e-mail. Use o mesmo e-mail da compra — se pagou agora, aguarde alguns minutos.",
   unexpected_failure: "Não encontramos compra aprovada para este e-mail. Use o mesmo e-mail da compra — se pagou agora, aguarde alguns minutos.",
   "Database error saving new user": "Não encontramos compra aprovada para este e-mail. Use o mesmo e-mail da compra — se pagou agora, aguarde alguns minutos.",
+  access_denied: "Login com Google cancelado. Você pode tentar de novo ou entrar com e-mail.",
+  provider_not_enabled: "Login com Google ainda está sendo ativado. Enquanto isso, entre com e-mail e senha.",
 };
 
-/** Mensagem quando o navegador nem chega ao servidor (internet caiu, rede do trabalho, antivírus ou bloqueador). */
 export const SEM_CONEXAO =
   "Não conseguimos conectar ao servidor. Confira sua internet e tente de novo. Se estiver na internet do trabalho ou com antivírus/bloqueador de anúncios, tente pelo celular no 4G.";
 
-/** fetch com 1 nova tentativa automática; falha de rede vira mensagem em português. */
 async function rede(url: string, init: RequestInit): Promise<Response> {
   try {
     return await fetch(url, init);
@@ -82,12 +88,26 @@ async function api(path: string, body: unknown, token?: string) {
   return data;
 }
 
-function toSession(d: { access_token: string; refresh_token: string; expires_in: number; user?: { email?: string } }, fallbackEmail = ""): Session {
+function decodeJwt(token: string): { email?: string; app_metadata?: { provider?: string } } {
+  try {
+    return JSON.parse(atob(token.split(".")[1].replace(/-/g, "+").replace(/_/g, "/")));
+  } catch {
+    return {};
+  }
+}
+
+function toSession(
+  d: { access_token: string; refresh_token: string; expires_in: number; user?: { email?: string; app_metadata?: { provider?: string } } },
+  fallbackEmail = "",
+): Session {
+  const claims = decodeJwt(d.access_token);
+  const rawProv = d.user?.app_metadata?.provider || claims.app_metadata?.provider;
   return {
     access_token: d.access_token,
     refresh_token: d.refresh_token,
     expires_at: Date.now() + (d.expires_in - 60) * 1000,
-    email: (d.user?.email || fallbackEmail).toLowerCase(),
+    email: (d.user?.email || claims.email || fallbackEmail).toLowerCase(),
+    provider: rawProv === "google" ? "google" : "email",
   };
 }
 
@@ -99,12 +119,13 @@ function load(): Session | null {
     return null;
   }
 }
+
 function save(s: Session | null) {
   try {
     if (s) localStorage.setItem(STORAGE, JSON.stringify(s));
     else localStorage.removeItem(STORAGE);
   } catch {
-    /* navegador sem armazenamento: sessão vale só nesta aba */
+    /* navegador sem armazenamento */
   }
 }
 
@@ -126,7 +147,21 @@ async function hasAccess(s: Session): Promise<boolean> {
   return (await res.json()) === true;
 }
 
-/** Lê o retorno de links do Supabase (confirmação de e-mail / nova senha): #access_token=...&refresh_token=... */
+function errorFromLink(): string | null {
+  const sources = [window.location.search.slice(1), window.location.hash.slice(1)];
+  for (const raw of sources) {
+    if (!raw.includes("error=")) continue;
+    const p = new URLSearchParams(raw);
+    const err = p.get("error") || "";
+    const desc = p.get("error_description") || "";
+    window.history.replaceState(null, "", window.location.pathname);
+    if (/cadastro_sem_compra|Database error saving new user/i.test(desc)) return MSGS.cadastro_sem_compra;
+    if (/provider is not enabled/i.test(desc)) return MSGS.provider_not_enabled;
+    return MSGS[err] || MSGS[desc] || "Não foi possível entrar com o Google. Verifique se usou o mesmo e-mail da compra.";
+  }
+  return null;
+}
+
 function sessionFromLink(): Session | null {
   const h = window.location.hash;
   if (!h.includes("access_token=")) return null;
@@ -134,20 +169,16 @@ function sessionFromLink(): Session | null {
   const access = p.get("access_token");
   const refresh = p.get("refresh_token");
   if (!access || !refresh) return null;
-  let email = "";
-  try {
-    email = JSON.parse(atob(access.split(".")[1].replace(/-/g, "+").replace(/_/g, "/"))).email || "";
-  } catch {
-    /* ignora */
-  }
-  window.history.replaceState(null, "", window.location.pathname + "#conta");
+  const nextRoute = p.get("type") === "recovery" ? "#conta" : "#cardapios";
+  window.history.replaceState(null, "", window.location.pathname + nextRoute);
   window.dispatchEvent(new HashChangeEvent("hashchange"));
-  return toSession({ access_token: access, refresh_token: refresh, expires_in: Number(p.get("expires_in") || 3600) }, email);
+  return toSession({ access_token: access, refresh_token: refresh, expires_in: Number(p.get("expires_in") || 3600) });
 }
 
 export function AuthProvider({ children }: { children: ReactNode }) {
   const [session, setSession] = useState<Session | null>(null);
   const [status, setStatus] = useState<Status>(authConfigured ? "carregando" : "sem-config");
+  const [oauthError, setOAuthError] = useState<string | null>(null);
 
   const evaluate = useCallback(async (s: Session | null, rethrow = false) => {
     if (!authConfigured) return setStatus("sem-config");
@@ -161,7 +192,6 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       setStatus((await hasAccess(f)) ? "liberado" : "sem-acesso");
     } catch (err) {
       const semRede = (err as Error).message === SEM_CONEXAO;
-      // Sem internet: NÃO apaga a sessão salva (o cliente não perde o acesso por uma queda de rede).
       if (!semRede) save(null);
       setSession(null);
       setStatus("deslogado");
@@ -170,6 +200,10 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   }, []);
 
   useEffect(() => {
+    if (authConfigured) {
+      const err = errorFromLink();
+      if (err) setOAuthError(err);
+    }
     const fromLink = authConfigured ? sessionFromLink() : null;
     if (fromLink) save(fromLink);
     evaluate(fromLink ?? load());
@@ -189,6 +223,13 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     save(s);
     await evaluate(s, true);
     return "logado" as const;
+  };
+
+  const signInWithGoogle = () => {
+    if (!URL) return;
+    setOAuthError(null);
+    const redirectTo = `${window.location.origin}${window.location.pathname}`;
+    window.location.assign(`${URL}/auth/v1/authorize?provider=google&redirect_to=${encodeURIComponent(redirectTo)}`);
   };
 
   const recover = async (email: string) => {
@@ -221,7 +262,26 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     await evaluate(session ?? load());
   };
 
-  return <Ctx.Provider value={{ status, email: session?.email ?? null, signIn, signUp, recover, signOut, updatePassword, recheck }}>{children}</Ctx.Provider>;
+  return (
+    <Ctx.Provider
+      value={{
+        status,
+        email: session?.email ?? null,
+        provider: session?.provider ?? "email",
+        oauthError,
+        clearOAuthError: () => setOAuthError(null),
+        signIn,
+        signUp,
+        signInWithGoogle,
+        recover,
+        signOut,
+        updatePassword,
+        recheck,
+      }}
+    >
+      {children}
+    </Ctx.Provider>
+  );
 }
 
 export const useAuth = () => {

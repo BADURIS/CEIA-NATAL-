@@ -52,6 +52,7 @@ interface Ctx extends Persisted {
   editItem: (key: string, display: string) => void;
   addManual: (name: string, display: string) => void;
   resetList: () => void;
+  clearCeia: () => void;
 }
 
 const CeiaContext = createContext<Ctx | null>(null);
@@ -129,6 +130,7 @@ export function CeiaProvider({ children }: { children: ReactNode }) {
     addManual: (name, display) =>
       setS((p) => ({ ...p, manual: [...p.manual, { key: `manual|${Date.now()}`, name, display }] })),
     resetList: () => setS((p) => ({ ...p, checked: [], removed: [], edits: {}, manual: [] })),
+    clearCeia: () => setS((p) => ({ ...empty, menu: p.menu, guests: p.guests })),
   };
 
   return <CeiaContext.Provider value={value}>{children}</CeiaContext.Provider>;
