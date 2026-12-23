@@ -14,23 +14,57 @@ const OutletCtx = createContext<ReactNode>(null);
 
 /** Hash sem barras (ex.: #receita--chester-assado) para funcionar em qualquer hospedagem. */
 export const toHash = (path: string) => (path === "/" ? "#inicio" : `#${path.replace(/^\//, "").replace(/\//g, "--")}`);
-const current = () => {
-  const h = window.location.hash.replace(/^#\/?/, "");
-  return !h || h === "inicio" ? "/" : `/${h.replace(/--/g, "/")}`;
-};
+
+/** Resolve a rota atual aceitando tanto hash (#entrar) quanto pathname direto (/entrar). */
+export function resolvePath(pathname: string, hash: string): string {
+  const h = hash.replace(/^#\/?/, "");
+  if (h && !h.includes("=")) {
+    return h === "inicio" ? "/" : `/${h.replace(/--/g, "/")}`;
+  }
+  const clean = pathname.replace(/\/+$/, "") || "/";
+  if (clean === "/" || clean === "/index.html") return "/";
+  return clean;
+}
+
+const current = () => resolvePath(window.location.pathname, window.location.hash);
 
 export function HashRouter({ children }: { children: ReactNode }) {
   const [path, setPath] = useState(current);
   useEffect(() => {
+    const { pathname, hash } = window.location;
+    if (!hash && pathname !== "/" && pathname !== "/index.html") {
+      const resolved = resolvePath(pathname, "");
+      const multiSegment = resolved.split("/").filter(Boolean).length > 1;
+      if (multiSegment || pathname.endsWith("/")) {
+        window.history.replaceState(null, "", `/${toHash(resolved)}`);
+      }
+    }
     const f = () => setPath(current());
     window.addEventListener("hashchange", f);
-    return () => window.removeEventListener("hashchange", f);
+    window.addEventListener("popstate", f);
+    return () => {
+      window.removeEventListener("hashchange", f);
+      window.removeEventListener("popstate", f);
+    };
   }, []);
-  const navigate = (to: string | number) => (typeof to === "number" ? window.history.go(to) : (window.location.hash = toHash(to)));
+  const navigate = (to: string | number) => {
+    if (typeof to === "number") {
+      window.history.go(to);
+      return;
+    }
+    const targetHash = toHash(to);
+    if (window.location.pathname !== "/" && window.location.pathname !== "/index.html") {
+      window.history.pushState(null, "", `/${targetHash}`);
+      setPath(current());
+      return;
+    }
+    window.location.hash = targetHash;
+  };
   return <RouterCtx.Provider value={{ path, navigate }}>{children}</RouterCtx.Provider>;
 }
 
 function match(pattern: string, path: string): Record<string, string> | null {
+  if (pattern === "*") return {};
   const a = pattern.split("/").filter(Boolean);
   const b = path.split("/").filter(Boolean);
   if (a.length !== b.length) return null;

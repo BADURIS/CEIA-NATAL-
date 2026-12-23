@@ -62,6 +62,7 @@ export default function App() {
         <Route path="/lista" element={<ShoppingList />} />
         <Route path="/conta" element={<Account />} />
       </Route>
+      <Route path="*" element={<SalesPage />} />
     </Routes>
   );
 }
